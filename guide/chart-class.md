@@ -144,9 +144,12 @@ Dog extends Animal
 
 Circle implements Drawable
   - radius: number
+
+Square extends Shape implements Drawable, Comparable
+  - side: number
 ```
 
-This declares the class and establishes the relationship in one line. Members are indented below as usual.
+This declares the class and establishes the relationship in one line. A class extends one parent but may implement several interfaces, separated by commas. Members are indented below as usual.
 
 ### Arrow Syntax
 
