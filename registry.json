@@ -6972,7 +6972,7 @@
       "entity": "map-choropleth",
       "file": "examples/map/map-choropleth.dgmo",
       "isPrimary": true,
-      "status": "draft",
+      "status": "marquee",
       "placements": [
         {
           "surface": "docs",
@@ -6987,7 +6987,7 @@
           "role": "sampler"
         }
       ],
-      "stars": 1
+      "stars": 4
     },
     {
       "id": "map-pois",
@@ -7038,7 +7038,7 @@
       "entity": "org-teams",
       "file": "examples/org/org-teams.dgmo",
       "isPrimary": true,
-      "status": "draft",
+      "status": "marquee",
       "placements": [
         {
           "surface": "docs",
@@ -7054,7 +7054,7 @@
         }
       ],
       "feedback": "what type of diagram is this?",
-      "stars": 1
+      "stars": 4
     },
     {
       "id": "sequence-tags",
