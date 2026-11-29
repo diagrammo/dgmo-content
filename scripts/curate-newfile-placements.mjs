@@ -20,7 +20,7 @@ import { dirname, join } from 'node:path';
 // Feature demos — same chart, showcasing a feature. Drop from new-file.
 const FEATURE_DEMOS = new Set([
   'sequence-groups', 'sequence-protocols', 'sequence-tags',
-  'flowchart-decision', 'flowchart-loop', 'flowchart-groups', 'flowchart-shapes', 'flowchart-lr',
+  'flowchart-decision', 'flowchart-loop', 'flowchart-shapes', 'flowchart-lr',
   'er-labels', 'class-full', 'infra-full', 'org-teams', 'raci-rasci',
   'gantt-critical-path', 'gantt-sprints', 'boxes-and-lines-diverging', 'arc-ordered',
   'tech-radar-dense', 'treemap-tags', 'timeline-grouped', 'cycle-counterclockwise',

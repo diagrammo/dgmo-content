@@ -1425,23 +1425,6 @@
       "description": null
     },
     {
-      "id": "flowchart-groups",
-      "kind": "variant",
-      "base": "flowchart",
-      "name": "Groups",
-      "family": "software",
-      "intent": [],
-      "produces": null,
-      "keywords": [
-        {
-          "text": "grouped flowchart",
-          "kind": "synonym"
-        }
-      ],
-      "guidance": null,
-      "description": null
-    },
-    {
       "id": "flowchart-loop",
       "kind": "variant",
       "base": "flowchart",
