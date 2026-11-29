@@ -108,6 +108,9 @@ along a line. Groups, ordering, colors and weights all carry over.
   source). A link color (`A -> B red 5`) wins.
 - Direction is not drawn. Hover a ribbon to see it named, such as
   `Rackham → Roberts 100`.
+- Each group is named on the ring: a thin rule in the group's color runs over
+  its nodes, with the name curved along it. Hover the name to light the
+  group's ribbons. A name too long for its arc is cut with `…`.
 
 ```dgmo
 arc Pirate Alliance Network
