@@ -70,6 +70,8 @@ A chosen colour does not show in these cases:
   `3 more, each under 3%`. This happens with more than 8 rows and no
   `other-below`. It can also happen with fewer rows, or with `other-below`, when
   several small rows crowd one line of the grid.
+- A pie with more than 12 slices keeps its 11 largest and merges the rest into
+  one `Other` slice, with a warning. The merged rows' colours are dropped.
 - A waffle row too small to get a square has nothing to colour.
 - [`highlight`](#highlight-one-item--story-view) turns the other slices grey, and
   `highlight orange` paints the highlighted slice orange instead of its own
