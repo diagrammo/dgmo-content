@@ -128,6 +128,16 @@ A <-syncs-> B
 A <-> B
 ```
 
+### Arrow chains
+
+Several arrows on one line make one edge per leg. Each label stays on its own leg:
+
+```
+Web -calls-> API -reads-> DB
+```
+
+This draws `Web → API` (labelled "calls") and `API → DB` (labelled "reads"). Same-line metadata at the end applies to every leg.
+
 ### Indented shorthand
 
 When a node has multiple outbound edges, indent them below:
