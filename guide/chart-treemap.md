@@ -57,7 +57,7 @@ The first line declares the chart type and an optional title. **Put units in the
 
 - **Indentation sets the hierarchy** (the mind-map / org model). Nest as deep as you like.
 - A **bare trailing number on a leaf is its size** (`Platform 320`). Thousands separators are fine — `1,240,000` and `1_240_000` both read as 1240000. To keep a label that ends in a digit, quote it: `"Region 2" 400`.
-- **Parents auto-sum** their descendants — a number on a branch line is ignored (with a warning); the sum always wins.
+- **Parents auto-sum** their descendants. A number on a parent line stays part of its name (`Level 0`, `Region 2`) — it is never a size.
 - A leaf with **no value** is treated as 0 (and warns); a **negative** value is an error.
 
 To keep a label that genuinely ends in a digit, quote it: `"Region 5"` → label `Region 5`, no value.
@@ -331,7 +331,7 @@ Colors come from the active palette — see [Colors](colors.md). Set the palette
 
 ## Common mistakes
 
-- **Indent a leaf one step too deep and its sibling becomes a branch.** A branch's size is the sum of its children, so the sibling's own number stops counting and the parent total silently shrinks. The warning says the trailing number is ignored — that is the symptom, and a misplaced indent is usually the cause.
+- **Indent a leaf one step too deep and its sibling becomes a branch.** A branch's size is the sum of its children, so the sibling's own number stops counting and the parent total silently shrinks. The symptom is a header that shows the number as part of its name (`Platform 320`).
 - **A trailing `//` note leaves the leaf with no value**, and a valueless leaf renders at zero size — present in the model, invisible on screen. The warning quotes the number back at you because it read the whole line, comment included, as one long label.
 - **In same-line metadata, a comma separates pairs.** `heat: 1,200` reads as a heat of 1. Use `heat: 1_200`. Grouped numbers are fine in ordinary values.
 - **Adding a heat column recolors the whole chart.** Heat outranks tags and branch inheritance, so introducing it overrides colors you set elsewhere.
