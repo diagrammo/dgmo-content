@@ -220,8 +220,28 @@ Jane Smith
 
 - `tag GroupName` starts a tag group
 - `as <alias>` provides a shorthand for metadata keys (e.g., `tag Location as l`)
-- `default` marks the fallback value for nodes without that metadata
+- `default` after an entry (`Remote purple default`) marks the fallback value for nodes without that metadata
+- **A node with no value for a group still takes one** — the entry marked `default`, else the group's **first** entry
 - When a node's metadata value matches a tag entry, it renders with that tag's color as a badge
+
+To keep untagged people neutral, make the "no value" case the group's first entry:
+
+```dgmo
+org Crew Status
+
+tag Status as s
+  Untagged gray
+  FTE green
+  Contractor orange
+
+Jane Smith
+  role: CEO
+  s: FTE
+  Sam Lee
+    role: Engineer
+```
+
+Sam Lee carries no `s:` value, so Sam reads as `Untagged` in gray rather than borrowing `FTE`.
 
 ## Splitting an Org Across Files
 

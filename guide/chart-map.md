@@ -126,6 +126,23 @@ Philippines t: Frontier
 Bangladesh t: Frontier
 ```
 
+A region or POI with no value for a declared group still takes one: the entry marked `default`, else the group's **first** entry. With `Leg` declared as `Sail`/`March`/`Row`, every untagged harbor marker is painted `Sail`. The renderer never invents an "untagged" category, so declare that case yourself as the group's first entry:
+
+```dgmo
+map Pacific Northwest Sites
+
+tag Status as s
+  Untagged gray
+  Live green
+  Planned blue
+
+poi Spokane s: Live
+poi Boise s: Planned
+poi Seattle
+```
+
+Seattle carries no `s:` value, so it is drawn gray as `Untagged` instead of Live green. Marking an entry `default` (`Planned blue default`) picks a different fallback.
+
 A region can carry **both** a `heat:` and a tag (bivariate). Both are kept as selectable colouring dimensions: the legend shows the heat ramp and each tag group. The heat ramp fills by default whenever any region has a heat value; `active-tag <GroupName>` switches the fill to a tag group instead. The ramp's selectable group name is `Value` (not `Heat` or the displayed `region-heat` label).
 
 ### Direct color (highlight one region)
