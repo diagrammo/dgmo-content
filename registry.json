@@ -142,7 +142,20 @@
       "family": "data",
       "intent": [],
       "produces": "layout chord",
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "chord diagram",
+          "kind": "synonym"
+        },
+        {
+          "text": "chord chart",
+          "kind": "synonym"
+        },
+        {
+          "text": "circular arc",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -572,7 +585,20 @@
       "family": "data",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "combo chart",
+          "kind": "synonym"
+        },
+        {
+          "text": "bar and line",
+          "kind": "synonym"
+        },
+        {
+          "text": "combination chart",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -584,7 +610,20 @@
       "family": "data",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "small multiples",
+          "kind": "synonym"
+        },
+        {
+          "text": "faceted bar",
+          "kind": "synonym"
+        },
+        {
+          "text": "trellis chart",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -745,7 +784,20 @@
       "family": "freeform",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "diverging heat",
+          "kind": "synonym"
+        },
+        {
+          "text": "heat ramp",
+          "kind": "synonym"
+        },
+        {
+          "text": "diverging boxes",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -966,7 +1018,20 @@
       "family": "software",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "detailed class diagram",
+          "kind": "synonym"
+        },
+        {
+          "text": "full class diagram",
+          "kind": "synonym"
+        },
+        {
+          "text": "interfaces and inheritance",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -1342,7 +1407,20 @@
       "family": "software",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "decision flowchart",
+          "kind": "synonym"
+        },
+        {
+          "text": "yes no flowchart",
+          "kind": "synonym"
+        },
+        {
+          "text": "decision flow",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -1354,7 +1432,12 @@
       "family": "software",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "grouped flowchart",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -1366,7 +1449,16 @@
       "family": "software",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "loop flowchart",
+          "kind": "synonym"
+        },
+        {
+          "text": "retry loop",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -1399,7 +1491,16 @@
       "family": "software",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "flowchart symbols",
+          "kind": "synonym"
+        },
+        {
+          "text": "flowchart shapes",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -1558,7 +1659,16 @@
       "family": "project",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "sprint gantt",
+          "kind": "synonym"
+        },
+        {
+          "text": "agile sprints",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -1798,7 +1908,16 @@
       "family": "data",
       "intent": [],
       "produces": "layout months",
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "monthly calendar",
+          "kind": "synonym"
+        },
+        {
+          "text": "month grid",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -2026,7 +2145,20 @@
       "family": "software",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "full infra",
+          "kind": "synonym"
+        },
+        {
+          "text": "capacity model",
+          "kind": "synonym"
+        },
+        {
+          "text": "slo simulation",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -2390,7 +2522,20 @@
       "family": "data",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "dual axis",
+          "kind": "synonym"
+        },
+        {
+          "text": "two axes",
+          "kind": "synonym"
+        },
+        {
+          "text": "secondary axis",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -2402,7 +2547,16 @@
       "family": "data",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "line and bar",
+          "kind": "synonym"
+        },
+        {
+          "text": "combo line chart",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -2414,7 +2568,20 @@
       "family": "data",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "small multiples line",
+          "kind": "synonym"
+        },
+        {
+          "text": "faceted line",
+          "kind": "synonym"
+        },
+        {
+          "text": "panel chart",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -2497,7 +2664,20 @@
       "family": "data",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "categorical map",
+          "kind": "synonym"
+        },
+        {
+          "text": "region map",
+          "kind": "synonym"
+        },
+        {
+          "text": "coloured regions",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -2509,7 +2689,20 @@
       "family": "data",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "choropleth",
+          "kind": "synonym"
+        },
+        {
+          "text": "filled map",
+          "kind": "synonym"
+        },
+        {
+          "text": "thematic map",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -2521,7 +2714,16 @@
       "family": "data",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "diverging choropleth",
+          "kind": "synonym"
+        },
+        {
+          "text": "diverging map",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -2533,7 +2735,20 @@
       "family": "data",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "points of interest",
+          "kind": "synonym"
+        },
+        {
+          "text": "pin map",
+          "kind": "synonym"
+        },
+        {
+          "text": "location map",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -2545,7 +2760,20 @@
       "family": "data",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "route map",
+          "kind": "synonym"
+        },
+        {
+          "text": "travel route",
+          "kind": "synonym"
+        },
+        {
+          "text": "voyage map",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -2557,7 +2785,20 @@
       "family": "data",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "state map",
+          "kind": "synonym"
+        },
+        {
+          "text": "province map",
+          "kind": "synonym"
+        },
+        {
+          "text": "regional map",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -2718,7 +2959,20 @@
       "family": "business",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "team org chart",
+          "kind": "synonym"
+        },
+        {
+          "text": "teams chart",
+          "kind": "synonym"
+        },
+        {
+          "text": "team structure",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -3351,7 +3605,16 @@
       "family": "data",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "alluvial",
+          "kind": "synonym"
+        },
+        {
+          "text": "alluvial diagram",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -3622,7 +3885,16 @@
       "family": "software",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "tagged sequence",
+          "kind": "synonym"
+        },
+        {
+          "text": "coloured sequence",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -3725,7 +3997,20 @@
       "family": "data",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "bump chart",
+          "kind": "synonym"
+        },
+        {
+          "text": "rank chart",
+          "kind": "synonym"
+        },
+        {
+          "text": "ranking over time",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -3899,7 +4184,16 @@
       "family": "business",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "large tech radar",
+          "kind": "synonym"
+        },
+        {
+          "text": "dense radar",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -3983,7 +4277,16 @@
       "family": "project",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "grouped timeline",
+          "kind": "synonym"
+        },
+        {
+          "text": "timeline lanes",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -4075,7 +4378,16 @@
       "family": "data",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "heat treemap",
+          "kind": "synonym"
+        },
+        {
+          "text": "treemap heatmap",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
@@ -4087,7 +4399,16 @@
       "family": "data",
       "intent": [],
       "produces": null,
-      "keywords": [],
+      "keywords": [
+        {
+          "text": "tagged treemap",
+          "kind": "synonym"
+        },
+        {
+          "text": "coloured treemap",
+          "kind": "synonym"
+        }
+      ],
       "guidance": null,
       "description": null
     },
