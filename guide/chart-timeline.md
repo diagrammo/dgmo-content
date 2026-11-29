@@ -157,7 +157,7 @@ timeline Launch Sequence
 
 ### BCE / Ancient Dates
 
-Suffix a year with `BCE` (or `BC`) for pre–Common-Era dates. `CE`/`AD` are accepted as positive no-ops. The marker is what distinguishes an ancient year from a stray number, so 1–3 digit years are fine here (a bare `753` is not a date). Dates display normalized as `753 BCE`, and ranges may cross the boundary:
+Suffix a year with `BCE` (or `BC`) for pre–Common-Era dates. `CE`/`AD` are accepted as positive no-ops. The marker is what distinguishes an ancient year from a stray number, so 1–3 digit years are fine here (a bare `753` is not a date), and so are years past four digits (`10000 BCE`, `12000 CE`). A bare five-digit year like `12000` is not a date. Dates display normalized as `753 BCE`, and ranges may cross the boundary:
 
 ```dgmo
 timeline Ancient Rome
