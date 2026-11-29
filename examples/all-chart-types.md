@@ -1878,6 +1878,27 @@ Galley w: Idlers
   Carpenter
 ```
 
+### Mindmap with math
+
+```dgmo
+mindmap The Navigator's Reckoning
+
+// `$…$` turns into plain text math: ^ raises, _ lowers, \times and \alpha are symbols.
+Dead Reckoning
+  description: Where we are, from where we were — $d = v \times t$
+  Speed $v$ in knots
+  Time $t$ since the last fix
+  Drift $\Delta x$ from the current
+Celestial Fix
+  Sun altitude $\alpha \approx 52^\circ$
+  Star sights $\ge 3$ for a fix
+  Error grows like $\sigma \sqrt n$
+Charts
+  Scale $1:10^5$
+  Grid $x_1 \ldots x_n$
+  Sea area $\approx 3.6 \times 10^8$ km²
+```
+
 ### Sequence Diagram
 
 ```dgmo

@@ -194,6 +194,12 @@
       "file": "writing-dates.md"
     },
     {
+      "slug": "writing-math",
+      "title": "Writing Math",
+      "group": "language",
+      "file": "writing-math.md"
+    },
+    {
       "slug": "markdown-syntax",
       "title": "DGMO in Markdown",
       "group": "language",
