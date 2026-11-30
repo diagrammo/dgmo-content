@@ -19,8 +19,6 @@ tag Ship as s
   Leviathan blue
   Kraken green
   Tempest purple
-  Maelstrom orange
-  Banshee red
 
 tag Status as st
   Loyal green
@@ -76,32 +74,3 @@ Admiral Vane r: Admiral, s: Leviathan
         [Purser Office]
           Coin Crabbe r: Swab
           Tally Tuggs r: Swab, st: Turncoat
-    Captain Wren r: Captain, s: Maelstrom
-      Gale Gunderson r: FirstMate, st: NewRecruit
-        [Sailmaker Loft]
-          Canvas Cobb r: Bosun
-          Needle Nan r: Swab
-          Grommet Gil r: Swab
-        [Watch Crew]
-          Lookout Lem r: Navigator
-          Nightglass Nia r: Navigator
-          Bell Barrow r: Swab
-      Anchor Ames r: Quartermaster
-        [Chain Locker]
-          Rust Riddle r: Swab
-          Hook Halloran r: Bosun
-  Captain Sabre r: Captain, s: Banshee
-    Whisper Wilde r: FirstMate
-      [Shadow Crew]
-        Silent Cade r: Bosun
-        Cloak Cora r: Swab, st: Turncoat
-        Murk Mallory r: Swab
-        Dagger Dov r: Gunner
-      [Signal Deck]
-        Flag Fergus r: Navigator
-        Lantern Lise r: Swab
-    Ember Ashby r: Quartermaster
-      [Galley]
-        Broth Beaumont r: Swab
-        Hardtack Hollis r: Swab
-        Grease Greta r: Swab

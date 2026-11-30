@@ -229,6 +229,10 @@ The radar's legend is the numbered blip listing, so use `no-blip-legend` rather 
 
 Quadrant colors default to blue, green, red, and orange going clockwise from top-left, and each blip inherits its quadrant's color. Override a quadrant with `color: <name>` on its declaration. Colors come from the active palette — see [Colors](colors.md). Set the palette and light/dark theme at render time with `--palette <name>` and `--theme light|dark|transparent`.
 
+## Limits
+
+A tech radar draws at most 5 blips in one ring of one quadrant and 80 in all. Past either limit the rest are left out and one error on the first blip left out says how many. Move blips to a neighbouring ring, or split the radar into one per area.
+
 ## Next
 
 - **Related:** [`quadrant`](chart-quadrant.md) · [`kanban`](chart-kanban.md) · [`raci`](chart-raci.md)
