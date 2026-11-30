@@ -327,6 +327,42 @@ The four basemap flags for a plain, data-journalism look are `no-coastline`,
 - **Airport codes:** a three-letter **IATA code** resolves to that airport — `poi JFK`, or `route JFK` followed by an indented `-> LAX` leg — for large international hubs and all US scheduled-commercial airports. Case-insensitive, resolved by code only (not by airport name), and the marker label is the code. A code that is also a city name yields the **city** (the airport is the lower-precedence match); an unknown code suggests the `as <CODE>` coordinates escape.
 - Positional coordinates are the escape hatch for anything missing or ambiguous (including forcing an airport over a same-named city: `poi 54.56 55.87 as UFA`).
 
+### Which places are built in
+
+Diagrammo ships its own place list, so a map works offline and draws the same everywhere. It holds:
+
+- **Every country and every US state**, by name or ISO code.
+- **US cities** of 50,000 people or more, and every state capital whatever its size.
+- **Cities elsewhere** of 500,000 people or more.
+- **Every national capital and every first-level regional capital**, whatever its size — the seat of a state, province, region, canton or similar. So `Innsbruck` (Tyrol), `Salzburg`, `Bern` and `Vaduz` resolve although each is under 500,000.
+- **Airports** by three-letter IATA code: large international hubs and every US airport with scheduled flights.
+
+Rules that follow from it:
+
+- City data comes from GeoNames, which lists only places of 5,000 people or more. A smaller place is not in the list, even a capital.
+- When names are shared, the most-populous place wins and you get a warning. On a map that is otherwise all US, a bare name prefers the US city. To choose, add a code: `poi Santa Fe US-NM` is New Mexico's, while a bare `Santa Fe` on a world map takes the larger one in Argentina. For two same-named places outside the US, use coordinates.
+- A small capital never takes an airport code: `poi MAN` is always Manchester airport, not the town of Man.
+- The faint orientation dots on the basemap still show only the larger cities (US 50,000+, elsewhere 500,000+). The capitals are there to be named, not to crowd the map.
+- To check a name, type it in the editor and use the completion list, or run `dgmo map-search "<place>"`. It prints the exact token to write.
+
+### Places that are not built in — pin them by coordinates
+
+Anything can be pinned by latitude and longitude: a town, a client site, a mountain hut, an oil rig.
+
+```dgmo
+map Alpine sites
+
+poi 47.263 11.395 as ibk label: Innsbruck office
+poi 47.421 10.985 as zug label: Zugspitze
+```
+
+- Write **decimal degrees, latitude first**. North and east are positive; south and west are negative (`poi -33.87 151.21` is Sydney, `poi 40.71 -74.01` is New York).
+- **Two or three decimals is enough.** Two places a pin within about 1 km; three within about 100 m.
+- Give each pin a short `as <alias>` (one word, at most 12 characters) so you can route to it, and a `label:` for the text on the map.
+- **An AI assistant is the quickest way to get the numbers.** Ask it: *"Give me the latitude and longitude of Innsbruck, Austria, in decimal degrees."* Or give it the whole list and ask for DGMO `poi` lines in the form `poi <lat> <lon> as <alias> label: <name>`. Check that each pin lands where you expect, because an assistant can be off by a few kilometres or pick the wrong town of the same name.
+- You can also right-click a spot in an online map, which shows the coordinates of that point.
+- A coordinate pin has no time zone of its own, so a `clock` on it needs the zone named: `clock: Europe/Vienna`.
+
 ## Directives & Reserved Keys
 
 The directive set has no colons, and splits in two.
