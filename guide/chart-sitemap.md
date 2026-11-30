@@ -56,7 +56,7 @@ A sitemap lays out the pages of a site and the links between them — for planni
 
 ## Syntax
 
-```
+```dgmo
 sitemap Site Title
 
 Page Name
@@ -134,10 +134,22 @@ Products
 
 Metadata renders as secondary text on the page card. For concise entries, put metadata on the same line as the page name:
 
-```
+```dgmo
+sitemap
+
+tag Status
+  Live green
+  Draft orange
+
+tag Owner
+  Marketing blue
+  Product Team purple
+
 Home status: Live, owner: Marketing
 Products status: Draft, owner: Product Team
 ```
+
+Same-line keys must be declared tags, as above.
 
 ## Descriptions
 
@@ -170,7 +182,7 @@ Home blue
 
 Define color-coded tags for metadata values. Tag groups must appear before page content:
 
-```
+```dgmo
 sitemap Company Site
 
 tag Status
@@ -195,9 +207,12 @@ Home
 
 The default layout is left-to-right. Add `direction-tb` to switch to top-to-bottom:
 
-```
+```dgmo
 sitemap
 direction-tb
+
+Home
+  Pricing
 ```
 
 ## Collapse / Expand

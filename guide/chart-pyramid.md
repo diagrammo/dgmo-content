@@ -36,7 +36,7 @@ Stacks layers from a narrow apex to a wide base, encoding rank, foundation, or t
 
 ## Syntax
 
-```
+```dgmo
 pyramid Title
 
 LayerLabel
@@ -45,11 +45,11 @@ LayerLabel green
   Indented description
 ```
 
-The first line declares the chart type and an optional title. Each non-indented, non-directive line declares one layer. At least two layers are required.
+The first line declares the chart type and an optional title. Each non-indented, non-directive line declares one layer. A pyramid takes between 2 and 15 layers.
 
 ## Layers
 
-```
+```dgmo
 pyramid Roles
 
 Executives purple

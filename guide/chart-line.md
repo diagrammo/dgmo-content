@@ -36,13 +36,14 @@ A line chart connects readings taken at many points along one axis — usually t
 
 ## Syntax
 
-```
+```dgmo
 line Chart Title
 series Series Name
 x-axis X Axis Label
 y-axis Y Axis Label
 
-Label value
+Jan 10
+Feb 12
 ```
 
 ## Filled Area — `fill`
@@ -374,7 +375,7 @@ May 460 440
 The fill never widens the y-axis. Several `fill-between` lines may name
 different pairs. `fill` and `fill-between` cannot be used together.
 
-## Statistics overlays — `mean`, `median`, `target`, `trend`, `moving-average`, `extremes`
+## Statistics overlays — `mean`, `median`, `target`, `trend`, `moving-average`
 
 One bare line per overlay. dgmo computes each from the series and draws it
 behind the lines, labelled at its right end in its colour:
@@ -401,13 +402,14 @@ Dec 450
 
 One April haul drags the mean up to 441; the median stays at 380.
 
+A line chart marks and labels each series' highest and lowest point by default; `no-extremes` hides them.
+
 | Overlay | Draws |
 | --- | --- |
 | `mean` / `median` | a dashed / dotted line at each series' mean / median |
 | `target N` | a line at N; points that reach it are filled, the rest go grey (`target N below` flips it; a last colour word, `target N green`, paints what met it) |
 | `trend` | a dashed least-squares line per series, labelled with its slope per row (`trend +2.16/week`) |
 | `moving-average N` | each series' trailing N-point average, drawn heavier over a thinner raw line |
-| `extremes` | a filled marker and a label on each series' highest and lowest point |
 
 ```dgmo
 line Crew Aboard the Black Pearl
@@ -437,7 +439,6 @@ series' colour:
 ```dgmo
 line Rum Stores in the Hold
 y-axis Barrels
-extremes
 series
   Black Pearl blue
   Queen Anne's Revenge red
@@ -450,7 +451,7 @@ May 95 120
 Jun 76 102
 ```
 
-Overlays do not apply to a `stack`. There is no `average`: write `mean`.
+Overlays do not apply to a `stack`. There is no `average`: write `mean`, and there is no `extremes` overlay.
 
 ## Era Bands
 
@@ -506,7 +507,7 @@ Era syntax: `era <start> -> <end> Label color`
 | `target N` | A line at N; points that reach it are filled (`target N below` flips it; a last colour word, `target N green`, paints what met it) | No |
 | `trend` | A dashed least-squares line per series, labelled with its slope | No |
 | `moving-average N` | Each series' trailing N-point average, drawn heavier | No |
-| `extremes` | Mark and label each series' highest and lowest point | No |
+| `no-extremes` | Hide the marks and labels on each series' highest and lowest point (drawn by default) | No |
 | `no-value` | Hide the value labels at each point      | No       |
 
 The chart title is the rest of line 1 (`line Ship Speed Over Voyage`) — there is

@@ -38,7 +38,7 @@ SmugglerSloop t: Smuggler
 
 Boxes and lines is a general-purpose node-edge diagram for modeling systems, architectures, and relationships. Nodes are connected with labeled arrows, organized into nested groups, and annotated with color-coded tags.
 
-Unlike more specialized diagram types (infra for traffic simulation, C4 for system context), boxes-and-lines is intentionally flexible. Node shapes are inferred from names — a node called "UserDB" renders as a cylinder, "Redis" as a diamond, "OrderQueue" as a hexagon.
+Unlike more specialized diagram types (infra for traffic simulation, C4 for system context), boxes-and-lines is intentionally flexible.
 
 Reach for it for system and component overviews, status-tagged architecture sketches, and quick wiring when you don't want to place anything by hand. The layout is computed for you — **box position carries no meaning**, so don't read adjacency into it.
 
@@ -56,8 +56,10 @@ Reach for it for system and component overviews, status-tagged architecture sket
 
 ## Declaration
 
-```
+```dgmo
 boxes-and-lines Optional Title
+
+Flagship -> Harbor
 ```
 
 The first line declares the diagram type and optional title.
@@ -93,20 +95,6 @@ Metadata uses `key: value` pairs separated by commas. Common keys:
 
 - Tag aliases (e.g., `t: Backend` where `t` is a tag alias)
 - `description` — shown as a subtitle on the node
-
-### Shape inference
-
-Node shapes are inferred from names:
-
-| Name contains                                  | Shape             |
-| ---------------------------------------------- | ----------------- |
-| `DB`, `Database`, `Postgres`, `MySQL`, `Mongo` | Cylinder          |
-| `Cache`, `Redis`, `Memcached`                  | Diamond           |
-| `Queue`, `Kafka`, `SQS`, `EventBus`            | Hexagon           |
-| `Gateway`, `LB`, `Proxy`, `Router`             | Wide rectangle    |
-| `User`, `Actor`, `Client`, `Admin`             | Rounded rectangle |
-| `External`, `Stripe`, `Twilio`                 | Dashed border     |
-| Everything else                                | Default rectangle |
 
 ## Edges
 
@@ -172,7 +160,7 @@ Groups visually contain nodes in a dashed rectangle.
   ProductDB
 ```
 
-### Nested groups (max 2 levels)
+### Nested groups (max 4 levels)
 
 ```
 [AWS us-east-1]
@@ -268,13 +256,13 @@ Flagship -> Sloop
 
 Attach a hide-able annotation to a box with `note <Box> text`. The note floats beside the box as a folded-corner box (it never moves the box) and respects the diagram's `direction`. Indent lines below the heading for a multi-line body with bullets and inline markdown; end the heading with a lowercase color word to recolor it. `no-notes` suppresses every note.
 
-```
+```dgmo
 boxes-and-lines
 Flagship
   -> Harbor
 
 note Flagship the admiral sails here — command and control
-note Flagship green
+note Harbor green
   Holds:
   - the **war council**
   - the charts

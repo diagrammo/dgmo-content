@@ -25,7 +25,7 @@ A waterfall walks from a start to an end. Each step floats from the running tota
 
 ## Syntax
 
-```
+```dgmo
 waterfall Chart Title
 
 Start 1200 total
@@ -55,7 +55,7 @@ End total
 | `no-value`                              | Hide the value labels                              |
 | `orientation-horizontal` (`horizontal`) | Steps down the left, values across, as on `bar`    |
 | `format`, `unit`, `locale`              | The number format of the values and the axis       |
-| `subtitle`, `source`, `footnote`        | The chart frame                                    |
+| `subtitle`, `footnote`                  | The chart frame (a source credit is a footnote line, e.g. `footnote **Source:** Ledger`) |
 
 Not in this version: stacked steps (one step split into parts) and a percent axis.
 
