@@ -6500,6 +6500,14 @@
       "stars": 4
     },
     {
+      "id": "raci-daci",
+      "entity": "raci",
+      "file": "examples/raci/raci-daci.dgmo",
+      "isPrimary": false,
+      "status": "marquee",
+      "placements": []
+    },
+    {
       "id": "radar",
       "entity": "radar",
       "file": "examples/radar/radar.dgmo",
