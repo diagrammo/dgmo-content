@@ -100,7 +100,53 @@ Home
     Documentation
 ```
 
-Containers render as labeled boxes. They can have their own metadata.
+Containers render as labeled boxes that hold their pages. They can have their own metadata. Down is order, across is choice: the pages stack down inside the box, and a container nested in a container sits under the parent's pages, side by side with its siblings.
+
+### Pages in order — `steps`
+
+Add the bare word `steps` to a container when its pages come in order. They are numbered and joined by bold arrows, so the main path needs no written arrows:
+
+```
+[Checkout] steps
+  Cart
+  Payment
+    -declined-> Cart
+  Confirmation
+```
+
+Arrows you do write, like `declined`, stay dashed.
+
+### A fork
+
+Nest containers in a `steps` container to show a choice after the last step. Each branch can be `steps` too:
+
+```
+[Purchase] steps
+  Pick Seat
+  Guest Or Member
+    -member-> Member Payment
+    -guest-> Guest Payment
+  [Member] steps
+    Member Payment
+    Member Receipt
+  [Guest] steps
+    Guest Payment
+    Guest Receipt
+```
+
+### A page that links to many
+
+Point one arrow at a container. It means "links to every page in it", and it replaces an arrow to each page:
+
+```
+[My Tickets]
+  Tickets Home
+    -> [Actions]
+  [Actions]
+    Forward
+    Sell
+    Donate
+```
 
 ## Arrows
 
