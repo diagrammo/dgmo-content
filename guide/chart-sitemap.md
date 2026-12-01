@@ -134,6 +134,19 @@ Nest containers in a `steps` container to show a choice after the last step. Eac
     Guest Receipt
 ```
 
+### Pages on every page — `global`
+
+Add the bare word `global` to a page or a container that every page links to: a logout, a sign-in, an account bar. Those pages draw together in one box titled "On every page", apart from the tree, so you never write an arrow from each page:
+
+```
+Home
+[Shop]
+  Catalog
+  Cart
+Login global
+Logout global
+```
+
 ### A page that links to many
 
 Point one arrow at a container. It means "links to every page in it", and it replaces an arrow to each page:
