@@ -294,10 +294,6 @@ const plunder = ships.reduce((sum, s) => sum + s.gold, 0);
 
 ![[mindmap/mindmap.dgmo]]
 
-### Radial mindmap
-
-![[mindmap/mindmap-radial.dgmo]]
-
 ### Mindmap with math
 
 ![[mindmap/mindmap-math.dgmo]]
