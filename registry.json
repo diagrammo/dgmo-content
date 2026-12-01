@@ -6505,7 +6505,8 @@
       "file": "examples/raci/raci-daci.dgmo",
       "isPrimary": false,
       "status": "marquee",
-      "placements": []
+      "placements": [],
+      "stars": 5
     },
     {
       "id": "radar",
