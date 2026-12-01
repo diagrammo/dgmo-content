@@ -90,6 +90,18 @@ mindmap Root
   Level 1b
 ```
 
+### Text Styling
+
+A node label takes inline markdown: `**bold**`, `*italic*`, `` `code` `` and `[links](url)`. A description takes the same.
+
+```
+Charts
+  **Soundings** in `fathoms`
+  Tide tables from [the almanac](https://example.com)
+```
+
+An underscore inside a word is plain text, so a name like `user_id` draws as typed.
+
 ### Node Colors
 
 Append a color name (lowercase) at the end of the label:
