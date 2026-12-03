@@ -416,7 +416,7 @@ Colors come from the active palette — see [Colors](colors.md). Set the palette
 
 ## Common mistakes
 
-- **An org chart has a size limit.** It draws at most 13 children under one parent (or members in one `[Container]`) and 50 people in all. Past either limit the rest are left out and one error on the first line left out says how many. Group people under sub-teams, or split the chart into one per department.
+- **An org chart has a size limit.** It draws up to 250 people in all. Past that the rest are left out and one error on the first line left out says how many; split the chart into one per department. There is no limit on how many report to one person, but a wide team makes a wide drawing — group people under sub-teams or a `[Container]` to keep it readable.
 - **Org is strictly single-parent.** Drawing genealogy through an org chart silently deletes one parent from every union. Use [`family`](chart-family.md) when a node needs two parents.
 - **Metadata attaches to whatever it is indented beneath.** Put `role: Quartermaster` at the same depth as the person it describes and it attaches to their manager instead — clean validate, wrong chart. One more indent step fixes it.
 - **Do not mix tabs and spaces.** A tab counts wider than the spaces around it, so a tabbed line becomes a child of the line above and nothing warns. See [how indentation works](how-dgmo-thinks.md#how-indentation-works).
