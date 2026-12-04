@@ -4734,19 +4734,6 @@
       "stars": 5
     },
     {
-      "id": "bar-fill-solid",
-      "entity": "bar",
-      "file": "examples/bar/bar-fill-solid.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
-    },
-    {
       "id": "bar-grouped",
       "entity": "bar-grouped",
       "file": "examples/bar/bar-grouped.dgmo",
@@ -4873,19 +4860,6 @@
         }
       ],
       "stars": 4
-    },
-    {
-      "id": "bar-target",
-      "entity": "bar",
-      "file": "examples/bar/bar-target.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
     },
     {
       "id": "bar-clustered-stack",
@@ -5226,19 +5200,6 @@
       "stars": 4
     },
     {
-      "id": "cycle-circle-nodes",
-      "entity": "cycle",
-      "file": "examples/cycle/cycle-circle-nodes.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
-    },
-    {
       "id": "cycle-counterclockwise",
       "entity": "cycle-counterclockwise",
       "file": "examples/cycle/cycle-counterclockwise.dgmo",
@@ -5403,19 +5364,6 @@
       "stars": 5
     },
     {
-      "id": "function-fill",
-      "entity": "function",
-      "file": "examples/function/function-fill.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
-    },
-    {
       "id": "funnel",
       "entity": "funnel",
       "file": "examples/funnel/funnel.dgmo",
@@ -5514,71 +5462,6 @@
       "stars": 4
     },
     {
-      "id": "goal-no-auto-color",
-      "entity": "goal",
-      "file": "examples/goal/goal-no-auto-color.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
-    },
-    {
-      "id": "goal-bands",
-      "entity": "goal",
-      "file": "examples/goal/goal-bands.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
-    },
-    {
-      "id": "goal-bands-thermometer",
-      "entity": "goal",
-      "file": "examples/goal/goal-bands-thermometer.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
-    },
-    {
-      "id": "goal-bands-gauge",
-      "entity": "goal",
-      "file": "examples/goal/goal-bands-gauge.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
-    },
-    {
-      "id": "goal-stretch",
-      "entity": "goal",
-      "file": "examples/goal/goal-stretch.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
-    },
-    {
       "id": "goal-thermometer",
       "entity": "goal-thermometer",
       "file": "examples/goal/goal-thermometer.dgmo",
@@ -5613,19 +5496,6 @@
         }
       ],
       "stars": 4
-    },
-    {
-      "id": "goal-bullet-gauges",
-      "entity": "goal-bullet",
-      "file": "examples/goal/goal-bullet-gauges.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
     },
     {
       "id": "heatmap",
@@ -5686,58 +5556,6 @@
       "stars": 4
     },
     {
-      "id": "calendar-range",
-      "entity": "calendar",
-      "file": "examples/calendar/calendar-range.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
-    },
-    {
-      "id": "calendar-log",
-      "entity": "calendar",
-      "file": "examples/calendar/calendar-log.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
-    },
-    {
-      "id": "calendar-events",
-      "entity": "calendar",
-      "file": "examples/calendar/calendar-events.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
-    },
-    {
-      "id": "calendar-time-off",
-      "entity": "calendar",
-      "file": "examples/calendar/calendar-time-off.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
-    },
-    {
       "id": "calendar-habits",
       "entity": "calendar",
       "file": "examples/calendar/calendar-habits.dgmo",
@@ -5773,32 +5591,6 @@
       "stars": 4
     },
     {
-      "id": "boxplot-points",
-      "entity": "boxplot",
-      "file": "examples/boxplot/boxplot-points.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
-    },
-    {
-      "id": "boxplot-horizontal",
-      "entity": "boxplot",
-      "file": "examples/boxplot/boxplot-horizontal.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
-    },
-    {
       "id": "waterfall",
       "entity": "waterfall",
       "file": "examples/waterfall/waterfall.dgmo",
@@ -5821,19 +5613,6 @@
       "stars": 4
     },
     {
-      "id": "waterfall-cost-bridge",
-      "entity": "waterfall",
-      "file": "examples/waterfall/waterfall-cost-bridge.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
-    },
-    {
       "id": "dot",
       "entity": "dot",
       "file": "examples/dot/dot.dgmo",
@@ -5854,32 +5633,6 @@
         }
       ],
       "stars": 4
-    },
-    {
-      "id": "dot-dumbbell",
-      "entity": "dot",
-      "file": "examples/dot/dot-dumbbell.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
-    },
-    {
-      "id": "dot-strip",
-      "entity": "dot",
-      "file": "examples/dot/dot-strip.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
     },
     {
       "id": "infra",
@@ -6062,32 +5815,6 @@
       "stars": 4
     },
     {
-      "id": "line-mean-median",
-      "entity": "line",
-      "file": "examples/line/line-mean-median.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
-    },
-    {
-      "id": "line-extremes",
-      "entity": "line",
-      "file": "examples/line/line-extremes.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
-    },
-    {
       "id": "line-combo",
       "entity": "line-combo",
       "file": "examples/line/line-combo.dgmo",
@@ -6222,32 +5949,6 @@
       "stars": 5
     },
     {
-      "id": "ownership-group",
-      "entity": "ownership",
-      "file": "examples/ownership/ownership-group.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
-    },
-    {
-      "id": "ownership-types",
-      "entity": "ownership",
-      "file": "examples/ownership/ownership-types.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
-    },
-    {
       "id": "pert",
       "entity": "pert",
       "file": "examples/pert/pert.dgmo",
@@ -6326,32 +6027,6 @@
         }
       ],
       "stars": 4
-    },
-    {
-      "id": "pie-colors",
-      "entity": "pie",
-      "file": "examples/pie/pie-colors.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
-    },
-    {
-      "id": "pie-no-center-total",
-      "entity": "pie",
-      "file": "examples/pie/pie-no-center-total.dgmo",
-      "isPrimary": false,
-      "status": "draft",
-      "placements": [
-        {
-          "surface": "docs",
-          "role": "docs"
-        }
-      ]
     },
     {
       "id": "polar-area",
