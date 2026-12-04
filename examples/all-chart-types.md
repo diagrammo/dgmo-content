@@ -67,28 +67,28 @@ arc Pirate Alliances
 layout chord
 
 [Caribbean] red
-  Blackbeard -> Bonnet 60
-  Blackbeard -> Vane   20
-  Hornigold  -> Bonnet  3
+  Blackbeard -> Bonnet    60
+  Blackbeard -> Vane      20
+  Hornigold  -> Bonnet    3
 
 [West Africa] blue
   Roberts -> Davis  80
   Davis   -> Anstis 10
-  Roberts -> Anstis  2
+  Roberts -> Anstis 2
 
 [Madagascar] green
-  Kidd  -> Avery 45
-  Avery -> Tew    8
-  Tew   -> Kidd   2
+  Kidd    -> Avery  45
+  Avery   -> Tew    8
+  Tew     -> Kidd   2
 
 [Barbary Coast] purple
-  Reis       -> Barbarossa 50
-  Reis       -> Dragut      5
-  Barbarossa -> Dragut     12
+  Reis   -> Barbarossa 50
+  Reis   -> Dragut     5
+  Barbarossa -> Dragut 12
 
-Blackbeard -> Roberts     4
-Avery      -> Blackbeard 25
-Roberts    -> Reis        7
+Blackbeard -> Roberts  4
+Avery -> Blackbeard    25
+Roberts -> Reis        7
 ```
 
 ### Area Chart (line + fill)
@@ -156,18 +156,18 @@ order group
   Davis      -> Anstis     3
 
 [Hanged] red
-  Bonnet -> Blackbeard  10
-  Vane   -> Hornigold    4
-  Vane   -> Jennings     5
-  Vane   -> Calico Jack 11
+  Bonnet      -> Blackbeard  10
+  Vane        -> Hornigold    4
+  Vane        -> Jennings     5
+  Vane        -> Calico Jack 11
 
 [Spared by the Court] purple
   Bonny -> Calico Jack 14
   Bonny -> Read         9
   Read  -> Calico Jack  7
 
-Blackbeard -> Vane   5
-Roberts    -> Bonnet 2
+Blackbeard -> Vane     5
+Roberts    -> Bonnet   2
 ```
 
 ### Doughnut Chart (pie + hole)
@@ -1386,7 +1386,6 @@ marker 1718-05-14 Ransom Deadline red
 
 ```dgmo
 kanban Fleet Repairs by Ship
-lane-by Priority
 
 active-tag Ship
 
