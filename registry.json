@@ -6197,7 +6197,7 @@
           "role": "sampler"
         }
       ],
-      "stars": 4
+      "stars": 5
     },
     {
       "id": "ownership",
@@ -7021,7 +7021,7 @@
       "entity": "wordcloud",
       "file": "examples/wordcloud/wordcloud.dgmo",
       "isPrimary": true,
-      "status": "marquee",
+      "status": "draft",
       "placements": [
         {
           "surface": "docs",
@@ -7036,7 +7036,8 @@
           "role": "sampler"
         }
       ],
-      "stars": 4
+      "stars": 2,
+      "feedback": "this should show as multiple colors, it used to IIRC"
     },
     {
       "id": "arc-chord",
@@ -7351,7 +7352,7 @@
       "entity": "org-teams",
       "file": "examples/org/org-teams.dgmo",
       "isPrimary": true,
-      "status": "marquee",
+      "status": "draft",
       "placements": [
         {
           "surface": "docs",
@@ -7366,7 +7367,6 @@
           "role": "sampler"
         }
       ],
-      "feedback": "what type of diagram is this?",
       "stars": 4
     },
     {

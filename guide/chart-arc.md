@@ -3,28 +3,28 @@ arc Pirate Alliances
 layout chord
 
 [Caribbean] red
-  Blackbeard -> Bonnet    60
-  Blackbeard -> Vane      20
-  Hornigold  -> Bonnet    3
+  Blackbeard -> Bonnet 60
+  Blackbeard -> Vane   20
+  Hornigold  -> Bonnet  3
 
 [West Africa] blue
   Roberts -> Davis  80
   Davis   -> Anstis 10
-  Roberts -> Anstis 2
+  Roberts -> Anstis  2
 
 [Madagascar] green
-  Kidd    -> Avery  45
-  Avery   -> Tew    8
-  Tew     -> Kidd   2
+  Kidd  -> Avery 45
+  Avery -> Tew    8
+  Tew   -> Kidd   2
 
 [Barbary Coast] purple
-  Reis   -> Barbarossa 50
-  Reis   -> Dragut     5
-  Barbarossa -> Dragut 12
+  Reis       -> Barbarossa 50
+  Reis       -> Dragut      5
+  Barbarossa -> Dragut     12
 
-Blackbeard -> Roberts  4
-Avery -> Blackbeard    25
-Roberts -> Reis        7
+Blackbeard -> Roberts     4
+Avery      -> Blackbeard 25
+Roberts    -> Reis        7
 ```
 
 ## Overview

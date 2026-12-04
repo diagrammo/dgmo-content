@@ -1,47 +1,46 @@
-org The Revenge — Crew by Watch
-sub-node-label Hands
+org The Dread Fleet — Teams Afloat
+active-tag Rank
+sub-node-label Crew
 show-sub-node-count
-hide Watch
 
-tag Watch as w
-  Command red
-  Larboard blue
-  Starboard green
-  Gun Deck orange
+tag Rank as r
+  Captain red
+  FirstMate orange
+  Quartermaster yellow
+  Bosun green
+  Gunner teal
+  Sailor blue
+  Swab purple
 
-Captain Blackbeard w: Command
-  role: Captain
+tag Status as st
+  Loyal green
+  NewRecruit yellow
+  Turncoat red
 
-  [Quarterdeck]
-    goal: Set course, keep the articles
+Blackbeard r: Captain
+  role: Commodore
 
-    Quartermaster Bonnet w: Command
-      role: Quartermaster
-      Navigator Vane w: Command
-        role: Navigator
+  [Revenge]
+    goal: Flagship, forty guns
 
-  [Larboard Watch]
-    goal: Sails and helm, dusk to dawn
+    Anne Bonny r: FirstMate
+      [Gun Deck]
+        Cannonball Pete r: Gunner
+        Smokey Jack r: Gunner, st: NewRecruit
+        Powder Meg r: Swab, st: NewRecruit
+      [Boarding Party]
+        Cutlass Jim r: Bosun
+        Red Mary r: Sailor
+        One-Eyed Dan r: Sailor, st: Turncoat
 
-    Bosun Rackham w: Larboard
-      role: Bosun
-      Topman Hale w: Larboard
-      Helmsman Cobb w: Larboard
+  [Serpent]
+    goal: Fast sloop, scouts ahead
 
-  [Starboard Watch]
-    goal: Sails and helm, dawn to dusk
-
-    Bosun Read w: Starboard
-      role: Bosun
-      Topman Finch w: Starboard
-      Lookout Bonny w: Starboard
-
-  [Gun Deck]
-    goal: Twelve guns ready to engage
-
-    Master Gunner Roberts w: Gun Deck
-      role: Gunner
-      PowderMonkey Tam w: Gun Deck
-        role: PowderMonkey
-      PowderMonkey Kit w: Gun Deck
-        role: PowderMonkey
+    Long John r: FirstMate
+      [Rigging Crew]
+        Monkey Fist r: Bosun
+        Pegleg Pete r: Sailor
+        Crow Jane r: Sailor
+      [Navigation]
+        Stargazer Quinn r: Quartermaster
+        Compass Rose r: Swab, st: NewRecruit

@@ -1,5 +1,6 @@
 ```dgmo
 kanban Fleet Repairs by Ship
+lane-by Priority
 
 active-tag Ship
 
