@@ -478,14 +478,16 @@ x-axis Port
 y-axis Doubloons (000s)
 
 marker y 8 Captain's Quota
-era Nassau -> Port Royal Shakedown Run teal
-era Port Royal -> Havana Golden Haul orange
 
 Nassau      4.4 2.8 1.6
 Tortuga     6.5 3.2 2.0
 Port Royal  9.1 3.9 2.5
+  note "Cutlass Crew" Quota met · the galleon off Port Royal
 Havana     10.3 5.0 3.4
 Kingston   12.6 5.9 3.9
+  projected Estimate
+Cartagena  14.2 6.8 4.6
+Maracaibo  15.9 7.4 5.3
 ```
 
 ### Pie Chart

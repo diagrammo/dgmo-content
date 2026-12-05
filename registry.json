@@ -7027,7 +7027,7 @@
       "entity": "org-teams",
       "file": "examples/org/org-teams.dgmo",
       "isPrimary": true,
-      "status": "draft",
+      "status": "marquee",
       "placements": [
         {
           "surface": "docs",
@@ -7042,7 +7042,8 @@
           "role": "sampler"
         }
       ],
-      "stars": 4
+      "stars": 4,
+      "feedback": "this works"
     },
     {
       "id": "sequence-tags",
