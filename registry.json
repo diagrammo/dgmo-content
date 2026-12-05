@@ -5705,7 +5705,7 @@
       "entity": "line",
       "file": "examples/line/line.dgmo",
       "isPrimary": true,
-      "status": "draft",
+      "status": "marquee",
       "placements": [
         {
           "surface": "docs",
@@ -5719,7 +5719,8 @@
           "surface": "obsidian",
           "role": "sampler"
         }
-      ]
+      ],
+      "stars": 5
     },
     {
       "id": "line-area",
