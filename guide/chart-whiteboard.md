@@ -97,6 +97,7 @@ One line is one element, and it starts with what it is.
 | `ink <colour> <width> <code>`                   | One pen stroke, written by the canvas  |
 
 - **Positions are pixels.** `at:` is the top-left corner. Numbers are whole and may be negative, because the board has no edge.
+- **Label a connection on the arrow or line itself**, one arrow per connection, not in a separate `text` beside it. The label starts at the midpoint and slides clear of shapes and other lines. A zone is one `rectangle` with `fill: outline`, not four lines.
 - **Labels are optional** on shapes, notes, arrows and lines. A shape's label is centred inside it and wraps to the shape's width, so a long label never spills out of its box.
 - **Drawing order is by kind, then by line.** Elements draw in four bands, bottom to top: images; shapes, sticky notes, arrows and lines; text; ink. A band always draws above the one before it. Inside a band, a later line draws on top of an earlier one, so a note can sit over an arrow or under a shape. An arrow always draws above the boxes it connects; moving a line moves its element only within its band.
 - **Dashed strokes.** Add `style: dashed` to an arrow or a line to draw it dashed — handy for a maybe, or an optional step. Leave it off for a solid stroke; `dashed` is the only style you write.
