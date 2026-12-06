@@ -2,28 +2,28 @@
 
 ```dgmo
 whiteboard Pirate web shop brainstorm
-tag Meaning
+tag Meaning as m
   Pages blue
   Money green
   Cargo orange
   Trouble red
-rectangle Home at: 300 20, size: 160 70, color: blue, fill: solid
-rectangle Cutlass catalog at: 40 160, size: 170 70, color: blue
-rectangle Ship models at: 300 160, size: 170 70, color: blue
-rectangle Parrot supplies at: 560 160, size: 170 70, color: red, style: dashed
-database Orders at: 300 310, size: 160 100, color: green
-ellipse Doubloons at: 560 320, size: 160 80, color: green
-file Price list at: 40 320, size: 130 100, color: red
-arrow from: 380 55, to: 125 195, color: blue, bend: 25
-arrow from: 380 55, to: 385 195, color: blue
-arrow from: 380 55, to: 650 195, color: blue, bend: -25
-arrow buy from: 385 195, to: 380 360, color: green
-arrow pay from: 380 360, to: 640 360, color: green
-line from: 105 370, to: 380 360, color: blue, style: dashed, bend: 30
-line from: 850 60, to: 440 55, color: orange, style: dashed, bend: -30
+rectangle Home at: 300 20, size: 160 70, m: Pages, fill: solid
+rectangle Cutlass catalog at: 40 160, size: 170 70, m: Pages
+rectangle Ship models at: 300 160, size: 170 70, m: Pages
+rectangle Parrot supplies at: 560 160, size: 170 70, m: Trouble, style: dashed
+database Orders at: 300 310, size: 160 100, m: Money
+ellipse Doubloons at: 560 320, size: 160 80, m: Money
+file Price list at: 40 320, size: 130 100, m: Trouble
+arrow from: 380 55, to: 125 195, m: Pages, bend: 25
+arrow from: 380 55, to: 385 195, m: Pages
+arrow from: 380 55, to: 650 195, m: Pages, bend: -25
+arrow buy from: 385 195, to: 380 360, m: Money
+arrow pay from: 380 360, to: 640 360, m: Money
+line from: 105 370, to: 380 360, m: Pages, style: dashed, bend: 30
+line from: 850 60, to: 440 55, m: Cargo, style: dashed, bend: -30
 note Free shipping to every port at: 800 20
 note Price list is stale at: 40 450, size: 170 70
-text crew gets a cut at: 590 448, color: orange
+text crew gets a cut at: 590 448, m: Cargo
 ink green 3 AcYIlgUUDAsEDAsEEAkEDgkDEgcDEAcAKAsGFAMEFgEAKgEFIgIAJgoBIAwCDgYCEgwEFhIEDA4CBgwABgwDBAwAAhABAAwEAQ4GAxAEBQoCCRAADRIBCwoEDwwEEQoAFQwBGQgAFQgBFwQAGQIBFQACHQEBHwMBDwMAEQcBFQkAEQkACQkBDQ0BCxEBBQ0CAw0AAREABBMFBA0DCA8ACg8FDg8BEAsAFA0GEgcAFgcCGAcT
 ink orange 3 AYoE3AMYESgEAQIF
 ink orange 3 AZYE8AMYBQAIFQQCEQIV
@@ -130,6 +130,21 @@ Notes sit on a layer of their own. Add `no-notes` to hide every note when the bo
 ## Colours
 
 Add `color:` with a colour name: `red`, `green`, `blue`, `teal`, `purple`, `orange`, `yellow`, `cyan` or `gray`. Leave it off for `ink`, the default — near-black on a light background and near-white on a dark one. A note is the exception: it is `yellow` unless you say otherwise. Every colour follows the palette and the light or dark theme, like every other diagram.
+
+When a colour means something, give the meaning its colour once and let each element name the meaning. A `tag` block lists the meanings, each with its colour; an element writes the block's alias and the meaning (`k: Service`) where it would write `color:`. Change the colour on the meaning's line and everything that names it changes with it:
+
+```dgmo
+whiteboard Fleet
+tag Kind as k
+  Ship blue
+  Port green
+rectangle Black Pearl at: 0 0, size: 160 70, k: Ship
+rectangle Interceptor at: 0 120, size: 160 70, k: Ship
+ellipse Tortuga at: 240 60, size: 160 80, k: Port
+rectangle Unsorted at: 480 60, size: 160 70, color: orange
+```
+
+The legend above the board names each colour by its meaning. A plain `color:` is still fine for a colour that means nothing yet. On the canvas, naming a colour in the legend turns everything in that colour into an element that names the meaning; recolouring every element of a meaning together moves the meaning to the new colour.
 
 ## Shape sets
 
