@@ -93,7 +93,7 @@ One line is one element, and it starts with what it is.
 | `arrow <label> from: X Y, to: X Y`              | A straight arrow; the head is at `to:` |
 | `line <label> from: X Y, to: X Y`               | A straight line with no head           |
 | `text <words> at: X Y`                          | Free text                              |
-| `image <file or https link> at: X Y, size: W H` | A pasted picture                       |
+| `image <file path> at: X Y, size: W H`          | A pasted picture                       |
 | `ink <colour> <width> <code>`                   | One pen stroke, written by the canvas  |
 
 - **Positions are pixels.** `at:` is the top-left corner. Numbers are whole and may be negative, because the board has no edge.
@@ -169,11 +169,11 @@ The **network** set has `router`, `switch`, `firewall`, `server`, `access-point`
 
 ## Images
 
-An `image` line shows a picture: `image https://example.com/sketch.png at: 600 200, size: 250 170`. The reference is an `https://` link or a file path beside the diagram. Where a picture cannot be loaded, the board shows a plain box marked _image not uploaded_ instead — nothing breaks. The canvas cannot paste or drop pictures yet; add them as a line in the text.
+An `image` line shows a picture saved beside the diagram: `image crew-board.assets/sketch.webp at: 600 200, size: 250 170`. The reference is a file path relative to the diagram. A web link is not a picture reference: a line naming one, `https://` or any other, is skipped with a warning. Where a picture cannot be loaded, the board shows a plain box marked _image not uploaded_ instead — nothing breaks. The canvas cannot paste or drop pictures yet; add them as a line in the text.
 
 ## Using AI
 
-AI assistants can write and edit the boxes, notes, arrows, lines and text of a whiteboard. They never write pen strokes: a stroke's code only comes from drawing it.
+AI assistants can write and edit the boxes, notes, arrows, lines and text of a whiteboard. They never write pen strokes or images: a stroke's code only comes from drawing it, and an `image` line names a picture file that only you can put beside the diagram.
 
 ## Tips
 

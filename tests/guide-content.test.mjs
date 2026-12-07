@@ -345,6 +345,19 @@ const DOCUMENTED = [
     verifiedAgainst: 'dgmo src/charts-d3/pie.ts and waffle.ts (row colour, else palette) at a29330ae (#2314)',
     on: '2026-11-24',
   },
+  {
+    what: 'a whiteboard image ref is a file path, and a web link is skipped with a warning',
+    file: 'guide/chart-whiteboard.md',
+    contains: [
+      '`image <file path> at: X Y, size: W H`',
+      'The reference is a file path relative to the diagram.',
+      'a line naming one, `https://` or any other, is skipped with a warning',
+      'They never write pen strokes or images',
+    ],
+    why: 'dgmo stopped drawing https image refs (#2720, owner 2026-12-02: no DMCA exposure); every URL warns W_WHITEBOARD_BAD_IMAGE_REF and the line is skipped, and a generator never writes an image line.',
+    verifiedAgainst: 'dgmo src/whiteboard/diagnostics.ts at 3b7dd7d9; root docs/dgmo-language-spec.md §39 and §39.5 at 3da04ae1 (#2720)',
+    on: '2026-12-07',
+  },
 ];
 
 /**
@@ -429,5 +442,23 @@ test('no guide page gives a Homebrew install command', () => {
     offenders,
     [],
     `These guide pages still print a Homebrew install command: ${offenders.join(', ')}. Lead with npm and link https://diagrammo.app/dev#cli for Homebrew and pacman.`,
+  );
+});
+
+/**
+ * A whiteboard image line naming a web link. dgmo draws no URL image ref
+ * (#2720): it warns W_WHITEBOARD_BAD_IMAGE_REF and skips the line, so a guide
+ * that shows one teaches a line that draws nothing.
+ */
+const URL_IMAGE_LINE = /\bimage\s+[a-z][a-z0-9+.-]*:\/\//i;
+
+test('no guide page shows an image line with a web link', () => {
+  const pages = guidePages();
+  assert.ok(pages.length > 0, 'guide/ holds no .md pages — the sweep would pass by finding nothing.');
+  const offenders = pages.filter((p) => URL_IMAGE_LINE.test(read(p)));
+  assert.deepEqual(
+    offenders,
+    [],
+    `These guide pages show an image line with a web link: ${offenders.join(', ')}. An image ref is a file path relative to the diagram; every URL is skipped with a warning (#2720).`,
   );
 });
