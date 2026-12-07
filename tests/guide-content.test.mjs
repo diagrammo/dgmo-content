@@ -353,9 +353,11 @@ const DOCUMENTED = [
       'The reference is a file path relative to the diagram.',
       'a line naming one, `https://` or any other, is skipped with a warning',
       'They never write pen strokes or images',
+      'The desktop app and the web editor do not show picture files yet',
+      'a PNG or PDF takes all of them but `.webp`, which shows the box there',
     ],
     why: 'dgmo stopped drawing https image refs (#2720, owner 2026-12-02: no DMCA exposure); every URL warns W_WHITEBOARD_BAD_IMAGE_REF and the line is skipped, and a generator never writes an image line.',
-    verifiedAgainst: 'dgmo src/whiteboard/diagnostics.ts at 3b7dd7d9; root docs/dgmo-language-spec.md §39 and §39.5 at 3da04ae1 (#2720)',
+    verifiedAgainst: 'dgmo src/whiteboard/diagnostics.ts and src/cli.ts (cliImageResolver, IMAGE_MIME) at 3b7dd7d9; diagrammo-app WhiteboardCanvas.tsx image case (https only, else the placeholder; and the parser now refuses https); root docs/dgmo-language-spec.md §39 and §39.5 at 3da04ae1 (#2720)',
     on: '2026-12-07',
   },
 ];
@@ -450,7 +452,7 @@ test('no guide page gives a Homebrew install command', () => {
  * (#2720): it warns W_WHITEBOARD_BAD_IMAGE_REF and skips the line, so a guide
  * that shows one teaches a line that draws nothing.
  */
-const URL_IMAGE_LINE = /\bimage\s+[a-z][a-z0-9+.-]*:\/\//i;
+const URL_IMAGE_LINE = /\bimage\s+(?:[a-z][a-z0-9+.-]*:\/\/|data:)/i;
 
 test('no guide page shows an image line with a web link', () => {
   const pages = guidePages();

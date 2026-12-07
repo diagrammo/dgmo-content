@@ -169,7 +169,9 @@ The **network** set has `router`, `switch`, `firewall`, `server`, `access-point`
 
 ## Images
 
-An `image` line shows a picture saved beside the diagram: `image crew-board.assets/sketch.webp at: 600 200, size: 250 170`. The reference is a file path relative to the diagram. A web link is not a picture reference: a line naming one, `https://` or any other, is skipped with a warning. Where a picture cannot be loaded, the board shows a plain box marked _image not uploaded_ instead — nothing breaks. The canvas cannot paste or drop pictures yet; add them as a line in the text.
+An `image` line names a picture file saved beside the diagram: `image crew-board.assets/sketch.webp at: 600 200, size: 250 170`. The reference is a file path relative to the diagram. A web link is not a picture reference: a line naming one, `https://` or any other, is skipped with a warning.
+
+The desktop app and the web editor do not show picture files yet: every `image` line draws there as a plain box marked _image not uploaded_, and nothing breaks. The `dgmo` command draws the picture from the file. An SVG takes `.webp`, `.png`, `.jpg`, `.jpeg`, `.gif` and `.svg` files; a PNG or PDF takes all of them but `.webp`, which shows the box there. A missing file shows the box too. The canvas cannot paste or drop pictures yet; add them as a line in the text.
 
 ## Using AI
 
