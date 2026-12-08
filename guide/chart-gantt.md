@@ -329,7 +329,7 @@ An embed (a docs site, an Obsidian note, a shared link) has no swimlane picker. 
 | Setting          | Description                                              | Default    |
 | ---------------- | -------------------------------------------------------- | ---------- |
 | `start-date`     | Project start date (`YYYY-MM-DD`)                        | Today      |
-| `today-marker`   | Show today marker (bare keyword or `YYYY-MM-DD`)         | off        |
+| `now-marker`     | Mark a moment: `now`, a date, a time, or both; then optional caption and colour | off |
 | `critical-path`  | Include critical-path data for the interactive viewer; the viewer toggle starts off | off |
 | `no-dependencies`| Leave the dependency arrows out (scheduling still follows them) | arrows drawn |
 | `sort`           | Task layout: `tag` or `tag:GroupName` for swimlanes      | `default`  |

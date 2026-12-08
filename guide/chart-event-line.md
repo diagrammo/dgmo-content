@@ -130,7 +130,7 @@ now-marker 2025-06-15
 | `side above` / `side below` | place all cards on one side instead of alternating |
 | `no-box` | card-less slide style: title and date on a filled, tag-tinted shelf with the description below; no border or divider rule |
 | `no-legend` | hide the tag legend |
-| `now` / `now <date>` | mark "today" — a red pin captioned with its date, plus a dotted today-line (to-scale only; see [The now marker](#the-now-marker)) |
+| `now-marker <value>` | mark a moment — a red pin captioned with its date, plus a dotted today-line (to-scale only; see [The now marker](#the-now-marker)) |
 
 ### Date directives
 
