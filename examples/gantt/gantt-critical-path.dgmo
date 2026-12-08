@@ -1,6 +1,6 @@
 gantt Voyage to Cutlass Cay — Critical Path
 start-date 1718-06-01
-today-marker 1718-06-20
+now-marker 1718-06-20
 critical-path
 
 tag Crew as c

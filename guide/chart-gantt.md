@@ -1,7 +1,7 @@
 ```dgmo
 gantt Blackbeard's Blockade — 1718
 start-date 1718-05-01
-today-marker 1718-05-15
+now-marker 1718-05-15
 critical-path
 
 tag Role as r
@@ -361,7 +361,7 @@ Sprint mode adds alternating sprint bands, numbered sprint labels, and dashed bo
 
 Groups are more than headings: each group row has a shaded band, accent stripe, disclosure glyph, and roll-up bar. Collapsing one replaces its task rows with a synthesized `Name NN%` summary.
 
-Task labels begin with a coloured `●` (task) or `◆` (milestone). The name sits in the label column; a bar carries it too only when the column has to cut it short, and that bar copy truncates with an ellipsis when space is tight and disappears when it cannot fit. A dated `today-marker` is still captioned literally `Today`, and is silently omitted when its date falls outside the chart span.
+Task labels begin with a coloured `●` (task) or `◆` (milestone). The name sits in the label column; a bar carries it too only when the column has to cut it short, and that bar copy truncates with an ellipsis when space is tight and disappears when it cannot fit. A `now-marker` draws a red full-height line with a tab that shows the date (or the minute, on a chart with times); a caption or a colour after the value replaces either. Outside the chart span it stands past the edge with a break and the distance.
 
 ## Comments
 
@@ -412,7 +412,7 @@ Hull Repairs 30bd
 ```dgmo
 gantt Voyage to Treasure Island
 start-date 2024-01-15
-today-marker 2024-03-01
+now-marker 2024-03-01
 critical-path
 
 tag Crew as c

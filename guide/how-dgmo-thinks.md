@@ -499,7 +499,7 @@ Configuration goes at the top of the diagram as plain keywords. The chart-type g
 ```dgmo-source
 gantt Product Launch
 start-date 2026-03-15
-today-marker
+now-marker now
 critical-path
 no-dependencies
 active-tag Team

@@ -111,16 +111,16 @@ A `TBD` event reads as **pending**: a hollow dot, a faded leader, and a `TBD` ca
 
 ## The now marker
 
-Mark "today" on the timeline with a `now` line:
+Mark the present, or any moment, with a `now-marker` line:
 
 ```
 event-line Platform Roadmap
-now 2025-06
+now-marker 2025-06-15
 2024-01 Auth rebuild
 2025-11 Team spaces
 ```
 
-`now` alone tracks the **current date** — the marker slides as time passes. `now <date>` **pins** it to an explicit date (deterministic, snapshot-safe); a trailing token overrides the caption (`now 2025-06 Today`). If that token is a named colour, it colours the marker instead of becoming the caption (`now 2025-06 green`). It renders as a palette-red diamond by default, planted on the spine with a small tab, plus a dotted today line whose gradient is strongest at the axis and fades away from it. **The tab prints the date the pin resolved to** — `Jun 2025` for the pinned example above, today's date for a bare `now` — so a reader can tell a diagram that redraws from a picture of one that stopped. Hover the marker in the desktop app to extend the line full-height. Because it rides the date axis it is drawn **only on a to-scale timeline** (every event dated); under `no-scale` or when any event is undated it is ignored. A `now` past the last dated event rides out onto a trailing-`TBD` open horizon if there is one, else clamps to the last event.
+`now-marker now` tracks the **current date** — the marker slides as time passes. `now-marker <date>` **pins** it to an explicit day (deterministic, snapshot-safe); a trailing token overrides the caption (`now-marker 2025-06-15 Launch`). If that token is a named colour, it colours the marker instead of becoming the caption (`now-marker 2025-06-15 green`). A bare `now-marker` is an error: write `now-marker now`. It renders as a palette-red diamond by default, planted on the spine with a small tab, plus a dotted today line whose gradient is strongest at the axis and fades away from it. **The tab prints the date the pin resolved to** — `Jun 15` for the pinned example above, today's date for `now-marker now` — so a reader can tell a diagram that redraws from a picture of one that stopped. Hover the marker in the desktop app to extend the line full-height. Because it rides the date axis it is drawn **only on a to-scale timeline** (every event dated); under `no-scale` or when any event is undated it is ignored. A marker past the last dated event rides out onto a trailing-`TBD` open horizon if there is one; otherwise, outside the span, it stands past the edge with a break and the distance.
 
 ## Directives
 

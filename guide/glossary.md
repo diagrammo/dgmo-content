@@ -62,7 +62,7 @@ Directives come in two shapes. A **bare** directive is a single word that switch
 
 ```dgmo
 gantt Voyage Plan
-today-marker
+critical-path
 
 Provision Ship 10bd
 ```
@@ -100,7 +100,7 @@ The word matters because some chart types decide what a line means by looking at
 
 ### Bare
 
-Written on its own, with nothing after it. A **bare directive** is the keyword on its own (`today-marker`). A **bare color** is a color name with no `color:` label in front of it (`[Done] green`). "Bare" is the opposite of writing `key: value`.
+Written on its own, with nothing after it. A **bare directive** is the keyword on its own (`critical-path`). A **bare color** is a color name with no `color:` label in front of it (`[Done] green`). "Bare" is the opposite of writing `key: value`.
 
 *Where you meet it:* kanban, pyramid, ring, gantt, and the directive lists in most guides.
 
@@ -391,7 +391,7 @@ Drawing the picture, once the text has been read. A file can parse without compl
 
 ### Toggle
 
-A directive that is either on or off, with no value — `today-marker`, `critical-path`, `no-legend`.
+A directive that is either on or off, with no value — `critical-path`, `no-legend`.
 
 ### Validate / check
 

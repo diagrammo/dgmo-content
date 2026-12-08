@@ -3,7 +3,7 @@ start-date 1718-03-02
 sprint-length 2w
 sprint-number 4
 sprint-start 1718-03-02
-today-marker 1718-04-02
+now-marker 1718-04-02
 
 tag Crew as c
   Bosun blue
