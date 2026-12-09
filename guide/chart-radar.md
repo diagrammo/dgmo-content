@@ -23,6 +23,7 @@ Plots several measures on axes radiating from a center, tracing a shape that pro
 - **[`bar`](chart-bar.md)** — the individual numbers need to be read accurately, or your measures are in different units and can't be normalized honestly.
 - **[`heatmap`](chart-heatmap.md)** — you're profiling many subjects × many attributes rather than one or two.
 - **[`polar-area`](chart-polar-area.md)** — each label is a separate thing with its own size, not an attribute of one subject forming a profile.
+- [`comparison`](chart-comparison.md) — the options need a mark, a number or a note per criterion, and the reader wants to see each cell, not a shape.
 
 ## Syntax
 

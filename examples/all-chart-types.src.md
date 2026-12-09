@@ -102,6 +102,10 @@ const plunder = ships.reduce((sum, s) => sum + s.gold, 0);
 
 ![[waterfall/waterfall.dgmo]]
 
+### Comparison
+
+![[comparison/comparison.dgmo]]
+
 ### Dot
 
 ![[dot/dot.dgmo]]

@@ -1,0 +1,27 @@
+comparison Raising the Jolly Roger flag
+direction-tb
+scale pugh
+criteria
+  [Looks] blue
+    Seen from afar
+    Frightens the navy
+  [Cost] orange
+    Sailcloth  lower-better
+    Days to stitch  lower-better
+
+Skull and crossbones
+  Seen: same
+  Frightens: same
+  Sailcloth: $40
+  Days: 3
+Red flag  highlight
+  Seen: better
+    Red carries across open water
+  Frightens: better
+  Sailcloth: $65
+  Days: 5
+Plain black
+  Seen: worse
+  Frightens: worse
+  Sailcloth: $25
+  Days: 1

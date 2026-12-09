@@ -767,6 +767,16 @@
         "compare-values"
       ],
       "file": "chart-dot.md"
+    },
+    {
+      "slug": "chart-comparison",
+      "title": "Comparison",
+      "group": "data",
+      "subhead": "compare-values",
+      "intent": [
+        "compare-values"
+      ],
+      "file": "chart-comparison.md"
     }
   ]
 }

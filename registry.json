@@ -4668,6 +4668,57 @@
       ],
       "guidance": "Make the largest and smallest terms differ enough in size to read at a glance — set an explicit `size <min> <max>` when raw weights are bunched together. Keep to the signal terms: cap the list (~30–40) and drop filler words.",
       "description": "Term frequency visualization"
+    },
+    {
+      "id": "comparison",
+      "kind": "type",
+      "base": null,
+      "name": "Comparison",
+      "family": "data",
+      "intent": [
+        "compare-values"
+      ],
+      "produces": null,
+      "keywords": [
+        {
+          "text": "comparison table",
+          "kind": "trigger"
+        },
+        {
+          "text": "comparison matrix",
+          "kind": "trigger"
+        },
+        {
+          "text": "feature comparison",
+          "kind": "trigger"
+        },
+        {
+          "text": "harvey balls",
+          "kind": "trigger"
+        },
+        {
+          "text": "pugh matrix",
+          "kind": "trigger"
+        },
+        {
+          "text": "options vs criteria",
+          "kind": "trigger"
+        },
+        {
+          "text": "build vs buy",
+          "kind": "trigger"
+        },
+        {
+          "text": "vendor evaluation",
+          "kind": "trigger"
+        },
+        {
+          "text": "decision matrix",
+          "kind": "trigger"
+        }
+      ],
+      "guidance": "Use a comparison to weigh a few options on a handful of criteria. Pick one scale for most rows and give a row its own with `scale:` only when it measures something else. Keep cells to a mark, a number or two or three words, and put the reason in a note under the cell. Highlight the recommended option.",
+      "description": "Options by criteria table — Harvey balls, checks, stars, numbers and short notes in each cell"
     }
   ],
   "examples": [
@@ -7154,6 +7205,66 @@
         }
       ],
       "stars": 4
+    },
+    {
+      "id": "comparison",
+      "entity": "comparison",
+      "file": "examples/comparison/comparison.dgmo",
+      "isPrimary": true,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        },
+        {
+          "surface": "new-file",
+          "role": "starter"
+        },
+        {
+          "surface": "obsidian",
+          "role": "sampler"
+        }
+      ]
+    },
+    {
+      "id": "comparison-presets",
+      "entity": "comparison",
+      "file": "examples/comparison/comparison-presets.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
+    },
+    {
+      "id": "comparison-custom-scale",
+      "entity": "comparison",
+      "file": "examples/comparison/comparison-custom-scale.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
+    },
+    {
+      "id": "comparison-groups",
+      "entity": "comparison",
+      "file": "examples/comparison/comparison-groups.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
     }
   ]
 }

@@ -440,6 +440,43 @@ Harbour Bribes -40
 Autumn Voyage total
 ```
 
+### Comparison
+
+```dgmo
+comparison Which ship should the crew buy
+scale harvey
+tag Refit marks arrows
+  Slow
+  Fair
+  Quick
+criteria
+  Holds the whole crew
+  Outruns the navy
+  Guns  higher-better
+  Cost in doubloons  lower-better
+  Refit time  scale: Refit
+
+Galleon
+  Holds: full
+  Outruns: none
+  Guns: 40
+  Cost: 9,000
+  Refit: Slow
+Brigantine  highlight
+  Holds: three-quarter
+    Fifty hands, hammocks double up
+  Outruns: three-quarter
+  Guns: 16
+  Cost: 5,500
+  Refit: Quick
+Sloop
+  Holds: quarter
+  Outruns: full
+  Guns: 8
+  Cost: 2,800
+  Refit: Quick
+```
+
 ### Dot
 
 ```dgmo

@@ -36,6 +36,7 @@ A bar chart compares a value across categories using **length** — the most dir
 - [`goal`](chart-goal.md) — one number against one target, rather than several numbers compared.
 - [`polar-area`](chart-polar-area.md) — you want the same one-value-per-item comparison drawn radially. It reads as a shape rather than a ruler, so use `bar` whenever the numbers must be compared precisely.
 - [`venn`](chart-venn.md) — an item can belong to more than one category at once. Bar assumes each item lands in exactly one.
+- [`comparison`](chart-comparison.md) — each item has several judgements, marks or numbers across a few criteria, and you want a table, not one bar per item.
 
 ## Syntax
 

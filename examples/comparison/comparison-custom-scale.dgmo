@@ -1,0 +1,31 @@
+comparison Picking a first mate
+tag Fit as f marks checks
+  Gap
+  Partly
+  Meets
+tag Grit as g marks stars colored
+  Faint
+  Weak
+  Fair
+  Strong
+  Fearless
+tag Risk as r
+  Low green
+  High red
+criteria
+  Reads charts  scale: Fit
+  Keeps order below deck  scale: Fit
+  Nerve in a storm  scale: Grit
+
+Mary Read  highlight
+  Reads: Meets
+  Keeps: Partly
+  Nerve: Fearless
+Calico Jack
+  Reads: Gap
+  Keeps: Meets, r: High
+  Nerve: Fair
+Anne Bonny
+  Reads: Partly
+  Keeps: Meets, r: Low
+  Nerve: Strong

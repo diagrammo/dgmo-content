@@ -1,0 +1,35 @@
+comparison Choosing a harbour for the winter
+scale check
+criteria
+  Safe from storms
+  Sells powder
+  Friendly governor
+  Fresh water  scale: stars
+  Mood of the locals  scale: trend
+  Pirate-friendly  scale: status
+  Overall  scale: score
+
+Tortuga
+  Safe: yes
+  Sells: yes
+  Friendly: partly
+  Fresh water: 4/5
+  Mood: up
+  Pirate-friendly: green
+  Overall: 5
+Nassau  highlight
+  Safe: partly
+  Sells: yes
+  Friendly: no
+  Fresh water: 3/5
+  Mood: flat
+  Pirate-friendly: amber
+  Overall: 3
+Port Royal
+  Safe: yes
+  Sells: no
+  Friendly: no
+  Fresh water: 5/5
+  Mood: down
+  Pirate-friendly: red
+  Overall: 1
