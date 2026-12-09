@@ -4711,10 +4711,6 @@
         {
           "text": "vendor evaluation",
           "kind": "trigger"
-        },
-        {
-          "text": "decision matrix",
-          "kind": "trigger"
         }
       ],
       "guidance": "Use a comparison to weigh a few options on a handful of criteria. Pick one scale for most rows and give a row its own with `scale:` only when it measures something else. Keep cells to a mark, a number or two or three words, and put the reason in a note under the cell. Highlight the recommended option.",
