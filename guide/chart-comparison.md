@@ -20,7 +20,8 @@ Galleon
   Guns: 40
   Cost: 9,000
   Refit: Slow
-Brigantine  highlight
+Brigantine
+  highlight
   Holds: three-quarter
     Fifty hands, hammocks double up
   Outruns: three-quarter
@@ -56,7 +57,8 @@ criteria
 Option A
   First: full
   Second: half
-Option B  highlight
+Option B
+  highlight
   First: none
   Second: full
     A note under this cell
@@ -65,7 +67,8 @@ Option B  highlight
 | Line | Does |
 | ---- | ---- |
 | `criteria` | Starts the criteria block. One criterion per indented line |
-| `Name  highlight` | An option (a column-1 line after the criteria). `highlight` fills its column |
+| `Name` | An option (a column-1 line after the criteria), its name read whole |
+| `  highlight [colour]` | Indented under an option: fills its column, in the colour named (yellow by default) |
 | `Criterion: value` | A cell, indented under an option. The criterion is its full name or its first letters, enough to name one alone (`Handles` for `Handles 2 TB a night`) |
 | indented line under a cell | The cell's note: small and muted. Shows at most three lines, then `…` |
 
@@ -108,7 +111,8 @@ Tortuga
   Mood: up
   Pirate-friendly: green
   Overall: 5
-Nassau  highlight
+Nassau
+  highlight
   Safe: partly
   Sells: yes
   Friendly: no
@@ -168,7 +172,8 @@ criteria
   Keeps order below deck  scale: Fit
   Nerve in a storm  scale: Grit
 
-Mary Read  highlight
+Mary Read
+  highlight
   Reads: Meets
   Keeps: Partly
   Nerve: Fearless
@@ -209,7 +214,8 @@ Skull and crossbones
   Frightens: same
   Sailcloth: $40
   Days: 3
-Red flag  highlight
+Red flag
+  highlight
   Seen: better
     Red carries across open water
   Frightens: better
