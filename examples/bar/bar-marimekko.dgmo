@@ -10,7 +10,7 @@ stack
   Spices  green
   Cloth   gray
 
-// sea          width  Gold Silver Spices Cloth
+// name width values
 Caribbean        45%   40   28     12     20
 Atlantic         25%   22   34     14     30
 Indian Ocean     20%   18   12     46     24

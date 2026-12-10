@@ -1,7 +1,7 @@
 arc Pirate Alliance Network
 order group
 
-// From Nassau to Madagascar: each pirate sits with the waters they sailed.
+// Grouped by waters
 [Bahamas] blue
   Hornigold -> Jennings 4
   Hornigold -> Vane     3

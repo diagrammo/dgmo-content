@@ -2,7 +2,8 @@ arc Who Sailed With Whom
 layout chord
 order group
 
-// Grouped by how each captain's story ended. Weight = voyages sailed together.
+// By captain's fate
+// Weight = voyages
 [Pardoned] green
   Hornigold -> Jennings 6
   Hornigold -> Burgess  4

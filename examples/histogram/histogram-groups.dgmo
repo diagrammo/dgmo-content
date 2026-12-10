@@ -1,5 +1,6 @@
 histogram Doubloons per Raid
-// Try: remove `percent` to see raw counts instead of shares
+// Drop `percent`
+// for raw counts
 x-axis Doubloons
 y-axis Share of raids
 bin-width 50

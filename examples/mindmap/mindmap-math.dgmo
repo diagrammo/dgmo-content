@@ -1,6 +1,8 @@
 mindmap The Navigator's Reckoning
 
-// `$…$` turns into plain text math: ^ raises, _ lowers, \times and \alpha are symbols.
+// `$…$` is math
+// ^ up, _ down
+// \times → ×
 Dead Reckoning
   description: Where we are, from where we were — $d = v \times t$
   Speed $v$ in knots

@@ -1,6 +1,7 @@
 boxes-and-lines Fleet Morale After the Storm
 
-// Two-colour heat ramp: red = mutinous, green = loyal.
+// red = mutinous
+// green = loyal
 heat Morale red green
 
 [Nassau Squadron]
