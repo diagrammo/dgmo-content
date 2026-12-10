@@ -5,7 +5,8 @@ x-axis Seconds after broadside 0..12
 y-axis Roll (degrees)
 fill
 
-// The heavy galleon rolls slow and deep; the sloop snaps back quick but rings longer.
+// Galleon: slow
+// Sloop: quick
 Galleon blue: 30*exp(-0.25*x)*sin(1.5*x)
 Sloop orange: 18*exp(-0.15*x)*sin(3*x)
 Calm sea green: 0

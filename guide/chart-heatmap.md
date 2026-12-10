@@ -2,7 +2,7 @@
 heatmap Pirate Activity by Sea Region
 columns Jan, Feb, Mar, Apr, May, Jun
 
-// label value1, value2, ...
+// name, then values
 Caribbean       5 4 5 3 4 5
 Atlantic        2 3 2 4 3 2
 Mediterranean   3 2 1 2 3 4
