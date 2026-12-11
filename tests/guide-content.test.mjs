@@ -368,6 +368,7 @@ const DOCUMENTED = [
       '### Extend a built-in scale',
       'a value you list overrides its own mark or colour, and a new value is added after the built-in ones',
       'adds `Blocked` as a purple dot, and draws `amber` orange',
+      'The legend line lists your new and changed values, and the ramp, never the `status` colour words.',
     ],
     why: 'dgmo a18678fe made a same-named tag group extend the built-in scale instead of replacing it (#2917); the guide still said "your scale replaces it".',
     verifiedAgainst: 'dgmo src/comparison/scales.ts and docs/language-reference.md at a18678fe; root docs/dgmo-language-spec.md §44.3 at 08430d35 (#2917)',
@@ -379,6 +380,7 @@ const DOCUMENTED = [
     contains: [
       "A mark with no colour of its own, a verdict preset's glyph included, draws in the tag's colour",
       'a mark on your own `dots` or `colored` ramp, a number or text keeps its colour and gets a dot',
+      'a `check` tick tagged `r: High` turns red, not green with a dot',
     ],
     why: 'dgmo a18678fe stopped tagDot drawing a dot beside a tagged verdict glyph; the glyph takes the tag colour (#2917).',
     verifiedAgainst: 'dgmo src/comparison/renderer.ts at a18678fe; root docs/dgmo-language-spec.md §44.4 at 08430d35 (#2917)',

@@ -194,11 +194,11 @@ Anne Bonny
 
 `Risk` has no `marks`, so it tints cells instead: add its value after the cell's value (`Keeps: Meets, r: High`). The first such group is active; `active-tag <Group>` picks another and `active-tag none` turns the tint off.
 
-A mark with no colour of its own, a verdict preset's glyph included, draws in the tag's colour: a `check` tick tagged `r: Low` turns blue, not green with a dot. A mark with a written or `status` colour, a mark on your own `dots` or `colored` ramp, a number or text keeps its colour and gets a dot in the tag's colour beside it.
+A mark with no colour of its own, a verdict preset's glyph included, draws in the tag's colour: a `check` tick tagged `r: High` turns red, not green with a dot. A mark with a written or `status` colour, a mark on your own `dots` or `colored` ramp, a number or text keeps its colour and gets a dot in the tag's colour beside it.
 
 ### Extend a built-in scale
 
-Name your scale like a built-in one, on its set, and it extends the built-in instead of replacing it. A bare `marks` takes the built-in's set. The built-in values keep their marks and colours, a value you list overrides its own mark or colour, and a new value is added after the built-in ones. A new value spreads like any declared value, so give it a mark word to place it (`sideways flat` on `trend`). A verdict preset keeps its ramp. The legend line lists your new and changed values, never the `status` colour words.
+Name your scale like a built-in one, on its set, and it extends the built-in instead of replacing it. A bare `marks` takes the built-in's set. The built-in values keep their marks and colours, a value you list overrides its own mark or colour, and a new value is added after the built-in ones. A new value spreads like any declared value, so give it a mark word to place it (`sideways flat` on `trend`). A verdict preset keeps its ramp. The legend line lists your new and changed values, and the ramp, never the `status` colour words.
 
 ```dgmo
 comparison Fitting out the fleet
