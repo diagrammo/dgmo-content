@@ -360,6 +360,30 @@ const DOCUMENTED = [
     verifiedAgainst: 'dgmo src/whiteboard/diagnostics.ts and src/cli.ts (cliImageResolver, IMAGE_MIME) at 3b7dd7d9; diagrammo-app WhiteboardCanvas.tsx image case (https only, else the placeholder; and the parser now refuses https); root docs/dgmo-language-spec.md §39 and §39.5 at 3da04ae1 (#2720)',
     on: '2026-12-07',
   },
+  {
+    what: 'a comparison scale named like a built-in one extends it on its set',
+    file: 'guide/chart-comparison.md',
+    contains: [
+      "on the built-in's set, your scale extends it (below). Named on another set (`tag Score marks circles`), it replaces the built-in.",
+      '### Extend a built-in scale',
+      'a value you list overrides its own mark or colour, and a new value is added after the built-in ones',
+      'adds `Blocked` as a purple dot, and draws `amber` orange',
+    ],
+    why: 'dgmo a18678fe made a same-named tag group extend the built-in scale instead of replacing it (#2917); the guide still said "your scale replaces it".',
+    verifiedAgainst: 'dgmo src/comparison/scales.ts and docs/language-reference.md at a18678fe; root docs/dgmo-language-spec.md §44.3 at 08430d35 (#2917)',
+    on: '2026-12-11',
+  },
+  {
+    what: 'a cell-colour tag recolours a verdict preset glyph instead of adding a dot',
+    file: 'guide/chart-comparison.md',
+    contains: [
+      "A mark with no colour of its own, a verdict preset's glyph included, draws in the tag's colour",
+      'a mark on your own `dots` or `colored` ramp, a number or text keeps its colour and gets a dot',
+    ],
+    why: 'dgmo a18678fe stopped tagDot drawing a dot beside a tagged verdict glyph; the glyph takes the tag colour (#2917).',
+    verifiedAgainst: 'dgmo src/comparison/renderer.ts at a18678fe; root docs/dgmo-language-spec.md §44.4 at 08430d35 (#2917)',
+    on: '2026-12-11',
+  },
 ];
 
 /**
@@ -403,6 +427,14 @@ test('every documented fact is stated on its page', async (t) => {
       }
     });
   }
+});
+
+test('the comparison guide no longer says a same-named scale replaces the built-in', () => {
+  // #2917: on its set, a same-named scale extends the built-in.
+  assert.ok(
+    !read('guide/chart-comparison.md').includes('your scale replaces it'),
+    'guide/chart-comparison.md still says a same-named scale replaces the built-in (#2917).',
+  );
 });
 
 const guidePages = () =>

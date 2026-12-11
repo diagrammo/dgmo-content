@@ -155,7 +155,7 @@ Each value line is `Value [colour] [mark-word]`. The values spread over the set'
 
 - **Colour** — a value's own colour wins, and it can be any palette colour (red, orange, yellow, green, blue, purple, teal, cyan, gray, black, white). With `colored`, or on `dots`, the values ramp red to yellow to green. Otherwise marks draw in the text colour. Every value shows in the legend with its colour, so `tag Work marks dots` with `Blocked red`, `In progress orange` and `Done green` is a status scale of your own.
 - **No default value** — a cell with no line stays blank.
-- **Same name as a built-in** — your scale replaces it.
+- **Same name as a built-in** — on the built-in's set, your scale extends it (below). Named on another set (`tag Score marks circles`), it replaces the built-in.
 
 ```dgmo
 comparison Picking a first mate
@@ -193,6 +193,42 @@ Anne Bonny
 ```
 
 `Risk` has no `marks`, so it tints cells instead: add its value after the cell's value (`Keeps: Meets, r: High`). The first such group is active; `active-tag <Group>` picks another and `active-tag none` turns the tint off.
+
+A mark with no colour of its own, a verdict preset's glyph included, draws in the tag's colour: a `check` tick tagged `r: Low` turns blue, not green with a dot. A mark with a written or `status` colour, a mark on your own `dots` or `colored` ramp, a number or text keeps its colour and gets a dot in the tag's colour beside it.
+
+### Extend a built-in scale
+
+Name your scale like a built-in one, on its set, and it extends the built-in instead of replacing it. A bare `marks` takes the built-in's set. The built-in values keep their marks and colours, a value you list overrides its own mark or colour, and a new value is added after the built-in ones. A new value spreads like any declared value, so give it a mark word to place it (`sideways flat` on `trend`). A verdict preset keeps its ramp. The legend line lists your new and changed values, never the `status` colour words.
+
+```dgmo
+comparison Fitting out the fleet
+tag Status marks
+  Blocked purple
+  amber orange
+tag Risk as r
+  Watch blue
+  Hot purple
+criteria
+  Hull sound  scale: status
+  Rigging  scale: status
+  Guns ready  scale: check
+
+Queen Anne's Revenge
+  highlight
+  Hull: green
+  Rigging: Blocked
+  Guns: yes, r: Watch
+Whydah
+  Hull: amber
+  Rigging: green
+  Guns: partly, r: Hot
+Fancy
+  Hull: red
+  Rigging: amber
+  Guns: no
+```
+
+`Status` keeps red, amber, green and every other palette colour, adds `Blocked` as a purple dot, and draws `amber` orange. The `Risk` tag draws the `check` glyphs blue and purple, with no dot beside them.
 
 ## Numbers
 
