@@ -215,6 +215,16 @@ Below the header, every date-bearing countdown draws a **calendar band** — a "
 
 Two markers hold everywhere: **today** (a solid blue chip — shifted to teal if your accent is itself blue) and the **event day** (a solid accent chip); the span between fills an accent "remaining" tint and elapsed cells fade to gray. Every shape carries a solid border and the same color convention across all tiers. Add `no-visual` to suppress the band and collapse to the header alone.
 
+## Compact — for notes and embeds
+
+Add `compact` to draw the countdown as one short row — the title and date, the big count, and a small calendar on the right — about half the height of the full chart. In a narrow column the calendar moves under the words. Add `no-visual` as well to keep only the title, date and count.
+
+```dgmo
+countdown Product Launch
+target 2027-03-15T09:30
+compact
+```
+
 ## Timed targets — the pivot
 
 When the resolved event carries a **time** — `target 2026-08-21T18:00`, or a recurring `since 2026-08-21T18:00` — the event instant is a **pivot**, not a stop. Days out, the human hero keeps its phrase and a live `HH:MM:SS` clock rides the sub-line. On the final day the hero becomes that ticking clock and the band turns into three **ring gauges** — hours · minutes · seconds. Past the instant the same clock and rings keep ticking **up**, the caption flipping "to go" → "ago". `expired <text>` still wins when set, freezing a fixed message instead of counting up.
