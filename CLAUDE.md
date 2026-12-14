@@ -2,6 +2,8 @@
 
 Shared content for the DGMO ecosystem — no build, no package, no dependencies. It ships three things as-is: `examples/` (one folder per chart type, `.dgmo` sources), `guide/` (one `chart-*.md` per type), and `registry.json`, the hand-curated canonical entity table (types, variants, keywords, guidance) that the guides and the MCP trigger vocabulary are projected from.
 
+`starter/start-here.dgmo` is the diagram a new account's first Cloud space is seeded with (#2944). 🔴 The Cloud Worker ships a COPY in `diagrammo-cloud/packages/cloud-api/src/content/start-here.ts`; its test fails when the two differ, so edit both in one go and redeploy the Worker.
+
 ## How it's consumed
 
 - **Marketing site** — git submodule at `diagrammo_app_site/content/`. The site builds from that **checked-out submodule**, i.e. the pinned commit — nothing in its `prebuild`/`build` runs `git submodule update --remote` (verified 2026-08-24; the `--remote` step belonged to the `deploy.yml` deleted 2026-08-18). Pushing here is therefore only step one; see the deploy path below.

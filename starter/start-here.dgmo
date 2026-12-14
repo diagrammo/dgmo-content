@@ -1,0 +1,21 @@
+boxes-and-lines Start here
+
+// This is your
+// space. Edit this
+// diagram or make
+// a new one.
+
+tag Who as w
+  You blue default
+  Others green
+
+You
+  -makes diagrams in-> [This space]
+
+[This space]
+  -live link-> Readers
+  -invite-> Teammates
+  Your diagrams description: Saved to your account. They open on any computer you sign in on.
+
+Readers w: Others, description: Anyone with the link sees the diagram. It updates as you edit.
+Teammates w: Others, description: They edit the same diagrams with you. Nobody gets a copy.
