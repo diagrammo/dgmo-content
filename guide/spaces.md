@@ -35,7 +35,7 @@ active-tag Reach
 Private file -Copy to a space-> Owner
 Owner -syncs-> Editor
 Owner -syncs-> Viewer
-Editor -Show and copy link-> Live link
+Editor -Show on the web and copy link-> Live link
 ```
 
 ## What a space holds

@@ -104,7 +104,7 @@ A live link always starts in the app, on a diagram somebody shows on the web. Th
 <ol id="ll-where-cap" class="ll-legend">
 <li><strong>Share</strong> — the arrow in the lower group of buttons on the left rail, or <strong>⌘E</strong> (<strong>Ctrl+E</strong> on Windows and Linux). It opens the Share dialog.</li>
 <li><strong>Show</strong> — in the dialog's <strong>Show on the web</strong> row. The diagram goes on the web and its link is copied to your clipboard.</li>
-<li><strong>The row's globe</strong> — from now on the diagram wears an amber globe in the file list. It only reports; hover it for the reminder. Right-clicking the row and choosing <strong>Show and copy link</strong> does steps 1 and 2 at once.</li>
+<li><strong>The row's globe</strong> — from now on the diagram wears an amber globe in the file list. It only reports; hover it for the reminder. Right-clicking the row and choosing <strong>Show on the web and copy link</strong> does steps 1 and 2 at once.</li>
 <li><strong>The rail's globe</strong> — lit whenever the open diagram is shown. Press it to copy the link again.</li>
 </ol>
 </figure>
