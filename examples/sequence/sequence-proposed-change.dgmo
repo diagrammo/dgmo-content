@@ -1,0 +1,10 @@
+sequence Show a proposed change
+tag Change as ch
+  Same gray
+  Added bold green
+  Removed struck faded red
+active-tag Change
+
+User -checkout-> Shop ch: Same
+Shop -score-> Risk ch: Added
+Shop -check-> Fraud ch: Removed
