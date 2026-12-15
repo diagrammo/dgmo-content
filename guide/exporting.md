@@ -179,7 +179,7 @@ A PDF has no transparent background. With `--theme transparent`, `dgmo` warns an
 - **`--json`** prints structured output for scripts instead of plain messages. With `--json`, a diagram error exits with a non-zero code. Without it, `dgmo` prints the errors and still writes a file that shows an error card.
 - **WebP images** cannot be drawn into a PNG. They show as placeholders, with one warning. Export SVG to keep them.
 
-## Share links
+## Snapshot links
 
 To hand someone a diagram without exporting a file at all:
 
@@ -194,7 +194,7 @@ dgmo share diagram.dgmo --no-copy    # print only, don't touch the clipboard
 dgmo share diagram.dgmo --json       # structured output for scripts
 ```
 
-Share links are ideal for review — paste one into a pull request, a chat message, or a ticket and the other person sees the rendered diagram *and* can edit it. Because the source is packed into the URL, very large diagrams can exceed the URL length limit; if that happens, export a file instead.
+Snapshot links are ideal for review — paste one into a pull request, a chat message, or a ticket and the other person sees the rendered diagram *and* can edit it. Because the source is packed into the URL, very large diagrams can exceed the URL length limit; if that happens, export a file instead.
 
 ## Exporting from the app
 

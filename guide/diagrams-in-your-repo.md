@@ -157,7 +157,7 @@ You can see a cache was introduced without rendering anything, and you can comme
 But a diff cannot show you an edge crossing something it shouldn't, a label that no longer fits, or a layout that got worse. For anything where the *picture* matters, the reviewer needs to see the picture. Three things help:
 
 - **Commit the rendered image alongside the source.** GitHub shows before/after for changed images in the Files tab, so the reviewer gets the visual for free. This is the highest-leverage option and the reason most repos commit output.
-- **Post a share link in the PR.** `dgmo share <file>` prints a URL that opens the diagram in the online editor, and copies the URL to your clipboard. In CI, add `--no-copy`. Paste the URL into the PR description and any reviewer can see the rendered result without checking the branch out.
+- **Post a snapshot link in the PR.** `dgmo share <file>` prints a URL that opens the diagram in the online editor, and copies the URL to your clipboard. In CI, add `--no-copy`. Paste the URL into the PR description and any reviewer can see the rendered result without checking the branch out.
 - **Render in your docs site preview.** If the diagram lives in a docs site with a deploy preview, the fence is rendered on the preview build and the reviewer looks at the real thing.
 
 ## GitHub does not render `.dgmo`
@@ -178,7 +178,7 @@ The workarounds, in order of how well they work:
 
 3. **Read the repo in Obsidian.** The Obsidian plugin renders `dgmo` fences live in Markdown notes, which is useful if your team already keeps engineering notes there.
 
-4. **Share links for one-off review.** `dgmo share` covers the "just look at this real quick" case in a PR comment without committing anything. To keep a diagram in a [space](spaces.md) instead of committing an image, `dgmo put` writes it there, using the space's key in `DGMO_API_KEY`.
+4. **Snapshot links for one-off review.** `dgmo share` covers the "just look at this real quick" case in a PR comment without committing anything. To keep a diagram in a [space](spaces.md) instead of committing an image, `dgmo put` writes it there, using the space's key in `DGMO_API_KEY`.
 
 There is no way to get a raw `.dgmo` fence rendering on github.com itself. Anyone who tells you otherwise is describing an image that got committed.
 

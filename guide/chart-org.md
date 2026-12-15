@@ -334,7 +334,7 @@ subtree** — so a team can override a company-wide default locally without
 editing the shared file.
 
 > Composition reads files from disk, so it works in the CLI and the desktop app.
-> A share link or an embedded fence has no filesystem — flatten the chart into a
+> A snapshot link or an embedded fence has no filesystem — flatten the chart into a
 > single file for those.
 
 ## Comments
@@ -364,7 +364,7 @@ Names match case-insensitively; the first match in source order wins. An
 unknown name warns and the whole chart renders. In the app, the crosshair icon
 that appears when you hover a card writes this option for you — and clicking
 empty canvas removes it — so a focused view travels with the file into
-exports, share links and embeds.
+exports, snapshot links and embeds.
 
 Note the distinction from metadata: `focus Anne Bonny` at the top of the file
 is this option; `focus: APIs` indented under a person is ordinary metadata

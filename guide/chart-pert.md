@@ -414,7 +414,7 @@ Cutting or de-risking a cool-tinted activity won't move the finish; the warm one
 
 ### Analysis Widgets
 
-Two analysis widgets render in a row beneath the network, **by default** — in every render: the CLI, embedded docs, a share link, an export, and the editors. Control them either way:
+Two analysis widgets render in a row beneath the network, **by default** — in every render: the CLI, embedded docs, a snapshot link, an export, and the editors. Control them either way:
 
 - **In the source** — add the bare `no-analysis` flag to hide the widgets for a clean, network-only view (mirrors `no-title`).
 - **In the desktop and web editors** — an **Analysis** toggle flips them for the live view, overriding the directive. A separate **Field labels** toggle (off by default) overlays a reference card naming every cell of the activity node (ES, dur, EF, LS, slack, LF). Both ride along in share-links and exports.

@@ -120,7 +120,7 @@ These docs have two bands. The sidebar groups them the same way.
 - **Start here** — this page and [How DGMO Thinks](how-dgmo-thinks.md)
 - **The app** — [Keyboard Shortcuts](keyboard-shortcuts.md), [Exporting Diagrams](exporting.md), [Terminal Opener](terminal-opener.md) and [Troubleshooting](troubleshooting.md)
 - **Sharing with Diagrammo Cloud** — [Spaces](spaces.md), [Showing on the Web](showing-on-the-web.md) and [Live Links](live-links.md)
-- **Publishing** — [Embedding in Your Docs](embedding-in-your-docs.md) and [Diagrams in Your Repo](diagrams-in-your-repo.md)
+- **In your docs** — [Embedding in Your Docs](embedding-in-your-docs.md) and [Diagrams in Your Repo](diagrams-in-your-repo.md)
 
 **Language reference** — how to write DGMO:
 

@@ -30,7 +30,7 @@ active-tag Link
 
 [Live link, stopped]
   A short note l: Withdrawn
-    Says it is no longer shared
+    Says it is no longer shown on the web
 
 Your diagram -Snapshot link-> Frozen copy
 Your diagram -Show on the web-> Current version
@@ -73,13 +73,13 @@ The diagram is drawn in the reader's own browser from the source you saved, so i
 
 ## Stopping
 
-Press **Stop showing**, on the same Share dialog or from the diagram's row in the file list. A page that embeds the diagram, or a reader who opens the link, then sees a short note that it is no longer shared. The note names nothing about the diagram.
+Press **Stop showing**, on the same Share dialog or from the diagram's row in the file list. A page that embeds the diagram, or a reader who opens the link, then sees a short note that this diagram is no longer shown on the web. The note names nothing about the diagram.
 
 The link stops opening within five minutes — that delay is the cache in front of it, not a change of mind you can't act on. Anyone who already has the link keeps the link; what they stop getting is the diagram.
 
 ## Who can see it
 
-Anyone with the link, and only people with the link. A shown diagram is not listed anywhere public, and the page asks search engines not to index it, so it is not something a stranger finds by searching. It is unlisted rather than published.
+Anyone with the link, and only people with the link. A shown diagram is not listed anywhere public, and the page asks search engines not to index it, so it is not something a stranger finds by searching. It is unlisted: nobody can find it without the link.
 
 Unlisted is not secret. That request is one crawlers honour rather than a lock, and a link, once sent, can be forwarded. Show a diagram you are content for anyone holding the link to read.
 
@@ -96,6 +96,10 @@ Your account page lists everything you are showing, and each space's page lists 
 ## Watching somebody else's
 
 If somebody sends you a link, you can **Watch** the diagram. You do not need to be a member of their space. It joins your Watching list and updates when they change it, so you keep their current version without asking for it again.
+
+## Someone sent you a live link
+
+Someone sent you a live link? Press **Watch** and it stays in your Watching list, always at their latest. **Stop watching** removes it.
 
 ## Limits
 

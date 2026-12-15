@@ -1,6 +1,6 @@
 # Live Links
 
-A live link is a diagram fence that names a diagram shown on the web from the Diagrammo app instead of carrying its own source. The page shows the publisher's current version, so a diagram you don't own, or one maintained somewhere else, never goes quietly out of date in your docs.
+A live link is the address of a diagram you show on the web. It always draws your latest version. Paste one into a live-link fence and your page draws the diagram, always at its latest. The fence names the diagram instead of carrying its own source, so a diagram you don't own, or one maintained somewhere else, never goes quietly out of date in your docs.
 
 <figure class="ll-fig" aria-labelledby="ll-anim-cap">
 <style>
@@ -93,7 +93,7 @@ A live link is a diagram fence that names a diagram shown on the web from the Di
 </ol>
 </figure>
 
-## The amber globe
+## <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#e0890b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-3px"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg> The amber globe
 
 A live link always starts in the app, on a diagram somebody shows on the web. The app marks that diagram with an **amber globe**. Amber is the app's colour for "someone outside can read this", and the globe appears nowhere else. [Getting the link](#getting-the-link) shows where it sits in the app.
 

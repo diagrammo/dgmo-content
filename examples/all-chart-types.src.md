@@ -352,7 +352,7 @@ link**. The three fences below are three spellings of the same pointer.
 live-link dgm_01M3PG3DQ6S89W7ZFM5Z06J1CD
 ```
 
-### A pasted share link
+### A pasted live link
 
 The link the app copied for you, on a line of its own:
 

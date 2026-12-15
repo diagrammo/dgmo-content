@@ -443,11 +443,15 @@ What a person may do in a space. A **viewer** reads, an **editor** creates and c
 
 ### Show / showing
 
-Giving a diagram in a space a link that anyone can open, with no account. The link always draws your current version. See [Showing a diagram on the web](showing-on-the-web.md).
+Putting a diagram in a space on the web, so anyone with its live link can open it with no account. The link always draws your current version. **Stop showing** ends it. See [Showing a diagram on the web](showing-on-the-web.md).
 
-### Live link
+### <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#e0890b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-3px"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg> Live link
 
-A diagram fence in your own docs that names a diagram shown on the web by its id, instead of carrying its source. The page draws the current version. The app marks a shown diagram with an amber globe; you get its link from **Share** (**⌘E**) → **Show on the web**, or by right-clicking it and choosing **Show and copy link**. See [Live links](live-links.md).
+A live link is the address of a diagram you show on the web. It always draws your latest version. Share (⌘E) → Live link → Show on the web, or right-click a diagram → Show on the web and copy link. In your own docs, paste it into a live-link fence. The app marks a shown diagram with an amber globe. See [Live links](live-links.md).
+
+### Snapshot link
+
+A frozen copy of a diagram, packed into the URL itself. Nothing is uploaded and it does not change when you edit. `dgmo share` prints one, and the app's **Snapshot link** row copies one. Its mark is a plain link icon, not the amber globe.
 
 ---
 

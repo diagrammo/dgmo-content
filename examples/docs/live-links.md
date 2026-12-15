@@ -1,4 +1,4 @@
-## A live link
+## <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#e0890b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-3px"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg> A live link
 
 The diagram below is not written out anywhere in this page. Its source lives in
 Diagrammo Cloud, shown on the web by its author, and what you are looking at is the
@@ -61,5 +61,5 @@ it just stops noticing changes, and nothing is able to tell you so.
 
 A live link belongs to whoever shows it, and they can take it back. If they
 press **Stop showing**, your page draws a short card in place of the diagram
-saying it is no longer shared. Your build keeps working, and no reader is left
+saying this diagram is no longer shown on the web. Your build keeps working, and no reader is left
 looking at a hole where a picture used to be.

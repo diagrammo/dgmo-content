@@ -16,7 +16,7 @@ The key starts with `dgmo_sk_`. It does not say which space it belongs to, so ev
 
 Keys do not expire. Revoke a key to stop it at once. Each key shows its last use and what it wrote, with the time.
 
-A diagram written through a key is always private. A key cannot publish to the web.
+A diagram written through a key is always private. A key cannot show a diagram on the web.
 
 ## Use it from the command line
 
