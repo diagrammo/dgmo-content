@@ -451,7 +451,7 @@ A live link is the address of a diagram you show on the web. It always draws you
 
 ### Snapshot link
 
-A frozen copy of a diagram, packed into the URL itself. Nothing is uploaded and it does not change when you edit. `dgmo share` prints one, and the app's **Snapshot link** row copies one. Its mark is a plain link icon, not the amber globe.
+A frozen copy of a diagram, packed into the URL itself. Nothing is uploaded and it does not change when you edit. `dgmo share` prints one, and the app's Share dialog copies one under **Send a copy**. Its mark is a plain link icon, not the amber globe.
 
 ---
 

@@ -4,7 +4,7 @@ A diagram you show on the web gets a link that anyone can open. They need no acc
 
 That last part is the whole point. A screenshot in a document is wrong the moment you change the diagram, and nobody who is reading it can tell. A shown diagram cannot go stale: you edit it in the app, and the link everyone already has redraws.
 
-Showing happens to a diagram in a space. A space is what holds the diagram and hands it an address, so if the diagram is still a private file on your disk the app files it into a space first and asks you before it does — see [Spaces](spaces.md).
+Showing happens to a diagram in a space. A space is what holds the diagram and hands it an address, so if the diagram is still a private file on your disk the app copies it into a space first, and the Share dialog says so before you press — see [Spaces](spaces.md).
 
 ```dgmo
 boxes-and-lines One diagram, ways to hand it over
@@ -39,13 +39,13 @@ Current version -Stop showing-> A short note
 
 ## Three links in the Share dialog
 
-The **Share** dialog offers up to three links. Only one of them is the web link this page is about.
+The **Share** dialog has three columns: **Send a copy**, **Live link**, and one for the people in your space. Each has its own link. Only one of them is the web link this page is about.
 
 | Link | What it is | Use it when |
 | --- | --- | --- |
 | **Snapshot link** | The whole diagram, encoded inside the URL. It is frozen, needs no account, and cannot be taken back once sent. A very large diagram does not fit, and the dialog says so. | You want to send a diagram once, and it may go stale. |
-| **Live link** | The **Show on the web** section. A short link, about thirty characters, that draws your current version. | The diagram will change, or you want to take it back later. |
-| **App link** | Opens the diagram in Diagrammo. It carries no diagram, so it is no use to anyone else. Marked **Only you**. | You are linking from your own notes. |
+| **Live link** | The middle column. A short link, about thirty characters, that draws your current version. | The diagram will change, or you want to take it back later. |
+| **Space link** | Opens the diagram in Diagrammo for the people in its space, and for nobody else. For a file that is not in a space, the desktop app has an **App link**, which opens it on your own computers only. | You are writing to someone in your space, or linking from your own notes. |
 
 The rest of this page is about the live link. A live link works wherever a URL works, and it also draws the diagram when you paste it into Notion, Confluence or Jira. See [every place it works](live-links.md#every-place-it-works).
 
@@ -53,9 +53,12 @@ The rest of this page is about the live link. A live link works wherever a URL w
 
 1. Open the diagram.
 2. Press **Share** on the left rail, or **⌘E** (**Ctrl+E** on Windows and Linux).
-3. Under **Show on the web**, press **Show**.
+3. Under **Live link**, press **Show on the web**.
+4. Press **Copy** beside the link.
 
-The link is copied for you, and the diagram's row in the file list gets an amber globe <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#e0890b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg> — see [the amber globe](live-links.md#the-amber-globe). You can also right-click the row and choose **Show on the web and copy link**, which does both in one step. [Getting the link](live-links.md#getting-the-link) shows where each of these is in the app.
+You can press **Copy** first. The button then reads **Show on the web and copy link**, and one press does both.
+
+The diagram's row in the file list gets an amber globe <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#e0890b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg> — see [the amber globe](live-links.md#the-amber-globe). You can also right-click the row and choose **Show on the web and copy link**, which does both in one step. [Getting the link](live-links.md#getting-the-link) shows where each of these is in the app.
 
 To copy the link again later, open the diagram and press the lit amber globe on the left rail.
 

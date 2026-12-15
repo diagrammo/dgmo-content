@@ -110,6 +110,8 @@ A deleted space stays recoverable for seven days before it goes for good. Delete
 
 A file on your own disk is not in a space. Right-click it in the file list and choose **Copy to a space...** — or select several, or a whole folder, and do the same. It is a copy: the file stays on your computer too.
 
+The **Share** dialog (**⌘E**) does it as well. **Copy to …** copies the open diagram. When its folder holds more than one, **Make … a space** copies every diagram and note in the folder into a new space, ready to invite people. The button shows only when the whole folder fits your account.
+
 The first time you do this the app stops and asks, headed **Upload to &lt;space&gt;?**, and says exactly what happens: the source text and title go up and nothing else from your machine; only members of that space can see it; and you can remove it at any time, with edits syncing while it is there. It asks only the first time.
 
 A diagram already in a space can be moved or copied to another one with **Move to...** and **Copy to another space...**. Moving keeps its links, so anyone watching it keeps watching; copying makes a new diagram with its own link and leaves the original where it was.

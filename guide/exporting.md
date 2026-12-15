@@ -198,16 +198,17 @@ Snapshot links are ideal for review — paste one into a pull request, a chat me
 
 ## Exporting from the app
 
-In the desktop app and the web editor, **Share…** (**⌘ + E**, or Ctrl + E) opens the Share dialog. Its Picture row exports the open diagram:
+In the desktop app and the web editor, **Share…** (**⌘ + E**, or Ctrl + E) opens the Share dialog. Its first column, **Send a copy**, exports the open diagram:
 
-- **Format:** PNG, SVG, PDF or HTML. HTML takes an optional page title.
-- **Width:** 800, 1200 or 1600 pixels.
+- **Copy picture** puts a PNG on the clipboard. **File → Copy as PNG** does the same from the menu.
+- **Save as** writes a PNG, SVG, PDF or HTML file. HTML takes an optional page title, and only some charts have it.
+- **Width:** the diagram's own width, or 800, 1200 or 1600 pixels.
 - **Transparent background:** PNG and SVG only.
-- **Save…** writes a file. **Copy** puts a PNG on the clipboard (PNG only). **File → Copy as PNG** does the same from the menu.
+- **Text** copies the DGMO source, plain or inside a code fence.
 
 Palette and theme come from Settings unless the file names its own. **Export palette** chooses the palette, and its light, dark or auto switch chooses the theme. A file's own `palette` line beats the setting: with `palette nord` the export is Nord whatever **Export palette** says, and `palette nord dark` also makes it dark. A file with no `palette` line uses the setting.
 
-The dialog also has a **Snapshot link** row with Copy, Open and a QR code. It is the same link `dgmo share` prints, and it carries the palette you chose unless the link would grow too long. **File → Copy Snapshot Link** (**⌘ + Shift + L**) copies it in one step. A **Live link** stays current as you edit; see [Live links](live-links.md).
+The same column has a **Snapshot link** with a Copy button, a QR code and **Open in browser**. It is the same link `dgmo share` prints, and it carries the palette you chose unless the link would grow too long. **File → Copy Snapshot Link** (**⌘ + Shift + L**) copies it in one step. A **Live link** stays current as you edit; see [Live links](live-links.md).
 
 ## Doing it for a whole directory
 
