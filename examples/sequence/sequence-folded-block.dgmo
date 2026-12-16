@@ -1,0 +1,15 @@
+sequence Hail a Passing Ship
+
+Captain is an actor
+
+Captain -Signal the stranger-> Bosun
+loop retry up to 3x with backoff collapsed
+  Bosun -Raise the flags-> Stranger
+  Stranger ~No answer~> Bosun
+
+if stranger answers
+  Stranger -Friendly flag-> Bosun
+  Bosun -Stand down-> Captain
+else
+  Bosun -No reply-> Captain
+  Captain -Fire a warning shot-> Stranger

@@ -7128,6 +7128,19 @@
       ]
     },
     {
+      "id": "sequence-folded-block",
+      "entity": "sequence",
+      "file": "examples/sequence/sequence-folded-block.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
+    },
+    {
       "id": "tech-radar-dense",
       "entity": "tech-radar-dense",
       "file": "examples/tech-radar/tech-radar-dense.dgmo",
