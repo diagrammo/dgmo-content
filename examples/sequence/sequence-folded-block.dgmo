@@ -2,8 +2,10 @@ sequence Hail a Passing Ship
 
 Captain is an actor
 
-Captain -Signal the stranger-> Bosun
+Captain -Ready the signal flags-> Bosun
+
 loop retry up to 3x with backoff collapsed
+  Captain -Hail the stranger-> Bosun
   Bosun -Raise the flags-> Stranger
   Stranger ~No answer~> Bosun
 
