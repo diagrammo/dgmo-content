@@ -4715,6 +4715,43 @@
       ],
       "guidance": "Use a comparison to weigh a few options on a handful of criteria. Pick one scale for most rows and give a row its own with `scale:` only when it measures something else. Keep cells to a mark, a number or two or three words, and put the reason in a note under the cell. Highlight the recommended option.",
       "description": "Options by criteria table — Harvey balls, checks, stars, numbers and short notes in each cell"
+    },
+    {
+      "id": "qr",
+      "kind": "type",
+      "base": null,
+      "name": "QR Code",
+      "family": "life",
+      "intent": [],
+      "produces": null,
+      "keywords": [
+        {
+          "text": "qr code",
+          "kind": "trigger"
+        },
+        {
+          "text": "wifi qr",
+          "kind": "trigger"
+        },
+        {
+          "text": "guest wifi",
+          "kind": "trigger"
+        },
+        {
+          "text": "contact card qr",
+          "kind": "trigger"
+        },
+        {
+          "text": "event qr",
+          "kind": "trigger"
+        },
+        {
+          "text": "link to qr",
+          "kind": "trigger"
+        }
+      ],
+      "guidance": "A code someone will scan with a phone: a link, a Wi-Fi network, a contact, an event, a place. Pick the kind and fill its fields; dgmo builds the code's contents. Use `payload` only for contents no kind covers. Write the subtitle and footnote in your own words — dgmo never builds them from the fields. A shorter text makes a smaller, easier code. For a set paper size give the ratio: `aspect 85:55` is a business card.",
+      "description": "QR code card to scan or print: a link, Wi-Fi network, contact, calendar event, place or raw text"
     }
   ],
   "examples": [
@@ -7396,6 +7433,89 @@
       "id": "state-treatments",
       "entity": "state",
       "file": "examples/state/state-treatments.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
+    },
+    {
+      "id": "qr",
+      "entity": "qr",
+      "file": "examples/qr/qr.dgmo",
+      "isPrimary": true,
+      "status": "marquee",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        },
+        {
+          "surface": "new-file",
+          "role": "starter"
+        }
+      ],
+      "stars": 4
+    },
+    {
+      "id": "qr-link",
+      "entity": "qr",
+      "file": "examples/qr/qr-link.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
+    },
+    {
+      "id": "qr-contact",
+      "entity": "qr",
+      "file": "examples/qr/qr-contact.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
+    },
+    {
+      "id": "qr-event",
+      "entity": "qr",
+      "file": "examples/qr/qr-event.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
+    },
+    {
+      "id": "qr-place",
+      "entity": "qr",
+      "file": "examples/qr/qr-place.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
+    },
+    {
+      "id": "qr-payload",
+      "entity": "qr",
+      "file": "examples/qr/qr-payload.dgmo",
       "isPrimary": false,
       "status": "draft",
       "placements": [

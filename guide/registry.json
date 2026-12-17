@@ -777,6 +777,12 @@
         "compare-values"
       ],
       "file": "chart-comparison.md"
+    },
+    {
+      "slug": "chart-qr",
+      "title": "QR Code",
+      "group": "life",
+      "file": "chart-qr.md"
     }
   ]
 }

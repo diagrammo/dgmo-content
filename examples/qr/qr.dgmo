@@ -1,0 +1,6 @@
+qr Guest Wi-Fi
+subtitle Welcome aboard the Black Pearl
+wifi
+  network: Black Pearl Guest
+  password: kraken;tide42
+footnote Point your phone camera at the code

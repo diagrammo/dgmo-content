@@ -1,0 +1,10 @@
+qr Grog and Shanties Night
+subtitle Every second Friday on the Tortuga docks
+event
+  when: 2027-04-16 19:00 -> 23:00
+  where: Tortuga Docks, Pier 7
+  description: Bring a mug and a song
+  every: month by weekday
+  count: 6
+  tz: America/New_York
+fill-solid
