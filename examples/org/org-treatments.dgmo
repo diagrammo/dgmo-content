@@ -1,0 +1,12 @@
+org Fleet Command — Open Roles
+active-tag Status
+
+tag Status as st
+  Filled green
+  Open faded orange
+  Leaving struck bold red
+
+Captain Vane st: Filled
+  First Mate st: Open
+  Quartermaster Hollis st: Filled
+  Gunner Pike st: Leaving

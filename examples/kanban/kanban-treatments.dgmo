@@ -1,0 +1,15 @@
+kanban Fleet Repairs — Cancelled Cards
+active-tag Status
+
+tag Status as st
+  Planned gray
+  Proposed dashed blue
+  Cancelled struck faded red
+
+[To Do] gray
+  Caulk the hull seams st: Planned
+  Add a third mast st: Proposed
+  Gild the figurehead st: Cancelled
+
+[Done] green
+  Oil the capstan st: Planned

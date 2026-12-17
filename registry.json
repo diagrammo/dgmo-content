@@ -7287,6 +7287,123 @@
           "role": "docs"
         }
       ]
+    },
+    {
+      "id": "boxes-and-lines-treatments",
+      "entity": "boxes-and-lines",
+      "file": "examples/boxes-and-lines/boxes-and-lines-treatments.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
+    },
+    {
+      "id": "infra-treatments",
+      "entity": "infra",
+      "file": "examples/infra/infra-treatments.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
+    },
+    {
+      "id": "c4-treatments",
+      "entity": "c4",
+      "file": "examples/c4/c4-treatments.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
+    },
+    {
+      "id": "kanban-treatments",
+      "entity": "kanban",
+      "file": "examples/kanban/kanban-treatments.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
+    },
+    {
+      "id": "gantt-treatments",
+      "entity": "gantt",
+      "file": "examples/gantt/gantt-treatments.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
+    },
+    {
+      "id": "timeline-treatments",
+      "entity": "timeline",
+      "file": "examples/timeline/timeline-treatments.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
+    },
+    {
+      "id": "org-treatments",
+      "entity": "org",
+      "file": "examples/org/org-treatments.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
+    },
+    {
+      "id": "er-treatments",
+      "entity": "er",
+      "file": "examples/er/er-treatments.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
+    },
+    {
+      "id": "state-treatments",
+      "entity": "state",
+      "file": "examples/state/state-treatments.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,24 @@
+infra Plunder Pipeline — Retiring Parts
+active-tag Stage
+
+tag Stage as st
+  Live green
+  Retiring faded bold orange
+  Decommissioned struck red
+
+Edge
+  rps: 300
+  -> Gateway
+
+Gateway st: Live
+  -> Ledger
+  -> Old Ledger
+
+Ledger st: Live
+  max-rps: 400
+
+Old Ledger st: Retiring
+  max-rps: 100
+  -> Dead Archive
+
+Dead Archive st: Decommissioned

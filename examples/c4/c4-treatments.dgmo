@@ -1,0 +1,17 @@
+c4 Harbor Master — Retiring Parts
+level containers of Harbor Master
+active-tag Stage
+
+tag Stage as st
+  Live green
+  Retiring faded bold orange
+  Cancelled struck red
+
+Harbor Master is a system
+  containers
+    Berth Board is a container st: Live
+      description: Shows which berths are free
+    Paper Ledger is a container st: Retiring
+      description: Replaced by the Berth Board
+    Toll Scanner is a container st: Cancelled
+      description: Dropped from the plan

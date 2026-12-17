@@ -1,0 +1,20 @@
+er Pirate Fleet Registry — Dropped Tables
+active-tag Status
+
+tag Status as st
+  Live green
+  Proposed dashed blue
+  Dropped struck faded red
+
+ships st: Live
+  id int pk
+  name varchar
+
+treasure st: Proposed
+  id int pk
+  value int
+  ship_id int fk
+
+old_crew_log st: Dropped
+  id int pk
+  note varchar

@@ -1,0 +1,17 @@
+state Ship Lifecycle — Deprecated States
+active-tag Support
+
+tag Support as s
+  Current green
+  Deprecated struck faded red
+
+[*] -> Sailing
+Sailing s: Current
+  -enemy spotted-> Engaging
+Engaging s: Current
+  -boarders ready-> Boarding
+  -lowers the flag-> Surrendering
+Boarding s: Current
+  -> [*]
+Surrendering s: Deprecated
+  -> [*]

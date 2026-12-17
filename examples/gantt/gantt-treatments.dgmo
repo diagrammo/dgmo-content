@@ -1,0 +1,14 @@
+gantt Voyage Plan — Tentative Work
+start-date 1718-06-01
+
+tag Status as s
+  Firm blue
+  Tentative faded orange
+  Dropped struck red
+
+active-tag Status
+
+[Fitting]
+  Hull Repairs 8bd s: Firm
+  Rigging Overhaul 6bd s: Tentative
+  Gilded Rails 4bd s: Dropped

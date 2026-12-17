@@ -1,0 +1,17 @@
+boxes-and-lines Fleet Refit — Proposed and Retiring
+active-tag Stage
+
+tag Stage as st
+  Live green
+  Proposed dashed blue
+  Retiring faded orange
+  Struck from the list struck red
+
+Flagship st: Live
+Sloop st: Proposed
+Old Galleon st: Retiring
+Wrecked Brig st: Struck from the list
+
+Flagship -tows-> Sloop
+Flagship -escorts-> Old Galleon
+Old Galleon -> Wrecked Brig
