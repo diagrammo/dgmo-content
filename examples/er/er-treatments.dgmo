@@ -1,4 +1,4 @@
-er Pirate Fleet Registry — Dropped Tables
+er Fleet Registry — Dropped Tables
 active-tag Status
 
 tag Status as st
@@ -9,6 +9,7 @@ tag Status as st
 ships st: Live
   id int pk
   name varchar
+  1-carries-* treasure
 
 treasure st: Proposed
   id int pk
@@ -18,3 +19,5 @@ treasure st: Proposed
 old_crew_log st: Dropped
   id int pk
   note varchar
+  ship_id int fk
+  *-sailed-1 ships
