@@ -85,7 +85,7 @@ An event belongs to the era it is indented under; its description sits one level
 
 Add a trailing bare `collapsed` flag to the era line to fold it into a single summary card — its name as the title and a bulleted list of its member events. On the spine it becomes a fixed-width 64px capsule rather than preserving the era's elapsed date span; the removed span also no longer contributes to the scale, so collapsing an era can respace the rest of the chart. A 5px break and rotated `≈` mark the omission. In the desktop app you can click an era to collapse or expand it live.
 
-In the desktop app you can also **click a legend entry to mute that category** — its event cards collapse to bare dots on the spine (hover a dot to peek its card), so a busy timeline quiets to just the categories you care about; muted members also drop from any collapsed era's bullet list. Both the era toggle and the legend mute are live preview only and never edit your source.
+In the desktop app you can also **hover a legend value** to light it, **click it** to keep it lit (click again to let go), and **click the eye after it** to put that category away — its event cards collapse to bare dots on the spine (hover a dot to peek its card), so a busy timeline quiets to just the categories you care about; hidden members also drop from any collapsed era's bullet list. **Alt-click** the eye (Option-click on a Mac) to hide every other category. Both the era toggle and the hiding are live preview only and never edit your source.
 
 ```
 [The Standards Era] collapsed
