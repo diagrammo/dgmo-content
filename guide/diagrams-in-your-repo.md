@@ -56,37 +56,48 @@ That loop is the supported pattern for a whole repo. Batch rendering as a first-
 
 ## Rendering in CI
 
-The same loop works in CI, with one change — add `--json`, so a broken diagram fails the job:
+The same loop works in CI. Any non-zero exit fails the job:
 
 ```bash
 find . -name '*.dgmo' -print0 | while IFS= read -r -d '' f; do
-  dgmo "$f" --json -o "${f%.dgmo}.svg" || exit 1
+  dgmo "$f" -o "${f%.dgmo}.svg" || exit 1
 done
 ```
 
-Without `--json`, `dgmo` is lenient. A diagram with an error still prints `✖ Line 3: ...`, still writes an image (showing the error) and still exits `0`. A CI loop built on that exit code passes on broken diagrams and commits the error images. With `--json`, a parse error exits `1` and writes no image. Run the recipe in `bash` — `exit 1` ends the loop and fails the job.
+Run the recipe in `bash` — `exit 1` ends the loop and fails the job.
 
-`--json` also prints a machine-readable result on stdout:
+### Exit codes
+
+| Code | Meaning |
+|---|---|
+| `0` | Rendered with no diagnostics. |
+| `1` | An error. The image written is an error card, or nothing was written. An unreadable input file also exits `1`. |
+| `2` | Rendered, but with warnings. Each one is printed as `⚠ Line 5: ...` on stderr. |
+
+A warning still draws the diagram, so the image is usable, but a warning is almost always a typo: a stray line the parser didn't recognize, or a place name that matched more than one city. The loop above fails on it. To fail only on errors and let warnings through, test for `1` alone:
 
 ```bash
-dgmo services/auth/auth.dgmo --json -o auth.svg
+dgmo "$f" -o "${f%.dgmo}.svg"; [ $? -ne 1 ] || exit 1
+```
+
+### Machine-readable output
+
+`--json` prints the result on stdout:
+
+```bash
+dgmo charts/revenue.dgmo --json -o revenue.svg
 ```
 
 ```json
 {
   "success": true,
-  "output": "/repo/auth.svg",
-  "chartType": "boxes-and-lines"
+  "output": "/repo/revenue.svg",
+  "warnings": ["Line 4: Unexpected line: 'this is junk line'."],
+  "chartType": "bar"
 }
 ```
 
-On failure the same shape comes back with `"success": false`, an `"error"` string, and the offending `"line"`. The exit code is `1`. An unreadable input file also exits `1`, with or without `--json`.
-
-### The exit code does not mean "valid"
-
-This is the important caveat. `dgmo` renders on a best-effort basis: **a file with warnings still renders and still exits `0`, even with `--json`.** A stray line that the parser doesn't recognize produces `⚠ Line 5: Unexpected line: ...` on stderr and a successful exit. Only a parse error fails a `--json` run.
-
-So "the render command succeeded" is a weaker guarantee than "the diagram is correct." If you want warnings to fail the build, check them explicitly.
+`warnings` appears only when there are some, and the exit code is then `2`. On an error the same shape comes back with `"success": false`, an `"error"` string and the offending `"line"`, no image is written, and the exit code is `1`.
 
 ## Validating in CI or a pre-commit hook
 
@@ -119,7 +130,7 @@ Run it over everything:
 node scripts/check-diagrams.mjs $(find . -name '*.dgmo')
 ```
 
-It prints one line per diagnostic and exits non-zero when any of them is an error. To be stricter than the renderer, count warnings too — change the condition to `if (d.severity === 'error' || d.severity === 'warning') failed++`. That's the version worth running in a pre-commit hook, because a warning is almost always a typo you'd rather catch before it lands.
+It prints one line per diagnostic and exits non-zero when any of them is an error. To count warnings too, as the renderer's exit code does, change the condition to `if (d.severity === 'error' || d.severity === 'warning') failed++`. That's the version worth running in a pre-commit hook, because a warning is almost always a typo you'd rather catch before it lands.
 
 This requires `@diagrammo/dgmo` as a dev dependency:
 
