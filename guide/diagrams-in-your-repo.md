@@ -101,44 +101,23 @@ dgmo charts/revenue.dgmo --json -o revenue.svg
 
 ## Validating in CI or a pre-commit hook
 
-**There is no `dgmo check` or `dgmo validate` subcommand.** The CLI's subcommands are `share`, `types`, `diagnostics`, `install`, `mcp`, `map-search`, and the Cloud space commands `put`, `get` and `ls` — none of them is a linter. Strict validation is available only through the JavaScript API, where `validate(text)` parses without rendering and hands back every diagnostic.
-
-Drop this script in your repo as `scripts/check-diagrams.mjs`:
-
-```js
-import { readFileSync } from 'node:fs';
-import { validate, formatDgmoError } from '@diagrammo/dgmo';
-
-const files = process.argv.slice(2);
-let failed = 0;
-
-for (const file of files) {
-  const { diagnostics } = validate(readFileSync(file, 'utf-8'));
-  for (const d of diagnostics) {
-    console.error(`${file}: ${d.severity}: ${formatDgmoError(d)}`);
-    if (d.severity === 'error') failed++;
-  }
-}
-
-console.log(`Checked ${files.length} file(s), ${failed} error(s).`);
-process.exit(failed > 0 ? 1 : 0);
-```
-
-Run it over everything:
+`dgmo validate` checks diagrams without rendering them. It reports every diagnostic a render would, including map places that don't resolve, and writes no files:
 
 ```bash
-node scripts/check-diagrams.mjs $(find . -name '*.dgmo')
+dgmo validate $(find . -name '*.dgmo')
 ```
 
-It prints one line per diagnostic and exits non-zero when any of them is an error. To count warnings too, as the renderer's exit code does, change the condition to `if (d.severity === 'error' || d.severity === 'warning') failed++`. That's the version worth running in a pre-commit hook, because a warning is almost always a typo you'd rather catch before it lands.
-
-This requires `@diagrammo/dgmo` as a dev dependency:
-
-```bash
-npm install --save-dev @diagrammo/dgmo
+```text
+charts/revenue.dgmo: ⚠ Line 4: Unexpected line: 'this is junk line'.
+maps/route.dgmo: ⚠ Line 4: "Kingston" is ambiguous — resolved to the most-populous match. Set a default with `locale <ISO>` (e.g. `locale US` / `locale US-GA`) to steer it.
+Checked 3 files: 0 errors, 2 warnings.
 ```
 
-A CLI equivalent of this script doesn't exist yet. If your project has no Node toolchain, the closest you can get is the `--json` render loop above, which catches errors but not warnings.
+Its exit codes are the render's: `0` clean, `1` if any file has an error or can't be read, `2` if there are only warnings. That makes it a one-line pre-commit hook, and a warning fails it, because a warning is almost always a typo you'd rather catch before it lands.
+
+With no file, it reads one diagram from stdin. Add `--json` for a report with one entry per file (`file`, `chartType`, `errors`, `warnings`) and the totals.
+
+From JavaScript, `validate(text)` in `@diagrammo/dgmo` parses without rendering and returns the diagnostics.
 
 ## Keep committed images stable
 
