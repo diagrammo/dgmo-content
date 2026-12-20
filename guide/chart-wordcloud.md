@@ -1,6 +1,6 @@
 ```dgmo
 wordcloud Pirate Skills
-size 12, 110
+size 12 110
 
 swordsmanship 100
 navigation    70
@@ -42,7 +42,7 @@ A word cloud sizes each term by its weight, so the terms that come up most stand
 wordcloud Chart Title
 rotate none
 max 50
-size 14, 80
+size 14 80
 
 Word weight
 ```
@@ -55,9 +55,7 @@ Written at the top level, one per line, after the `wordcloud Title` line.
 | --------- | ------ |
 | `rotate none \| mixed \| angled` | Word rotation. `none` is the default. |
 | `max <N>` | Cap the number of words drawn. Must be greater than 0. |
-| `size <min>, <max>` | Min and max font size in pixels. Defaults to `14, 80`. Both must be positive and `min` must be less than `max`. |
-
-> **`size` takes a comma.** Both numbers go on one line separated by a comma — `size 14, 80`. The space-separated form (`size 14 80`) is not recognized and is silently dropped, leaving the default sizes in place with no warning. This is the one wordcloud option that is not space-separated.
+| `size <min> <max>` | Min and max font size in pixels, separated by a space. Defaults to `14 80`. Both must be whole numbers above 0 and `min` must be less than `max`; any other form is an error and the defaults stay. |
 
 ## Data Format
 

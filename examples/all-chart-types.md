@@ -1323,7 +1323,7 @@ sw + nav + lead size: 5
 
 ```dgmo
 wordcloud Pirate Skills
-size 12, 110
+size 12 110
 
 swordsmanship 100
 navigation    70
