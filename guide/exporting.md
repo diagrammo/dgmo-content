@@ -212,12 +212,10 @@ The same column has a **Snapshot link** with a Copy button, a QR code and **Open
 
 ## Doing it for a whole directory
 
-`dgmo` renders one file per invocation — there is no glob or batch mode. Use a shell loop:
+Give `dgmo` several files, or a quoted glob, and it renders them all in one run. Each file is written beside itself:
 
 ```bash
-for f in *.dgmo; do
-  dgmo "$f" -o "${f%.dgmo}.svg"
-done
+dgmo '*.dgmo' --format svg
 ```
 
 See [Diagrams in your repo](diagrams-in-your-repo.md) for the CI-ready version of this, plus how to check diagrams for errors before they ship.

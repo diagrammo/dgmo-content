@@ -36,35 +36,37 @@ If you commit images, render them in a pre-commit hook or a CI job rather than b
 
 ## Rendering from the terminal
 
-One file at a time:
+One file:
 
 ```bash
 dgmo services/auth/auth.dgmo -o services/auth/auth.svg
 ```
 
-Output format comes from the extension you give `-o` — `.svg` produces SVG, anything else produces PNG. With no `-o` at all, you get `<input>.png` in the current directory.
+Output format comes from the extension you give `-o`: `.svg` produces SVG, `.pdf` produces PDF, anything else produces PNG. `--format svg|png|pdf` sets it when `-o` has no extension. With no `-o` at all, you get `<input>.png` in the current directory.
 
-**There is no glob or batch mode.** `dgmo` takes exactly one input file; a second positional argument is rejected with `Error: Unexpected argument`, and passing `'*.dgmo'` is treated as a literal filename that doesn't exist. Use a shell loop:
+Several files, or a glob, in one run:
 
 ```bash
-find . -name '*.dgmo' -print0 | while IFS= read -r -d '' f; do
-  dgmo "$f" -o "${f%.dgmo}.svg"
-done
+dgmo 'docs/**/*.dgmo' --format svg
 ```
 
-That loop is the supported pattern for a whole repo. Batch rendering as a first-class flag doesn't exist yet.
+Each file is written beside itself: `docs/a/b.dgmo` becomes `docs/a/b.svg`. Quote the glob and `dgmo` expands it, so it behaves the same in every shell and in CI YAML; an unquoted glob that your shell expands works too. `**` matches any depth of folders but skips `node_modules` and `.git` unless the pattern names them. A glob that matches nothing is an error that names it. The format is `--format`, or PNG by default.
+
+With several files, `-o` names a directory, created if it is missing, and each file is written there as `<basename>.<ext>`:
+
+```bash
+dgmo docs/*.dgmo -o build/diagrams --format svg
+```
+
+If two inputs would write the same output (`a/flow.dgmo` and `b/flow.dgmo` into one directory), `dgmo` refuses before it renders anything.
 
 ## Rendering in CI
 
-The same loop works in CI. Any non-zero exit fails the job:
+One command renders everything. Every file is attempted, and any non-zero exit fails the job:
 
 ```bash
-find . -name '*.dgmo' -print0 | while IFS= read -r -d '' f; do
-  dgmo "$f" -o "${f%.dgmo}.svg" || exit 1
-done
+dgmo '**/*.dgmo' --format svg
 ```
-
-Run the recipe in `bash` — `exit 1` ends the loop and fails the job.
 
 ### Exit codes
 
@@ -74,10 +76,12 @@ Run the recipe in `bash` — `exit 1` ends the loop and fails the job.
 | `1` | An error. The image written is an error card, or nothing was written. An unreadable input file also exits `1`. |
 | `2` | Rendered, but with warnings. Each one is printed as `⚠ Line 5: ...` on stderr. |
 
-A warning still draws the diagram, so the image is usable, but a warning is almost always a typo: a stray line the parser didn't recognize, or a place name that matched more than one city. The loop above fails on it. To fail only on errors and let warnings through, test for `1` alone:
+With several files the exit code is the worst of the run: `1` if any file failed, else `2` if any warned, else `0`. Each stderr line starts with the file's path.
+
+A warning still draws the diagram, so the image is usable, but a warning is almost always a typo: a stray line the parser didn't recognize, or a place name that matched more than one city. The command above fails on it. To fail only on errors and let warnings through, test for `1` alone:
 
 ```bash
-dgmo "$f" -o "${f%.dgmo}.svg"; [ $? -ne 1 ] || exit 1
+dgmo '**/*.dgmo' --format svg; [ $? -ne 1 ] || exit 1
 ```
 
 ### Machine-readable output
@@ -98,6 +102,23 @@ dgmo charts/revenue.dgmo --json -o revenue.svg
 ```
 
 `warnings` appears only when there are some, and the exit code is then `2`. On an error the same shape comes back with `"success": false`, an `"error"` string and the offending `"line"`, no image is written, and the exit code is `1`.
+
+With several files, `--json` prints an array with one entry per file instead:
+
+```json
+[
+  {
+    "input": "charts/revenue.dgmo",
+    "output": "/repo/charts/revenue.svg",
+    "exit": 2,
+    "diagnostics": [
+      { "severity": "warning", "message": "Line 4: Unexpected line: 'this is junk line'." }
+    ]
+  }
+]
+```
+
+`output` is `null` when nothing was written. A file with an error still gets its error card written, as it does without `--json`.
 
 ## Validating in CI or a pre-commit hook
 
