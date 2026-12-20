@@ -42,7 +42,7 @@ marker 1718-05-14 Ransom Deadline red
 
 Nobody typed a date for any of those bars. Each task carries a duration, and its start falls out of the arrows: *Seize Merchants* waits for **both** *Anchor Fleet* and *Position Cannons*, because two chains point at it with `[Blockade].Seize Merchants`. It then fans out into two branches that run side by side — demands on one, hostages on the other. *Release Prisoners* cannot start until the ransom is in **and** the hostage hold has run its course, and *Set Sail* waits on everything. Lengthen any task and everything downstream moves with it. Tags colour the bars by role, an era shades the blockade, a marker pins the deadline, and `progress:` fills each bar as far as the work has got. The arrows trace each of those links; in the app, the Critical Path toggle lights up the chain that sets the end date.
 
-None of that is required. The smallest gantt chart is a `gantt` line, a `start-date`, and one line per task with a name and a duration — see [Basic Syntax](#basic-syntax). Tasks written at the same level run **in parallel**; an indented `->` line makes a task wait for the one above it.
+None of that is required. The smallest gantt chart is a `gantt` line and one line per task with a name and a duration — see [Basic Syntax](#basic-syntax). Tasks written at the same level run **in parallel**; an indented `->` line makes a task wait for the one above it.
 
 > **Dates** — gantt accepts any date format (`2024-01-15`, `1/15`, `Jan 15`) for `start-date`, task `start:`, eras, markers, and holidays. Add a `year 2024` line to write the year just once. See [Writing Dates](writing-dates.md).
 
@@ -70,7 +70,7 @@ Task Name 30bd
 Another Task 10d
 ```
 
-The first line declares the chart type and optional title. `start-date` sets the project start date. Each task line has a name followed by a duration.
+The first line declares the chart type and optional title. `start-date` sets the project start date; leave it out and the axis counts `Week 1`, `Month 1` or `Quarter 1` instead of dates (unit chosen from the span). An undated chart has no weekend shading, and a `now-marker`, a dated `holiday` or a dated `marker` warns and is dropped. Each task line has a name followed by a duration.
 
 ## Duration Units
 
@@ -328,7 +328,7 @@ An embed (a docs site, an Obsidian note, a shared link) has no swimlane picker. 
 
 | Setting          | Description                                              | Default    |
 | ---------------- | -------------------------------------------------------- | ---------- |
-| `start-date`     | Project start date (`YYYY-MM-DD`)                        | Today      |
+| `start-date`     | Project start date (`YYYY-MM-DD`)                        | None — the axis reads Week N / Month N / Quarter N |
 | `now-marker`     | Mark a moment: `now`, a date, a time, or both; then optional caption and colour | off |
 | `critical-path`  | Include critical-path data for the interactive viewer; the viewer toggle starts off | off |
 | `no-dependencies`| Leave the dependency arrows out (scheduling still follows them) | arrows drawn |
