@@ -123,6 +123,28 @@ Decimals are supported (up to 2 places):
 
 The end date is calculated automatically and preserves the precision of the start date.
 
+### Relative Events (No Real Dates)
+
+When the plan has no calendar yet, place each event after another with gantt's dependency arrow. An undated name line starts the chart, and an indented `-> Next 4w` line starts `Next` when its parent ends. The axis counts `Week 1`, `Week 2`… (or `Month N`, `Quarter N` for a long span). An era can name events instead of dates:
+
+```dgmo
+timeline Revenge Refit at Bath
+
+era Careen the hull -> Mount the guns Shipyard work blue
+
+Careen the hull 1w
+  -> Caulk and tar 2w
+    -> Rig the masts 3w
+      -> Mount the guns 1w
+        -> Sail from Bath 0d
+```
+
+- The trailing `1w` is the event's length, and `0d` is a point. A lag `-3w->` or a lead `--2w->` shifts the next event, as in [`gantt`](chart-gantt.md).
+- A trailing duration on an undated line counts as a length **only in a chart that has arrow lines**. Without arrows an undated line is not an event, and on a dated line a trailing `30d` stays part of the name — use `duration:`.
+- Date the first event to anchor to real dates (`2026-06-01 Kickoff duration: 1w`), then keep the arrow lines as written: undated targets take their dates from the schedule.
+- A chart with no dated start has no calendar, so a dated event, era, marker or `now-marker` is dropped with a warning.
+- The timeline draws the scheduled events only. For drawn dependency arrows, the critical path, progress or holidays, use [`gantt`](chart-gantt.md).
+
 ### Uncertain End Dates
 
 Add `?` to the end date or duration value to indicate an uncertain or approximate end date. The bar will fade out over the last 20%:
