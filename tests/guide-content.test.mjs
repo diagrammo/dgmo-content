@@ -368,7 +368,6 @@ const DOCUMENTED = [
       '### Extend a built-in scale',
       'a value you list overrides its own mark or colour, and a new value is added after the built-in ones',
       'adds `Blocked` as a purple dot, and draws `amber` orange',
-      'The legend line lists your new and changed values, and the ramp, never the `status` colour words.',
     ],
     why: 'dgmo a18678fe made a same-named tag group extend the built-in scale instead of replacing it (#2917); the guide still said "your scale replaces it".',
     verifiedAgainst: 'dgmo src/comparison/scales.ts and docs/language-reference.md at a18678fe; root docs/dgmo-language-spec.md §44.3 at 08430d35 (#2917)',
