@@ -70,7 +70,7 @@ Task Name 30bd
 Another Task 10d
 ```
 
-The first line declares the chart type and optional title. `start-date` sets the project start date; leave it out and the axis counts `Week 1`, `Month 1` or `Quarter 1` instead of dates (unit chosen from the span). An undated chart has no weekend shading, and a `now-marker`, a dated `holiday` or a dated `marker` warns and is dropped. Each task line has a name followed by a duration.
+The first line declares the chart type and optional title. `start-date` sets the project start date; leave it out and the axis counts `Week 1`, `Month 1` or `Quarter 1` instead of dates (unit chosen from the span). An undated chart has no weekend shading, and a `now-marker`, a dated `holiday`, a dated `marker` or a dated `era` warns and is dropped. Each task line has a name followed by a duration.
 
 ## Duration Units
 
