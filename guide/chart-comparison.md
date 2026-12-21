@@ -132,7 +132,7 @@ Port Royal
 
 `scale check` sets the default for the whole chart. A criterion's `scale: stars` gives that row its own scale. A name that is not a scale warns and falls back to the default.
 
-**Verdict scales colour, amount scales do not.** `check`, `stars`, `score`, `trend` and `pugh` say good or bad, so their marks draw red for the worst value through to green for the best. The no-change middle, `flat` and `same`, is gray. `harvey` and `halves` measure an amount, so they stay in the text colour. A `status` cell draws a dot in the colour it names: `red`, `amber`, `green`, or any other palette colour, such as `orange` or `purple`. A coloured scale gets a line in the legend; `status` does not, because its words are its colours.
+**Verdict scales colour, amount scales do not.** `check`, `stars`, `score`, `trend` and `pugh` say good or bad, so their marks draw red for the worst value through to green for the best. The no-change middle, `flat` and `same`, is gray. `harvey` and `halves` measure an amount, so they stay in the text colour. A `status` cell draws a dot in the colour it names: `red`, `amber`, `green`, or any other palette colour, such as `orange` or `purple`. A comparison draws no legend: not for the scales, not for the cell colours.
 
 - **Lower is better** — `lower-better` on a criterion turns its colours round. On `Support tickets  lower-better`, `up` is red and `down` is green.
 - **Colour off** — a bare `no-auto-color` line draws every mark in the text colour. Colours you write on a value, and `status` colours, still draw.
@@ -153,7 +153,7 @@ Declare a scale with a tag group that names a mark set: `tag <Name> [as <alias>]
 
 Each value line is `Value [colour] [mark-word]`. The values spread over the set's marks in order. A value with a mark word takes that mark instead. More values than marks warns, and so does a spread that lands unevenly (four values on `circles`).
 
-- **Colour** — a value's own colour wins, and it can be any palette colour (red, orange, yellow, green, blue, purple, teal, cyan, gray, black, white). With `colored`, or on `dots`, the values ramp red to yellow to green. Otherwise marks draw in the text colour. Every value shows in the legend with its colour, so `tag Work marks dots` with `Blocked red`, `In progress orange` and `Done green` is a status scale of your own.
+- **Colour** — a value's own colour wins, and it can be any palette colour (red, orange, yellow, green, blue, purple, teal, cyan, gray, black, white). With `colored`, or on `dots`, the values ramp red to yellow to green. Otherwise marks draw in the text colour. So `tag Work marks dots` with `Blocked red`, `In progress orange` and `Done green` is a status scale of your own.
 - **No default value** — a cell with no line stays blank.
 - **Same name as a built-in** — on the built-in's set, your scale extends it (below). Named on another set (`tag Score marks circles`), it replaces the built-in.
 
@@ -198,7 +198,7 @@ A mark with no colour of its own, a verdict preset's glyph included, draws in th
 
 ### Extend a built-in scale
 
-Name your scale like a built-in one, on its set, and it extends the built-in instead of replacing it. A bare `marks` takes the built-in's set. The built-in values keep their marks and colours, a value you list overrides its own mark or colour, and a new value is added after the built-in ones. A new value spreads like any declared value, so give it a mark word to place it (`sideways flat` on `trend`). A verdict preset keeps its ramp. The legend line lists your new and changed values, and the ramp, never the `status` colour words.
+Name your scale like a built-in one, on its set, and it extends the built-in instead of replacing it. A bare `marks` takes the built-in's set. The built-in values keep their marks and colours, a value you list overrides its own mark or colour, and a new value is added after the built-in ones. A new value spreads like any declared value, so give it a mark word to place it (`sideways flat` on `trend`). A verdict preset keeps its ramp.
 
 ```dgmo
 comparison Fitting out the fleet
@@ -277,10 +277,11 @@ Plain black
 | `direction-tb` | Options down the side, criteria across the top |
 | `direction-lr` | Options across the top (the default) |
 | `active-tag <Group>` / `none` | Which cell-colour group tints the cells |
-| `no-legend` | Hide the legend: a line per scale in use, then the cell colours |
 | `no-auto-color` | Draw marks in the text colour: no built-in or `colored` ramp |
 | `subtitle`, `footnote`, `align` | The chart frame |
 | `palette` | Draw in a built-in palette |
+
+A comparison draws no legend. `no-legend` is accepted and does nothing (§1.8).
 
 Not in this version: weights and totals, a baseline column, custom marks.
 
