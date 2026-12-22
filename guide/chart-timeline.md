@@ -145,6 +145,30 @@ Careen the hull 1w
 - A chart with no dated start has no calendar, so a dated event, era, marker or `now-marker` is dropped with a warning.
 - The timeline draws the scheduled events only. For drawn dependency arrows, the critical path, progress or holidays, use [`gantt`](chart-gantt.md).
 
+### Week N, Month N, Quarter N (No Real Dates)
+
+When the plan counts weeks from a start that has no date yet, write `Week N`, `Month N` or `Quarter N` where the date goes. It works for events, ranges, eras and markers, and the axis counts `Week 1`, `Week 2`… with no year:
+
+```dgmo
+timeline Voyage of the Revenge
+
+era Week 1 -> Week 4 Fitting out blue
+era Week 4 -> Week 14 At sea orange
+marker Week 9 Storm off Hatteras red
+
+Week 1 Crew signs articles
+Week 2 -> Week 4 Provision at Nassau
+Week 5 Clears the Bahamas
+Week 7 -> Week 11 Hunts the Carolina coast
+Week 12 Blockades Charleston duration: 1w
+Week 14 Returns to port
+```
+
+- `Week N` is where week N starts, so `Week 1 -> Week 4` ends where week 4 starts and the next era can begin at `Week 4`.
+- The axis counts in the unit you write first. `Month N` and `Quarter N` work the same way, and units may mix.
+- It is the same rule as a [`gantt`](chart-gantt.md) with no `start-date`: the chart has no calendar, so a dated event, era, marker or `now-marker` is dropped with a warning. A range cannot mix `Week N` with a real date.
+- `Week 2 Kickoff duration: 1w` can start a chain of `->` arrow lines (Relative Events, above).
+
 ### Uncertain End Dates
 
 Add `?` to the end date or duration value to indicate an uncertain or approximate end date. The bar will fade out over the last 20%:
