@@ -1,0 +1,20 @@
+pestle STEEPLED: the Black Pearl's crew charter
+// All eight sections: STEEPLED, drawn four columns by two rows. A section line takes its own label and colour.
+
+political
+  + The Brethren Court backs the charter  impact: high, likely: medium, when: now
+economic
+  + Shares paid out after every voyage  impact: medium, likely: high, when: now, trend: stable
+social
+  - Old hands distrust the new recruits  impact: medium, likely: medium, when: now, trend: up
+technological
+  + New sextants make the night watch easier  impact: low, likely: high, when: 1-3y
+legal
+  - Articles must be signed by every hand  impact: medium, likely: high, when: now
+environmental Weather and sea
+  - Doldrums stall the southern route  impact: medium, likely: medium, when: 1-3y
+ethical Code of honour purple
+  + No plunder from fishing boats  impact: medium, likely: high, when: now, trend: new
+    The quartermaster settles every dispute
+demographic
+  - Half the crew is past forty  impact: low, likely: high, when: 3-5y, trend: up

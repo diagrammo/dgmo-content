@@ -783,6 +783,16 @@
       "title": "QR Code",
       "group": "life",
       "file": "chart-qr.md"
+    },
+    {
+      "slug": "chart-pestle",
+      "title": "PESTLE Analysis",
+      "group": "business",
+      "subhead": "ideas-and-frameworks",
+      "intent": [
+        "concept-framework"
+      ],
+      "file": "chart-pestle.md"
     }
   ]
 }

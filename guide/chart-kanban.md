@@ -58,6 +58,7 @@ A kanban board has **no time dimension** — a card sits in a stage, and nothing
 - **[`raci`](chart-raci.md)** — you're assigning *responsibility* for tasks rather than tracking status.
 - **[`tech-radar`](chart-tech-radar.md)** — you're rating the maturity or adoption of tools, not moving work through stages.
 - **[`goal`](chart-goal.md)** — you want one aggregate "% there" number instead of many items in various stages.
+- **[`pestle`](chart-pestle.md)** — the columns are PESTLE headings and the cards are outside factors to score, not work moving through stages.
 
 ## Syntax
 
@@ -306,5 +307,5 @@ Colors come from the active palette — see [Colors](colors.md). Set the palette
 
 ## Next
 
-- **Related:** [`gantt`](chart-gantt.md) · [`state`](chart-state.md) · [`raci`](chart-raci.md) · [`tech-radar`](chart-tech-radar.md) · [`goal`](chart-goal.md)
+- **Related:** [`gantt`](chart-gantt.md) · [`state`](chart-state.md) · [`raci`](chart-raci.md) · [`tech-radar`](chart-tech-radar.md) · [`goal`](chart-goal.md) · [`pestle`](chart-pestle.md)
 - **Then:** [Colors & palettes](colors.md)

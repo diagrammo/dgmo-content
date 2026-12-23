@@ -132,6 +132,7 @@ test('every data and business type sits under the sub-head the mockup drew it in
     arc: 'Flows and links',
     map: 'Places',
     swot: 'Ideas and frameworks',
+    pestle: 'Ideas and frameworks',
     quadrant: 'Ideas and frameworks',
     venn: 'Ideas and frameworks',
     'tech-radar': 'Ideas and frameworks',

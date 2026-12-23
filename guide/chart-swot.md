@@ -33,6 +33,7 @@ A SWOT analysis sorts what you know about an organisation, product or plan into 
 
 - **`swot`** — you are listing internal strengths and weaknesses against external opportunities and threats, in prose-length items.
 - **[`quadrant`](chart-quadrant.md)** — you want to place items by judgement on two axes you name, not fill four fixed panels.
+- **[`pestle`](chart-pestle.md)** — you are listing only outside factors, under political, economic, social, technological, legal and environmental headings, and want each scored and ranked.
 
 ## Syntax
 
@@ -158,5 +159,5 @@ Colors come from the active palette — see [Colors](colors.md). Set the palette
 
 ## Next
 
-- **Related:** [`quadrant`](chart-quadrant.md)
+- **Related:** [`quadrant`](chart-quadrant.md), [`pestle`](chart-pestle.md)
 - **Then:** [Colors & palettes](colors.md)

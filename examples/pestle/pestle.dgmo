@@ -1,0 +1,21 @@
+pestle Tortuga Rum Co. sails north
+
+political
+  + Governor grants a free-port charter  impact: high, likely: high, when: now
+    Signed at the harbour master's table
+  - Navy blockade of the northern lanes  impact: high, likely: medium, when: 1-3y, trend: up
+economic
+  + Northern taverns pay double per cask  impact: medium, likely: high, when: now, trend: up
+  - Sugar cane prices climb  impact: medium, likely: medium, when: now, trend: up
+social
+  + Sailors want spiced rum over grog  impact: medium, likely: high, when: now
+  - Temperance preachers in the colonies  impact: low, likely: high, when: 3-5y, trend: new
+technological
+  + Copper stills cut the boil time  impact: medium, likely: medium, when: 1-3y
+  + Faster sloops shorten the run  impact: low, likely: high, when: now, trend: stable
+legal
+  - Excise men stamp every barrel  impact: medium, likely: high, when: 1-3y, trend: new
+  + Letter of marque covers the crew  impact: low, likely: high, when: now
+environmental
+  - Hurricane season wrecks the cane fields  impact: high, likely: medium, when: now, trend: stable
+  + Cooler holds keep the casks sound  impact: low, likely: high, when: now

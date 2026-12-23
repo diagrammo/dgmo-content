@@ -222,6 +222,10 @@ const plunder = ships.reduce((sum, s) => sum + s.gold, 0);
 
 ![[swot/swot.dgmo]]
 
+### PESTLE Analysis
+
+![[pestle/pestle.dgmo]]
+
 ### Swimlane
 
 ![[swimlane/swimlane.dgmo]]

@@ -1,0 +1,13 @@
+pestle PEST: a new harbour at Port Royal
+// Four sections name the acronym PEST and draw a 2×2 grid.
+
+political
+  + Crown backs the harbour with a charter  impact: high, likely: medium, when: 1-3y
+  - Rival governor contests the bay  impact: medium, likely: medium, when: now, trend: new
+economic
+  + Merchant fleets want a deep-water berth  impact: medium, likely: high, when: now, trend: up
+  - Timber for the piers costs a fortune  impact: medium, likely: medium, when: now
+social
+  + Dock crews move in from Kingston  impact: medium, likely: high, when: 1-3y
+technological
+  + Diving bells clear the harbour mouth  impact: medium, likely: medium, when: 3-5y, trend: new

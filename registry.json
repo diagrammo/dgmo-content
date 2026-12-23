@@ -3347,6 +3347,45 @@
       "description": "Four fixed panels: strengths, weaknesses, opportunities, threats"
     },
     {
+      "id": "pestle",
+      "kind": "type",
+      "base": null,
+      "name": "PESTLE Analysis",
+      "family": "business",
+      "intent": [
+        "concept-framework"
+      ],
+      "produces": null,
+      "keywords": [
+        {
+          "text": "pestle",
+          "kind": "trigger"
+        },
+        {
+          "text": "pestle analysis",
+          "kind": "trigger"
+        },
+        {
+          "text": "pest analysis",
+          "kind": "trigger"
+        },
+        {
+          "text": "steeple analysis",
+          "kind": "trigger"
+        },
+        {
+          "text": "political economic social technological legal environmental",
+          "kind": "trigger"
+        },
+        {
+          "text": "macro environment factors",
+          "kind": "trigger"
+        }
+      ],
+      "guidance": "Write only the sections the analysis uses. Give every factor a direction (`+` or `-`) and both `impact:` and `likely:`, so the grid can sort it and the top three stand out. Keep `impact: high` for the few factors that would change the plan.",
+      "description": "Outside factors in six panels: political, economic, social, technological, legal, environmental — each scored impact × likely"
+    },
+    {
       "id": "raci",
       "kind": "type",
       "base": null,
@@ -6217,6 +6256,45 @@
         }
       ],
       "stars": 5
+    },
+    {
+      "id": "pestle",
+      "entity": "pestle",
+      "file": "examples/pestle/pestle.dgmo",
+      "isPrimary": true,
+      "status": "marquee",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
+    },
+    {
+      "id": "pestle-pest",
+      "entity": "pestle",
+      "file": "examples/pestle/pestle-pest.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
+    },
+    {
+      "id": "pestle-steepled",
+      "entity": "pestle",
+      "file": "examples/pestle/pestle-steepled.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
     },
     {
       "id": "raci",
