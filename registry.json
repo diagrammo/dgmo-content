@@ -6310,6 +6310,19 @@
       ]
     },
     {
+      "id": "pestle-radar",
+      "entity": "pestle",
+      "file": "examples/pestle/pestle-radar.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
+    },
+    {
       "id": "raci",
       "entity": "raci",
       "file": "examples/raci/raci.dgmo",

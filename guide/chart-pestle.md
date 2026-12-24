@@ -36,7 +36,7 @@ A PESTLE analysis lists the outside forces acting on a plan under six headings: 
 
 ```
 pestle Title
-// optional: view: grid|matrix, no-title, palette
+// optional: view: grid|matrix|radar, no-title, palette
 
 political|economic|social|technological|legal|environmental|ethical|demographic [Label] [color]
   + Opportunity text  impact: high, likely: medium, when: now, trend: up
@@ -161,13 +161,41 @@ environmental
   - Hurricane season wrecks the cane fields  impact: high, likely: medium, when: now, trend: stable
 ```
 
+## The radar view
+
+`view: radar` draws the same factors on a disc: one **sector** per section, clockwise from twelve o'clock in the order the sections draw, and three **rings** from `when:` — **now** at the centre, then **1–3 years**, then **3–5 years**. A factor with no `when:` sits in an outer, dashed **Unscheduled** band, which appears only when some factor needs it. Every factor is a numbered dot in its section's colour, and the bigger the dot, the higher its `impact:` (a factor with no `impact:` draws at the low size); a threat gets a dashed ring. The numbers and the key under the radar are the matrix view's: 1 is the highest score.
+
+```dgmo
+pestle Tortuga Rum Co. sails north
+// view: radar puts each factor in its section's sector and its when: ring; a factor with no when: sits in the outer Unscheduled band.
+view: radar
+
+political
+  + Governor grants a free-port charter  impact: high, likely: high, when: now
+  - Navy blockade of the northern lanes  impact: high, likely: medium, when: 1-3y, trend: up
+economic
+  + Northern taverns pay double per cask  impact: medium, likely: high, when: now, trend: up
+  - Sugar cane prices climb  impact: medium, likely: medium, when: now, trend: up
+social
+  + Sailors want spiced rum over grog  impact: medium, likely: high, when: now
+  - Temperance preachers in the colonies  impact: low, likely: high, when: 3-5y, trend: new
+technological
+  + Copper stills cut the boil time  impact: medium, likely: medium, when: 1-3y
+  + Steam ships, one day  impact: high, likely: low
+legal
+  - Excise men stamp every barrel  impact: medium, likely: high, when: 1-3y, trend: new
+environmental
+  - Hurricane season wrecks the cane fields  impact: high, likely: medium, when: now, trend: stable
+```
+
 ## Directives
 
 | Directive | Effect |
 |-----------|--------|
 | `view: grid` | The grid, the default. |
 | `view: matrix` | Impact against likelihood on a 3×3 grid, with a numbered key (see [The matrix view](#the-matrix-view)). |
-| `view: radar`, `view: swot`, `view: ranked` | Reserved: each parses, warns, and draws the grid. |
+| `view: radar` | A sector per section and a ring per `when:`, with the same numbered key (see [The radar view](#the-radar-view)). |
+| `view: swot`, `view: ranked` | Reserved: each parses, warns, and draws the grid. |
 | `no-title` | Hide the title and the acronym. |
 | `palette` | Universal option. |
 
@@ -184,7 +212,7 @@ PESTLE takes no tag group: the section colours and the ▲/▼ glyphs carry the 
 | `E_PESTLE_TOO_DEEP` | A line is nested below the note level. |
 | `W_PESTLE_BAD_VALUE` | `impact:`, `likely:`, `when:` or `trend:` has a value it does not take. |
 | `W_PESTLE_UNKNOWN_VIEW` | `view:` is not one of the five views. |
-| `W_PESTLE_VIEW_NOT_DRAWN` | `view:` names a reserved view (`radar`, `swot` or `ranked`), which does not draw yet; the grid is drawn instead. |
+| `W_PESTLE_VIEW_NOT_DRAWN` | `view:` names a reserved view (`swot` or `ranked`), which does not draw yet; the grid is drawn instead. |
 | `W_PESTLE_EMPTY_SECTION` | A section has no factors. Its panel still draws. |
 | `W_PESTLE_ALL_HIGH` | Three or more factors, more than half of them `impact: high`: nothing stands out. |
 | `W_PESTLE_LOW_SCORE` | A factor scores 2 or less: a candidate to drop. |
