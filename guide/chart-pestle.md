@@ -36,7 +36,7 @@ A PESTLE analysis lists the outside forces acting on a plan under six headings: 
 
 ```
 pestle Title
-// optional: view: grid|matrix|radar, no-title, palette
+// optional: view: grid|matrix|radar|swot, no-title, palette
 
 political|economic|social|technological|legal|environmental|ethical|demographic [Label] [color]
   + Opportunity text  impact: high, likely: medium, when: now, trend: up
@@ -188,6 +188,33 @@ environmental
   - Hurricane season wrecks the cane fields  impact: high, likely: medium, when: now, trend: stable
 ```
 
+## The SWOT view
+
+`view: swot` turns the analysis into the outside half of a [SWOT](chart-swot.md). **Opportunities** holds every `+` factor scoring **6 or more** (impact × likely), from every section, and **Threats** every `-` factor that does; each panel sorts by score, highest first, and ties keep source order. Each factor is tagged with its section's letter — P, E, S, T, L, E — in the section's colour, and a key under the panels names the letters. A neutral factor, or one missing `impact:` or `likely:`, never makes the cut; the line under the key counts the factors left out. **Strengths** and **Weaknesses** draw empty, marked "Internal: not in a PESTLE": a PESTLE looks only outside, so those two panels are yours to fill in a `swot` of your own.
+
+```dgmo
+pestle Tortuga Rum Co. sails north
+// view: swot fills Opportunities and Threats with the factors scoring 6 or more, by score, each tagged by its section's letter; Strengths and Weaknesses are internal, so they stay empty.
+view: swot
+
+political
+  + Governor grants a free-port charter  impact: high, likely: high, when: now
+  - Navy blockade of the northern lanes  impact: high, likely: medium, when: 1-3y, trend: up
+economic
+  + Northern taverns pay double per cask  impact: medium, likely: high, when: now, trend: up
+  - Sugar cane prices climb  impact: medium, likely: medium, when: now, trend: up
+social
+  + Sailors want spiced rum over grog  impact: medium, likely: high, when: now
+  - Temperance preachers in the colonies  impact: low, likely: high, when: 3-5y, trend: new
+technological
+  + Copper stills cut the boil time  impact: medium, likely: medium, when: 1-3y
+  + Steam ships, one day  impact: high, likely: low
+legal
+  - Excise men stamp every barrel  impact: medium, likely: high, when: 1-3y, trend: new
+environmental
+  - Hurricane season wrecks the cane fields  impact: high, likely: medium, when: now, trend: stable
+```
+
 ## Directives
 
 | Directive | Effect |
@@ -195,7 +222,8 @@ environmental
 | `view: grid` | The grid, the default. |
 | `view: matrix` | Impact against likelihood on a 3×3 grid, with a numbered key (see [The matrix view](#the-matrix-view)). |
 | `view: radar` | A sector per section and a ring per `when:`, with the same numbered key (see [The radar view](#the-radar-view)). |
-| `view: swot`, `view: ranked` | Reserved: each parses, warns, and draws the grid. |
+| `view: swot` | Opportunities and Threats from the factors scoring 6 or more, each tagged by its section's letter; Strengths and Weaknesses empty (see [The SWOT view](#the-swot-view)). |
+| `view: ranked` | Reserved: parses, warns, and draws the grid. |
 | `no-title` | Hide the title and the acronym. |
 | `palette` | Universal option. |
 
@@ -212,7 +240,7 @@ PESTLE takes no tag group: the section colours and the ▲/▼ glyphs carry the 
 | `E_PESTLE_TOO_DEEP` | A line is nested below the note level. |
 | `W_PESTLE_BAD_VALUE` | `impact:`, `likely:`, `when:` or `trend:` has a value it does not take. |
 | `W_PESTLE_UNKNOWN_VIEW` | `view:` is not one of the five views. |
-| `W_PESTLE_VIEW_NOT_DRAWN` | `view:` names a reserved view (`swot` or `ranked`), which does not draw yet; the grid is drawn instead. |
+| `W_PESTLE_VIEW_NOT_DRAWN` | `view: ranked`, a reserved view that does not draw yet; the grid is drawn instead. |
 | `W_PESTLE_EMPTY_SECTION` | A section has no factors. Its panel still draws. |
 | `W_PESTLE_ALL_HIGH` | Three or more factors, more than half of them `impact: high`: nothing stands out. |
 | `W_PESTLE_LOW_SCORE` | A factor scores 2 or less: a candidate to drop. |

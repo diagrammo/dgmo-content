@@ -1,0 +1,20 @@
+pestle Tortuga Rum Co. sails north
+// view: swot fills Opportunities and Threats with the factors scoring 6 or more, by score, each tagged by its section's letter; Strengths and Weaknesses are internal, so they stay empty.
+view: swot
+
+political
+  + Governor grants a free-port charter  impact: high, likely: high, when: now
+  - Navy blockade of the northern lanes  impact: high, likely: medium, when: 1-3y, trend: up
+economic
+  + Northern taverns pay double per cask  impact: medium, likely: high, when: now, trend: up
+  - Sugar cane prices climb  impact: medium, likely: medium, when: now, trend: up
+social
+  + Sailors want spiced rum over grog  impact: medium, likely: high, when: now
+  - Temperance preachers in the colonies  impact: low, likely: high, when: 3-5y, trend: new
+technological
+  + Copper stills cut the boil time  impact: medium, likely: medium, when: 1-3y
+  + Steam ships, one day  impact: high, likely: low
+legal
+  - Excise men stamp every barrel  impact: medium, likely: high, when: 1-3y, trend: new
+environmental
+  - Hurricane season wrecks the cane fields  impact: high, likely: medium, when: now, trend: stable
