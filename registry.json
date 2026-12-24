@@ -6322,6 +6322,7 @@
         }
       ]
     },
+    {
       "id": "pestle-swot",
       "entity": "pestle",
       "file": "examples/pestle/pestle-swot.dgmo",
