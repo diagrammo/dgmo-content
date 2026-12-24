@@ -6336,6 +6336,19 @@
       ]
     },
     {
+      "id": "pestle-ranked",
+      "entity": "pestle",
+      "file": "examples/pestle/pestle-ranked.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
+    },
+    {
       "id": "raci",
       "entity": "raci",
       "file": "examples/raci/raci.dgmo",

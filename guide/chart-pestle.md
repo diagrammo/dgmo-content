@@ -215,6 +215,34 @@ environmental
   - Hurricane season wrecks the cane fields  impact: high, likely: medium, when: now, trend: stable
 ```
 
+## The ranked view
+
+`view: ranked` lays the analysis out as a table for reports: every factor from every section, one row each, highest score first. The columns are **rank**, **score** (impact × likely), the section's **letter** in its colour, the **factor** with its notes under it, its **direction** (▲ Opportunity, ▼ Threat, or Neutral), **when** it bites and its **trend**, in words, with a dash where the factor gives none. Factors with the same score keep source order and **share a rank**, and the next rank skips past them: scores 9, 6, 6 and 4 rank 1, 2, 2 and 4. A factor missing `impact:` or `likely:` has no score, so it comes last with no rank. A key under the table names the letters.
+
+```dgmo
+pestle Tortuga Rum Co. sails north
+// view: ranked lists every factor in one table, highest score first: tied scores share a rank, and the steam ships, with no likely:, come last with none.
+view: ranked
+
+political
+  + Governor grants a free-port charter  impact: high, likely: high, when: now
+    Charter signed at the next council
+  - Navy blockade of the northern lanes  impact: high, likely: medium, when: 1-3y, trend: up
+economic
+  + Northern taverns pay double per cask  impact: medium, likely: high, when: now, trend: up
+  - Sugar cane prices climb  impact: medium, likely: medium, when: now, trend: up
+social
+  + Sailors want spiced rum over grog  impact: medium, likely: high, when: now
+  - Temperance preachers in the colonies  impact: low, likely: high, when: 3-5y, trend: new
+technological
+  + Copper stills cut the boil time  impact: medium, likely: medium, when: 1-3y
+  + Steam ships, one day  impact: high
+legal
+  - Excise men stamp every barrel  impact: medium, likely: high, when: 1-3y, trend: new
+environmental
+  - Hurricane season wrecks the cane fields  impact: high, likely: medium, when: now, trend: stable
+```
+
 ## Directives
 
 | Directive | Effect |
@@ -223,7 +251,7 @@ environmental
 | `view: matrix` | Impact against likelihood on a 3×3 grid, with a numbered key (see [The matrix view](#the-matrix-view)). |
 | `view: radar` | A sector per section and a ring per `when:`, with the same numbered key (see [The radar view](#the-radar-view)). |
 | `view: swot` | Opportunities and Threats from the factors scoring 6 or more, each tagged by its section's letter; Strengths and Weaknesses empty (see [The SWOT view](#the-swot-view)). |
-| `view: ranked` | Reserved: parses, warns, and draws the grid. |
+| `view: ranked` | Every factor in one table, by score, with rank, score, letter, factor, direction, when and trend (see [The ranked view](#the-ranked-view)). |
 | `no-title` | Hide the title and the acronym. |
 | `palette` | Universal option. |
 
@@ -240,7 +268,6 @@ PESTLE takes no tag group: the section colours and the ▲/▼ glyphs carry the 
 | `E_PESTLE_TOO_DEEP` | A line is nested below the note level. |
 | `W_PESTLE_BAD_VALUE` | `impact:`, `likely:`, `when:` or `trend:` has a value it does not take. |
 | `W_PESTLE_UNKNOWN_VIEW` | `view:` is not one of the five views. |
-| `W_PESTLE_VIEW_NOT_DRAWN` | `view: ranked`, a reserved view that does not draw yet; the grid is drawn instead. |
 | `W_PESTLE_EMPTY_SECTION` | A section has no factors. Its panel still draws. |
 | `W_PESTLE_ALL_HIGH` | Three or more factors, more than half of them `impact: high`: nothing stands out. |
 | `W_PESTLE_LOW_SCORE` | A factor scores 2 or less: a candidate to drop. |
