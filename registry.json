@@ -6297,6 +6297,19 @@
       ]
     },
     {
+      "id": "pestle-matrix",
+      "entity": "pestle",
+      "file": "examples/pestle/pestle-matrix.dgmo",
+      "isPrimary": false,
+      "status": "draft",
+      "placements": [
+        {
+          "surface": "docs",
+          "role": "docs"
+        }
+      ]
+    },
+    {
       "id": "raci",
       "entity": "raci",
       "file": "examples/raci/raci.dgmo",
