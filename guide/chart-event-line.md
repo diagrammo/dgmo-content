@@ -93,7 +93,7 @@ In the desktop app you can also **hover a legend value** to light it, **click it
   1996 CSS  t: Standard
 ```
 
-The bare flag is canonical and composes with an era color in either order (`[Era] blue collapsed`, `[Era] collapsed blue`). The metadata form `[Era] collapsed: true` is also accepted, and `collapsed: false` spells out the default.
+The bare flag is canonical and composes with an era color in either order (`[Era] blue collapsed`, `[Era] collapsed blue`).
 
 ## Future events (TBD)
 

@@ -60,7 +60,7 @@ Written at the top level, one per line, after the `timeline Title` line.
 | Directive | Effect |
 | --------- | ------ |
 | `sort time \| group \| tag \| tag:GroupName` | Event ordering. `time` is the default and also opts out of swimlanes. |
-| `lane-by <GroupName>` | Arrange events into swimlanes by tag value. Equivalent to `sort tag:<GroupName>`; aliases resolve. |
+| `lane-by <GroupName>` | Arrange events into swimlanes by tag value. Aliases resolve. |
 | `swimlanes` | Force lane backgrounds per group. Accepted back-compat spelling alongside `lane-by`. |
 | `active-tag <GroupName>` | Pin which declared tag group colors the events at rest, so the choice travels with the file. |
 | `no-scale` | Drop the date axis and its scale. The scale is **on by default** — this is the opt-out; there is no `scale` directive to turn it on. |
@@ -326,7 +326,7 @@ tag Priority
 
 - `lane-by GroupName` — the swimlane axis; uses that tag group for lanes (aliases work: `lane-by t` resolves to `lane-by Team`)
 - It's named `lane-by` rather than `swimlane` because `swimlane` is its own chart type
-- `sort tag:GroupName` and `swimlanes` are accepted back-compat spellings
+- `swimlanes` is an accepted back-compat spelling
 
 This directive is persisted from the app's swimlane picker, so it lives in the source and every renderer honors it.
 

@@ -185,7 +185,7 @@ note
   Top us off to `50L` and the shanties start.
 ```
 
-The body supports simple inline markdown (`**bold**`, `*italic*`, `` `code` ``), `- `/`* ` bullets, and blank-line gaps. It renders in the **left column** for `thermometer`/`gauge` and **under the bar** for the default face. `no-notes` hides it even when authored — that plural spelling is canonical; the singular `no-note` is accepted as a legacy alias and does the same thing.
+The body supports simple inline markdown (`**bold**`, `*italic*`, `` `code` ``), `- `/`* ` bullets, and blank-line gaps. It renders in the **left column** for `thermometer`/`gauge` and **under the bar** for the default face. `no-notes` hides it even when authored.
 
 ## Over-target & edge cases
 

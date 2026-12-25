@@ -244,13 +244,12 @@ Flagship -> Sloop
 | `hide`        | `alias:value`     | none        | Hide nodes with a specific tag value        |
 | `heat`        | `<Label> [color]` | none        | Names the numeric heat dimension and optional ramp hue |
 | `no-value`    | (flag)            | off         | Suppress each box's `heat:` number (values print by default) |
-| `show-values` | (flag)            | —           | Legacy no-op — values already print by default. Kept so older files still parse. |
 | `no-notes`    | (flag)            | off         | Suppress every `note` annotation            |
 | `no-title`    | (flag)            | off         | Hide the title line                         |
 | `no-legend`   | (flag)            | off         | Hide the legend                             |
 | `fill-tint` \| `fill-solid` \| `fill-outline` | (flag) | `fill-tint` | Fill treatment — see [Appearance](#appearance) |
 
-`heat`, `no-value`, `show-values`, `active-tag`, and the appearance flags are **pre-content** directives: write them above the first node.
+`heat`, `no-value`, `active-tag`, and the appearance flags are **pre-content** directives: write them above the first node.
 
 ## Notes
 

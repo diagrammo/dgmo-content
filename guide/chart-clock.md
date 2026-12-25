@@ -152,11 +152,11 @@ New York      as Dani (NY)
 Tokyo         as Deckhand
 ```
 
-So direction is a pair of bare flags: `direction-tb` (the default vertical stack) and `direction-lr` (the horizontal strip). The older key-and-value spelling still parses — `direction lr` (or its `direction columns` alias) matches `direction-lr`, and `direction tb` matches `direction-tb` — but the bare flags are the form to write. It composes with everything else (`analog`, `color-by`, `hours`): in `direction-lr` mode the color tint fills each **column** instead of each row, and analog dials sit at the top of their column. Keep the zone count small (three or four) in `direction-lr` mode so the columns stay wide enough to read; longer lists are better as the vertical stack.
+So direction is a pair of bare flags: `direction-tb` (the default vertical stack) and `direction-lr` (the horizontal strip). It composes with everything else (`analog`, `color-by`, `hours`): in `direction-lr` mode the color tint fills each **column** instead of each row, and analog dials sit at the top of their column. Keep the zone count small (three or four) in `direction-lr` mode so the columns stay wide enough to read; longer lists are better as the vertical stack.
 
 ## Working hours
 
-Add a working window with `hours <start>-<end>` and optional `workweek <range>` to shade each zone's on-hours, so an out-of-hours teammate reads at a glance and the overlap window is obvious. The window is 24-hour by default but also accepts `HH:MM` and am/pm (`hours 8:30-17:15`, `hours 9am-6pm`). The working days accept a range or a list (`workweek mon-fri`, `workweek mon,wed,fri`); `days` is an accepted alias for `workweek` and behaves identically. Reach for this only when the point is scheduling; drop it for a plain "current time" widget.
+Add a working window with `hours <start>-<end>` and optional `workweek <range>` to shade each zone's on-hours, so an out-of-hours teammate reads at a glance and the overlap window is obvious. The window is 24-hour by default but also accepts `HH:MM` and am/pm (`hours 8:30-17:15`, `hours 9am-6pm`). The working days accept a range or a list (`workweek mon-fri`, `workweek mon,wed,fri`). Reach for this only when the point is scheduling; drop it for a plain "current time" widget.
 
 ```dgmo
 clock When can the crew muster

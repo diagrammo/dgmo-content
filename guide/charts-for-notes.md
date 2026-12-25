@@ -32,7 +32,7 @@ A clock is most useful as a note about one person or office in another timezone:
 ```dgmo
 clock Sakura Travel
 hours 9am-5pm
-days mon-fri
+workweek mon-fri
 color-by work
 America/New_York as Our travel agent
 ```

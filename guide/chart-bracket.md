@@ -218,7 +218,6 @@ When a lower seed beats a higher one, the match is auto-flagged **UPSET**, and t
 | `rounds A, B, C` | Name the round columns inline, from the entry round inward. |
 | `rounds` (bare) | Header of an **indented block** — one `Name [color]` per line — when you want to tint individual rounds. |
 | `no-rounds` | Drop the round header strip entirely. `no-round` is accepted as the same flag. |
-| `accent <color>` | Legacy alias for the title-line trailing color that sets the winner accent. A color on line 1 wins over it. |
 | `single-elim` \| `double-elim` | Bracket format. `single-elim` is the default; see [Format](#format). |
 | `no-legend` | Hide the legend strip while keeping the tag coloring. |
 | `fill-tint` \| `fill-solid` \| `fill-outline` | Fill treatment — see [Appearance](#appearance). |

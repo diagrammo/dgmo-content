@@ -78,7 +78,6 @@ Written at the top level, one per line, after the `tech-radar Title` line.
 | Directive | Effect |
 | --------- | ------ |
 | `no-blip-legend` | Suppress the numbered blip reference listing below the radar. The listing is **on by default** — this is the opt-out. |
-| `show-blip-legend` | Accepted for backward compatibility; the listing is already on, so this does nothing. |
 | `fill-tint` | Soft tinted fills (default). |
 | `fill-solid` | Saturated solid fills. |
 | `fill-outline` | Outline only, no fill. |
