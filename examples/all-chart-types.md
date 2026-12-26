@@ -550,6 +550,8 @@ Cooks & Surgeons  5
 
 ```dgmo
 polar-area Ships Sighted by Month
+no-value
+no-percent
 
 January blue 14
 February blue 11
@@ -563,8 +565,6 @@ September red 36
 October red 29
 November purple 20
 December blue 16
-no-value
-no-percent
 ```
 
 ### Radar Chart
