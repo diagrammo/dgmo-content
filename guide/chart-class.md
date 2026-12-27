@@ -1,7 +1,7 @@
 ```dgmo
 class Ship Class Hierarchy
 
-Vessel [abstract] blue
+abstract Vessel blue
   # name: string
   + sail(): void
 
@@ -29,7 +29,7 @@ Sloop extends Ship green
   - speed: number
   + flee(): void
 
-ShipType [enum]
+enum ShipType
   Sloop
   Galleon
   ManOWar
@@ -79,20 +79,20 @@ User
 
 ### Modifiers
 
-Add a modifier in brackets to change the class type:
+Put a modifier before the class name to change the class type:
 
-| Modifier  | Syntax             | Appearance                              |
-| --------- | ------------------ | --------------------------------------- |
-| Interface | `Name [interface]` | `«interface»` badge, blue               |
-| Abstract  | `Name [abstract]`  | `«abstract»` badge, italic name, purple |
-| Enum      | `Name [enum]`      | `«enum»` badge, yellow                  |
+| Modifier  | Syntax           | Appearance                              |
+| --------- | ---------------- | --------------------------------------- |
+| Interface | `interface Name` | `«interface»` badge, blue               |
+| Abstract  | `abstract Name`  | `«abstract»` badge, italic name, purple |
+| Enum      | `enum Name`      | `«enum»` badge, yellow                  |
 
 ### Enum Values
 
 Enum classes list plain values instead of typed fields:
 
 ```
-OrderStatus [enum]
+enum OrderStatus
   Pending
   Confirmed
   Shipped
@@ -189,7 +189,7 @@ Colors are auto-assigned by modifier type. Override with a trailing color name (
 
 ```
 Ship red
-Engine [abstract] purple
+abstract Engine purple
 ```
 
 ## Notes
@@ -219,11 +219,11 @@ note Ship red
 ```dgmo
 class Design Patterns
 
-Drawable [interface]
+interface Drawable
   + draw(): void
   + resize(w: number, h: number): void
 
-Shape implements Drawable [abstract] purple
+abstract Shape implements Drawable purple
   # x: number
   # y: number
   + area(): number

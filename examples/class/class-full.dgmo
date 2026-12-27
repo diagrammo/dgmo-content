@@ -1,10 +1,10 @@
 class Plunder Ledger Model
 
-Plunderable [interface]
+interface Plunderable
   + appraise(): number
   + seize(by: Crew): void
 
-Ship [abstract]
+abstract Ship
   # name: string
   # hull: number
   + sail(to: Port): void
@@ -31,7 +31,7 @@ Pirate
   - share: number
   -> Rank : holds
 
-Rank [enum]
+enum Rank
   Captain
   Quartermaster
   Navigator
