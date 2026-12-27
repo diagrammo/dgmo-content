@@ -3,7 +3,7 @@ subtitle Median share of plunder by rank, before and after the Tortuga mutiny, d
 series Before gray, After red
 sort After
 gap
-connector direction
+connector change
 x-axis 0..
 
 Captain 212 296

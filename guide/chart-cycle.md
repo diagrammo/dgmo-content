@@ -129,7 +129,7 @@ Ship purple
   Release to everyone
 ```
 
-The back edge is drawn **dashed**, inside the ring, so it reads as the way back rather than the main flow. It takes the source step's colour unless you set `color:`. An arrow to the previous step runs just inside the ring; to any other step it curves across the middle, clear of the other steps, the `center` text and the other labels. A step can have several back edges, one line each. It works with `direction-counterclockwise`, `circle-nodes`, `autonumber` and `center`.
+The back edge is drawn **dashed**, inside the ring, so it reads as the way back rather than the main flow. It takes the source step's colour unless you set `color:`. An arrow to the previous step runs just inside the ring; to any other step it curves across the middle, clear of the other steps, the `center` text and the other labels. A step can have several back edges, one line each. It works with `counterclockwise`, `circle-nodes`, `autonumber` and `center`.
 
 Leave out the forward line (`-Approved->` above) and the named arrow **replaces** the step's arrow to the next step instead — drawn solid, as part of the loop. Use that for a loop with a lead-in step:
 
@@ -172,7 +172,7 @@ Another Step span: 1.5
 
 | Directive | Effect |
 |-----------|--------|
-| `direction-counterclockwise` | Reverse cycle direction (default: clockwise) |
+| `counterclockwise` | Run the cycle counterclockwise (default: clockwise) |
 | `circle-nodes` | Render nodes as circles instead of rounded rectangles |
 | `center TEXT` | Text in the middle of the ring (`center PDCA`; quotes optional) |
 | `autonumber` | Number the steps 1, 2, 3… in source order, as a badge on each node's outer edge |
@@ -180,7 +180,7 @@ Another Step span: 1.5
 ```
 cycle Simple Loop
 
-direction-counterclockwise
+counterclockwise
 
 Plan
 Do

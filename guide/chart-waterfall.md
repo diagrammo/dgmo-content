@@ -53,7 +53,7 @@ End total
 | `direction down`                        | A cost bridge: a rise is red and a fall is green   |
 | `no-connectors`                         | Drop the dashed connectors                         |
 | `no-value`                              | Hide the value labels                              |
-| `orientation-horizontal` (`horizontal`) | Steps down the left, values across, as on `bar`    |
+| `orientation-horizontal`                | Steps down the left, values across, as on `bar`    |
 | `format`, `unit`, `locale`              | The number format of the values and the axis       |
 | `subtitle`, `footnote`                  | The chart frame (a source credit is a footnote line, e.g. `footnote **Source:** Ledger`) |
 

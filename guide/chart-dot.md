@@ -4,7 +4,7 @@ subtitle Median share of plunder by rank, before and after the Tortuga mutiny, d
 series Before gray, After red
 sort After
 gap
-connector direction
+connector change
 x-axis 0..
 
 Captain 212 296
@@ -70,8 +70,8 @@ Cook 71
 | `sort <series>` | Rows by that series' value, largest first |
 | `sort name` | Rows A–Z. Default: as written |
 | `gap` | Print last − first at each row's right end, signed (`+7`, `−3`) |
-| `connector direction` | Connectors green for a rise and red for a fall. Default: grey |
-| `connector direction down` | The same, flipped, for when a fall is good |
+| `connector change` | Connectors green for a rise and red for a fall. Default: grey |
+| `connector change lower-better` | The same, flipped, for when a fall is good |
 | `x-axis [min..max] [log]` | The value range and scale |
 | `format`, `unit`, `locale` | The number format of the axis and the gaps |
 | `subtitle`, `source`, `footnote` | The chart frame |
@@ -109,7 +109,7 @@ Colors come from the active palette — see [Colors](colors.md). Set the palette
 
 - **A row with a different number of values than `series`** warns and is not drawn.
 - **Two values with no `series` line** warn: without `series` the chart expects one value per row.
-- **`gap`, `sort gap` or `connector direction` on a one-value chart** warn and are ignored.
+- **`gap`, `sort gap` or `connector change` on a one-value chart** warn and are ignored.
 - **`sort` naming a series that does not exist** warns; the rows stay as written.
 - **A value written with a unit, like `71%`,** is not a number. Write `71` and set `unit` or `format`.
 - Anything that renders but looks wrong: [Troubleshooting](troubleshooting.md) is organised by symptom.
