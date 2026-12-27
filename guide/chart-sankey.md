@@ -125,23 +125,26 @@ Revenue green
   Costs red 600
   Profit blue 400
 
-// or with arrows
-Revenue green -> Costs red 600
+// or with arrows: a colour after the source, or a bare line per node
+Revenue green -> Costs 600
+Costs red
 ```
 
 Uncolored nodes use the palette's default series colors.
 
 ### Link colors
 
-Append a color name (lowercase) after the value to color a specific link:
+Color a specific link with a color name (lowercase). On an arrow line it goes after the target and before the value, the same place as on arc. On an indented child line it goes after the value:
 
 ```
 Revenue
   Costs 600 orange
 
 // or with arrows
-Revenue -> Costs 600 orange
+Revenue -> Costs orange 600
 ```
+
+On an arrow line, a color after the value (`Revenue -> Costs 600 orange`) is an error that names the fix.
 
 Uncolored links use a gradient between their source and target node colors.
 
