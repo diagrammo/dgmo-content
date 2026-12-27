@@ -90,7 +90,7 @@ can long endure.
 
 Words cycle through the active palette's colors, and weight drives font size, not hue — color here is decoration, not a second data channel. See [Colors](colors.md). Set the palette and light/dark theme at render time with `--palette <name>` and `--theme light|dark|transparent`.
 
-A word cloud draws words rather than filled shapes, so the universal fill family (`fill-tint` / `fill-solid` / `fill-outline`) has no effect, and there is no legend for `no-legend` to suppress.
+A word cloud draws words rather than filled shapes, so the universal fill family (`fill-tint` / `fill-solid` / `fill-outline`) warns and is ignored, and there is no legend for `no-legend` to suppress.
 
 ## Common mistakes
 

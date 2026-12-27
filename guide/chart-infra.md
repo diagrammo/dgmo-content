@@ -193,7 +193,7 @@ Orders
 | `active-tag`          | `active-tag Team`       | Tag dimension to color by (first declared is active by default; `none` suppresses) | first group |
 | `direction-lr` / `direction-tb` | `direction-tb` | Layout flow. Bare keyword, no value.                                  | `direction-lr` |
 
-The supported appearance flags `no-title` and `no-legend` are also bare keywords written here — see [Appearance](#appearance). Infra accepts `fill-tint`, `fill-solid`, and `fill-outline`, but deliberately does not apply them.
+The supported appearance flags `no-title` and `no-legend` are also bare keywords written here — see [Appearance](#appearance). The fill family (`fill-tint`, `fill-solid`, `fill-outline`) does not apply: each warns and is ignored.
 
 The three `slo-*` keys can *also* be written as properties on an individual component, in their colon form (`slo-availability: 99.9%` indented under a node). A component-level value overrides the diagram-wide setting for that node. This dual role is why the colonized top-level form fails so confusingly — the colon form is real syntax, just not at indent 0.
 
@@ -1014,7 +1014,7 @@ StaticServer t: Platform
 
 ## Appearance
 
-Infra deliberately opts out of the universal fill modes: `fill-tint`, `fill-solid`, and `fill-outline` are accepted but do not change node fills.
+Infra opts out of the fill family: severity and SLO tints are data, so `fill-tint`, `fill-solid` and `fill-outline` each warn and are ignored.
 
 | Directive | Effect |
 | --------- | ------ |

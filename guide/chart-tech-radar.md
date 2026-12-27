@@ -78,9 +78,6 @@ Written at the top level, one per line, after the `tech-radar Title` line.
 | Directive | Effect |
 | --------- | ------ |
 | `no-blip-legend` | Suppress the numbered blip reference listing below the radar. The listing is **on by default** — this is the opt-out. |
-| `fill-tint` | Soft tinted fills (default). |
-| `fill-solid` | Saturated solid fills. |
-| `fill-outline` | Outline only, no fill. |
 | `no-title` | Hide the title line. |
 
 ## Rings
@@ -215,16 +212,11 @@ Morale quadrant: bottom-right
 
 ## Appearance
 
-Every chart accepts the universal appearance directives:
-
 | Directive | Effect |
 | --------- | ------ |
-| `fill-tint` | Soft tinted fills (default). |
-| `fill-solid` | Saturated solid fills. |
-| `fill-outline` | Outline only, no fill. |
 | `no-title` | Hide the title line. |
 
-The radar's legend is the numbered blip listing, so use `no-blip-legend` rather than the universal `no-legend` to suppress it.
+The fill family (`fill-tint` / `fill-solid` / `fill-outline`) does not apply: ring and quadrant colours are data, so each warns and is ignored. The radar's legend is the numbered blip listing, so use `no-blip-legend` rather than the universal `no-legend` to suppress it.
 
 Quadrant colors default to blue, green, red, and orange going clockwise from top-left, and each blip inherits its quadrant's color. Override a quadrant with `color: <name>` on its declaration. Colors come from the active palette — see [Colors](colors.md). Set the palette and light/dark theme at render time with `--palette <name>` and `--theme light|dark|transparent`.
 

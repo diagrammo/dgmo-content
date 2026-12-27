@@ -90,13 +90,10 @@ for that locale's separators.
 
 ## Appearance
 
-Every chart accepts the universal appearance directives:
-
 | Directive | Effect |
 | --------- | ------ |
-| `fill-tint` | Soft tinted fills (default). |
-| `fill-solid` | Saturated solid fills. |
-| `fill-outline` | Outline only, no fill. |
+| `fill-tint` | Soft tinted `fill` band (default). |
+| `fill-solid` | Opaque `fill` band. |
 | `no-title` | Hide the title line. |
 | `no-legend` | Hide the legend. |
 

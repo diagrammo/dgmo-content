@@ -253,6 +253,7 @@ environmental
 | `view: swot` | Opportunities and Threats from the factors scoring 6 or more, each tagged by its section's letter; Strengths and Weaknesses empty (see [The SWOT view](#the-swot-view)). |
 | `view: ranked` | Every factor in one table, by score, with rank, score, letter, factor, direction, when and trend (see [The ranked view](#the-ranked-view)). |
 | `no-title` | Hide the title and the acronym. |
+| `fill-tint` · `fill-solid` · `fill-outline` | Header band fill (see [Appearance](#appearance)). |
 | `palette` | Universal option. |
 
 PESTLE takes no tag group: the section colours and the ▲/▼ glyphs carry the meaning.
@@ -274,7 +275,7 @@ PESTLE takes no tag group: the section colours and the ▲/▼ glyphs carry the 
 
 ## Appearance
 
-PESTLE takes `no-title` and `palette` only. The fill directives and `no-legend` are not options here: at indent 0 they read as an unknown section.
+PESTLE takes `no-title`, `palette` and the fill family. `fill-tint` (default), `fill-solid` and `fill-outline` restyle the section header bands of the grid and swot views: a tint of the section colour, the full colour, or no fill and a frame in the colour. The swot view's internal panel, the radar's band ramp and the letter tags do not change. `no-legend` is not an option here: at indent 0 it reads as an unknown section.
 
 The legend reads Opportunity, Threat, Impact and "Top three by score (impact × likely)". Colors come from the active palette — see [Colors](colors.md). Set the palette and light/dark theme at render time with `--palette <name>` and `--theme light|dark|transparent`.
 

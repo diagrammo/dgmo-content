@@ -85,6 +85,9 @@ On costs a rise is bad news, so `direction down` flips the colours: overspend is
 | Directive | Effect |
 | --------- | ------ |
 | `no-title` | Hide the title line. |
+| `fill-tint` | Bars in a 25% tint (default). |
+| `fill-solid` | Bars in the full colour. |
+| `fill-outline` | Bars unfilled with a coloured outline. |
 
 Colors come from the active palette — see [Colors](colors.md). Set the palette and light/dark theme at render time with `--palette <name>` and `--theme light|dark|transparent`.
 

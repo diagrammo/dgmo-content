@@ -185,15 +185,12 @@ Go 10 8 7
 
 ## Appearance
 
-Every chart accepts the universal appearance directives:
-
 | Directive | Effect |
 | --------- | ------ |
-| `fill-tint` | Soft tinted fills (default). |
-| `fill-solid` | Saturated solid fills. |
-| `fill-outline` | Outline only, no fill. |
 | `no-title` | Hide the title line. |
 | `no-legend` | Hide the legend. |
+
+A slope chart draws lines and dots, so the fill family (`fill-tint` / `fill-solid` / `fill-outline`) does not apply: each warns and is ignored.
 
 Colors come from the active palette — see [Colors](colors.md). Set the palette and light/dark theme at render time with `--palette <name>` and `--theme light|dark|transparent`.
 

@@ -168,15 +168,14 @@ Nodes are created automatically from the source and target names. The same node 
 
 ## Appearance
 
-Every chart accepts the universal appearance directives:
-
 | Directive | Effect |
 | --------- | ------ |
-| `fill-tint` | Soft tinted fills (default). |
-| `fill-solid` | Saturated solid fills. |
-| `fill-outline` | Outline only, no fill. |
+| `fill-tint` | Soft tinted node bars and ribbons (default). |
+| `fill-solid` | Node bars and ribbons in the full colour. |
 | `no-title` | Hide the title line. |
 | `no-legend` | Hide the legend. |
+
+`fill-outline` warns and is ignored: a hollow ribbon erases the flow.
 
 Colors come from the active palette — see [Colors](colors.md). Set the palette and light/dark theme at render time with `--palette <name>` and `--theme light|dark|transparent`.
 

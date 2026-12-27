@@ -389,7 +389,7 @@ All colors — tag values, a direct color on a region or POI, and the `region-he
 ## Appearance
 
 Map opts out of the universal fill family — a map's tint *is* its data, so
-`fill-tint` / `fill-solid` / `fill-outline` would fight the choropleth. The
+`fill-tint` / `fill-solid` / `fill-outline` would fight the choropleth, so each warns and is ignored. The
 universal switches it does take:
 
 | Directive | Effect |

@@ -145,13 +145,11 @@ The chart stays 2×2 at any width and scales as a whole. Long text wraps and pan
 
 ## Appearance
 
-Every chart accepts the universal appearance directives:
-
 | Directive | Effect |
 | --------- | ------ |
-| `fill-tint` | Soft tinted fills (default). |
-| `fill-solid` | Saturated solid fills. |
-| `fill-outline` | Outline only, no fill. |
+| `fill-tint` | Section header bands in a tint of the section colour (default). |
+| `fill-solid` | Header bands in the full section colour. |
+| `fill-outline` | Header bands unfilled with a frame in the section colour; a tagged row's tint becomes a frame too. |
 | `no-title` | Hide the title line. |
 | `no-legend` | Hide the legend. |
 

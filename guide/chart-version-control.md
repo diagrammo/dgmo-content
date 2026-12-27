@@ -206,7 +206,7 @@ hotfix from main order: 3 red
 
 Commits, merge nodes, tag pills, and `ref` pointers inherit their lane's color; ghosted commits and `origin/…` refs are drawn faded against it. Colors come from the active palette — see [Colors](colors.md). Set the palette and light/dark theme at render time with `--palette <name>` and `--theme light|dark|transparent`.
 
-The universal fill family (`fill-tint` / `fill-solid` / `fill-outline`) and `no-title` do not apply here — a commit graph draws dots and lanes rather than filled shapes. Use `no-labels`, `no-lanes`, and `no-head` above to subtract detail.
+The universal fill family (`fill-tint` / `fill-solid` / `fill-outline`) and `no-title` do not apply here — a commit graph draws dots and lanes rather than filled shapes, so each warns and is ignored. Use `no-labels`, `no-lanes`, and `no-head` above to subtract detail.
 
 ## Next
 
