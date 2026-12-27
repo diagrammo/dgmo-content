@@ -1,6 +1,6 @@
 ```dgmo
 arc Pirate Alliances
-layout chord
+chord
 
 [Caribbean] red
   Blackbeard -> Bonnet    60
@@ -45,7 +45,6 @@ An arc chart maps **weighted connections across a set of entities** — who conn
 ```
 arc Chart Title
 order appearance
-layout arc
 
 Source -> Target weight
 ```
@@ -54,7 +53,7 @@ Source -> Target weight
 
 | Key      | Description                                                         | Required |
 | -------- | ------------------------------------------------------------------- | -------- |
-| `chart`  | Must be `arc` — the circular ("chord") layout is selected with `layout chord`, not a separate keyword | Yes      |
+| `chart`  | Must be `arc` — the circular ("chord") layout is the bare `chord` flag, not a separate chart type | Yes      |
 | `order`  | Node ordering: `appearance` (default), `name`, `group`, or `degree` | No       |
 | `layout` | `arc` (default, linear) or `chord` (ribbons on a ring)              | No       |
 | `orientation-horizontal` \| `orientation-vertical` | Baseline orientation of the linear arc layout (default horizontal) | No       |
@@ -96,7 +95,7 @@ Nodes inherit the color of the group in which they first appear.
 
 ## Chord Layout
 
-Add `layout chord` to draw the same links as ribbons on a ring instead of arcs
+Add the bare word `chord` to draw the same links as ribbons on a ring instead of arcs
 along a line. Groups, ordering, colors and weights all carry over.
 
 - Each node is an outer segment, sized by its total flow — what it gives plus
@@ -116,7 +115,7 @@ along a line. Groups, ordering, colors and weights all carry over.
 
 ```dgmo
 arc Pirate Alliance Network
-layout chord
+chord
 
 Blackbeard -> Bonnet 150
 Blackbeard -> Vane 80

@@ -64,7 +64,7 @@ const plunder = ships.reduce((sum, s) => sum + s.gold, 0);
 
 ```dgmo
 arc Pirate Alliances
-layout chord
+chord
 
 [Caribbean] red
   Blackbeard -> Bonnet    60
@@ -140,7 +140,7 @@ Coral Run        300 260 380 200
 
 ```dgmo
 arc Who Sailed With Whom
-layout chord
+chord
 order group
 
 // By captain's fate

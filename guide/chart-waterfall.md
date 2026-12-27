@@ -50,7 +50,7 @@ End total
 
 | Option                                  | Effect                                             |
 | --------------------------------------- | -------------------------------------------------- |
-| `direction down`                        | A cost bridge: a rise is red and a fall is green   |
+| `lower-better`                          | A cost bridge: a rise is red and a fall is green   |
 | `no-connectors`                         | Drop the dashed connectors                         |
 | `no-value`                              | Hide the value labels                              |
 | `orientation-horizontal`                | Steps down the left, values across, as on `bar`    |
@@ -67,7 +67,7 @@ Rises are green, falls are red and totals are grey. A colour word before the num
 
 ```dgmo
 waterfall Ship Running Costs, Budget to Actual (doubloons)
-direction down
+lower-better
 
 Budgeted Costs 900 total
 Crew Wages +120
@@ -78,7 +78,7 @@ Rigging Replaced +30
 Actual Costs total
 ```
 
-On costs a rise is bad news, so `direction down` flips the colours: overspend is red, savings are green.
+On costs a rise is bad news, so `lower-better` flips the colours: overspend is red, savings are green.
 
 ## Appearance
 

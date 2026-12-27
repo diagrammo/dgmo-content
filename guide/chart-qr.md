@@ -86,14 +86,14 @@ fill-solid
 
 ### place
 
-Give `at: <lat>, <lng>` or `address:`, one of the two. `at:` opens the phone's own map app. Add `maps-google` or `maps-apple` to open that map instead. An `address:` needs one of the two, because the `geo:` format takes coordinates only.
+Give `at: <lat>, <lng>` or `address:`, one of the two. `at:` opens the phone's own map app. Add `maps google` or `maps apple` to open that map instead. An `address:` needs one of the two, because the `geo:` format takes coordinates only.
 
 ```dgmo
 qr Buried Treasure
 subtitle Dig three paces east of the old palm
 place
   at: 18.3358, -64.8963
-maps-google
+maps google
 footnote Scan for directions to the cove
 ```
 
@@ -118,7 +118,7 @@ no-details
 | `fill-tint` · `fill-solid` · `fill-outline` | The title band: a tint of the primary colour (default), the solid primary colour with white text, or no fill and a primary-coloured frame |
 | `no-details` | Leave the printed details off the card |
 | `no-title` | Leave the title band off. The title still names the file and, for an event or contact, the code's contents |
-| `maps-google` · `maps-apple` | A place opens that map app |
+| `maps google` · `maps apple` | A place opens that map app |
 | `contact-mecard` | A contact uses MeCard, not vCard |
 | `aspect W:H` | The card's ratio, for an exact paper size such as `aspect 85:55`, a business card |
 | `palette <name> [light\|dark]` | The colours |

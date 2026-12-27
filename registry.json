@@ -131,7 +131,7 @@
           "kind": "trigger"
         }
       ],
-      "guidance": "Set `order appearance` and list links so the busiest pairs sit next to each other — heavy connections then read as short arcs hugging the axis instead of long sweeps (otherwise placement is automatic and row order is ignored). Add `layout chord` for the circular (\"chord\") layout when relationships are genuinely reciprocal and many-to-many; leave it off (linear default) for hub-and-spoke or mostly one-directional flows.",
+      "guidance": "Set `order appearance` and list links so the busiest pairs sit next to each other — heavy connections then read as short arcs hugging the axis instead of long sweeps (otherwise placement is automatic and row order is ignored). Add `chord` for the circular (\"chord\") layout when relationships are genuinely reciprocal and many-to-many; leave it off (linear default) for hub-and-spoke or mostly one-directional flows.",
       "description": "Network relationships"
     },
     {
@@ -141,7 +141,7 @@
       "name": "Chord",
       "family": "data",
       "intent": [],
-      "produces": "layout chord",
+      "produces": "chord",
       "keywords": [
         {
           "text": "chord diagram",
@@ -2011,7 +2011,7 @@
           "kind": "trigger"
         }
       ],
-      "guidance": "Open with a total that has a number, write each change as it happened, and close with a bare `total` so the chart adds it up. Use `direction down` on a cost bridge, where a rise is bad news.",
+      "guidance": "Open with a total that has a number, write each change as it happened, and close with a bare `total` so the chart adds it up. Use `lower-better` on a cost bridge, where a rise is bad news.",
       "description": "Start-to-end bridge of signed steps — revenue bridges, budget to actual, variance walks"
     },
     {
