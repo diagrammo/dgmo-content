@@ -43,10 +43,10 @@ So you only write the year once — one `year` line covers every bare date below
 ```dgmo
 event-line Launch Week
 year 2026
-  Mar 3 Kickoff
-  3/10 Beta opens
-  03-24 Press embargo lifts
-  Apr 2 Public launch
+Mar 3 Kickoff
+3/10 Beta opens
+03-24 Press embargo lifts
+Apr 2 Public launch
 ```
 
 ## Directives

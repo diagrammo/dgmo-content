@@ -497,3 +497,22 @@ test('no guide page shows an image line with a web link', () => {
     `These guide pages show an image line with a web link: ${offenders.join(', ')}. An image ref is a file path relative to the diagram; every URL is skipped with a warning (#2720).`,
   );
 });
+
+/**
+ * A `year 2026` line followed by indented rows. `year` is a directive, not a
+ * container: rows indented under it read as nested under a line that holds
+ * nothing, and dgmo reports the whole block E_EMPTY_DIAGRAM (#3557, the
+ * writing-dates.md:44 event-line example). Rows sit at the chart's own indent.
+ */
+const ROWS_INDENTED_UNDER_YEAR = /^([ \t]*)year \d{4}[ \t]*\n\1[ \t]+\S/m;
+
+test('no guide page indents rows under a year line', () => {
+  const pages = guidePages();
+  assert.ok(pages.length > 0, 'guide/ holds no .md pages — the sweep would pass by finding nothing.');
+  const offenders = pages.filter((p) => ROWS_INDENTED_UNDER_YEAR.test(read(p)));
+  assert.deepEqual(
+    offenders,
+    [],
+    `These guide pages indent rows under a "year" line: ${offenders.join(', ')}. "year" is a directive, not a container; put the rows at the chart's own indent, or dgmo reads the block as E_EMPTY_DIAGRAM (#3557).`,
+  );
+});
