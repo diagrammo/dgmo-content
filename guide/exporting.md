@@ -147,7 +147,7 @@ Gunners 25
 Cooks 10
 ```
 
-`dgmo crew.dgmo -o crew.svg` gives a 1000x600 SVG. A flag beats the file, one dimension at a time: `--width 800` gives 800x600, and `--height 300` gives 1000x300. With `aspect 16:9`, `--width 800` gives 800x450. Use one `size` or `aspect` line per file. Wordcloud keeps its own `size <min> <max>` for the word range; only `size WxH` is the canvas there. The exact-size rule above still holds: chart types that size themselves from their content, such as flowchart and sequence, ignore the height.
+`dgmo crew.dgmo -o crew.svg` gives a 1000x600 SVG. A flag beats the file, one dimension at a time: `--width 800` gives 800x600, and `--height 300` gives 1000x300. With `aspect 16:9`, `--width 800` gives 800x450. Use one `size` or `aspect` line per file. `size` is the canvas on every chart type; a wordcloud sets its word range with `word-size <min> <max>`. The exact-size rule above still holds: chart types that size themselves from their content, such as flowchart and sequence, ignore the height.
 
 PNG export renders at **2x** unless you say otherwise. A diagram laid out at 1200x800 comes out as a 2400x1600 PNG. That is sharp enough for documents, slides and social cards.
 
