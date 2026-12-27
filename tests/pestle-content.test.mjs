@@ -130,8 +130,9 @@ test('the guide lists every pestle diagnostic code', () => {
 
 test('the guide offers only the options pestle takes', () => {
   const table = section(read(GUIDE), 'Directives');
-  for (const opt of ['`view: grid`', '`no-title`', '`palette`']) assert.ok(table.includes(opt), opt);
-  for (const not of ['fill-tint', 'fill-solid', 'fill-outline', 'no-legend', 'active-tag']) {
+  // The fill family is a pestle option since #3452 (decision #97).
+  for (const opt of ['`view: grid`', '`no-title`', '`palette`', '`fill-solid`']) assert.ok(table.includes(opt), opt);
+  for (const not of ['no-legend', 'active-tag']) {
     assert.ok(!table.includes(`| \`${not}\``), `${not} is not a pestle option`);
   }
 });
