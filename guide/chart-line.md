@@ -509,6 +509,7 @@ Era syntax: `era <start> -> <end> Label color`
 | `trend` | A dashed least-squares line per series, labelled with its slope | No |
 | `moving-average N` | Each series' trailing N-point average, drawn heavier | No |
 | `no-extremes` | Hide the marks and labels on each series' highest and lowest point (drawn by default) | No |
+| `values` | Print every point's value; by default each series prints its high, low and latest | No |
 | `no-value` | Hide the value labels at each point      | No       |
 
 The chart title is the rest of line 1 (`line Ship Speed Over Voyage`) — there is
