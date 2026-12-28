@@ -77,7 +77,7 @@ actual 6400
 target 10000
 ```
 
-The first line declares the chart type and a title. Put the **unit in the title** — there's no `format` or `currency` directive. `actual` and `target` are space-separated `key value` directives (like gantt's `start-date`): no colon. Values accept `_` separators (`10_000`) but not thousands commas.
+The first line declares the chart type and a title. Put the **unit in the title** — there's no `format` or `currency` directive. `actual` and `target` are space-separated `key value` directives (like gantt's `start-date`): no colon. Values accept digit grouping, `1,000` or `1_000`.
 
 The percent is simply `actual / target`. Values auto-compact for display (`6.4k`, `1.2M`).
 
