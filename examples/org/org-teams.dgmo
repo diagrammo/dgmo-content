@@ -24,7 +24,7 @@ Blackbeard r: Captain
     goal: Flagship, forty guns
 
     Anne Bonny r: FirstMate
-      [Gun Deck]
+      [Gun Deck] r: Gunner
         Cannonball Pete r: Gunner
         Smokey Jack r: Gunner, st: NewRecruit
         Powder Meg r: Swab, st: NewRecruit

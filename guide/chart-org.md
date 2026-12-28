@@ -168,14 +168,16 @@ Alex Chen
 
 Containers render as labeled boxes. They can have metadata like `goal:` and `charter:` which display below the container label.
 
+The header line takes the same tail as a group on every chart type: a colour word, then same-line metadata, then the bare `collapsed` flag, each optional. Same-line metadata is the indented form on one line, so `[Platform Team] t: Platform` equals `t: Platform` indented under it. On the line, use a reserved key (`role`, `location`, `description`, …) or a tag alias; put free keys like `goal:` on their own indented line. Any other text after `]` keeps the line a person: `[Bug] Fix login` is a person with that name.
+
 ## Node Colors
 
-Org is the one chart type that does **not** take a trailing color token on a
-node or container line. A container header is `[` label `]` and nothing else —
-`[Platform Team blue]` renders a team literally named "Platform Team blue", and
+Org does **not** take a trailing color token on a person line:
 `Alice Park blue` renders a person named "Alice Park blue". This is deliberate:
 org labels are people's names, and silently eating a trailing word would mangle
-anyone called Green or Brown.
+anyone called Green or Brown. A container colours from the word after the
+bracket, as on every chart type (`[Platform Team] blue`). Inside the brackets
+it is name text: `[Platform Team blue]` is a team named "Platform Team blue".
 
 Color an org chart with **tag groups** instead — declare the dimension you want
 to color by, then apply it as metadata. That also earns the chart a legend, which
