@@ -303,9 +303,9 @@ The default workweek is Mon-Fri. Override with `workweek` using a day range (`su
 
 Weekends are always visible as full-height grey bands. Holidays use darker labelled bands; their labels appear on hover in the interactive viewer and are absent from a static export.
 
-## Swimlane Mode
+## Lanes by Tag
 
-Use `lane-by GroupName` to reorganize the chart into horizontal swimlanes grouped by tag value:
+Use `lane-by GroupName` to cut the chart into horizontal lanes, one per tag value:
 
 ```
 lane-by Crew
@@ -320,9 +320,11 @@ tag Crew as c
   Chart Routes 10bd
 ```
 
-Each tag value gets its own collapsible lane. It's named `lane-by` rather than `swimlane` because `swimlane` is its own chart type. This directive is persisted from the app's swimlane picker, so it lives in the source and every renderer honors it. In the app, click the swimlane icon on a tag pill to switch between swimlane groups.
+Each tag value gets its own collapsible lane. It's named `lane-by` rather than `swimlane` because `swimlane` is its own chart type. The app writes this line when you pick a lane group, so it lives in the source and every renderer honors it. In the app, click the lane icon on a tag pill to lane by that group instead.
 
-An embed (a docs site, an Obsidian note, a shared link) has no swimlane picker. The `lane-by` line in the source is the only thing that sets its banding, and without one the embed shows no lanes. To band by a different tag group, name it instead — for example `lane-by Phase` for a `tag Phase` group.
+A lane is not a group: a `[Group]` header draws a group band with its tasks under it, and `lane-by` cuts the chart by a tag.
+
+An embed (a docs site, an Obsidian note, a shared link) has no lane picker. The `lane-by` line in the source is the only thing that sets its banding, and without one the embed shows no lanes. To band by a different tag group, name it instead — for example `lane-by Phase` for a `tag Phase` group.
 
 ## Settings
 
@@ -332,7 +334,7 @@ An embed (a docs site, an Obsidian note, a shared link) has no swimlane picker. 
 | `now-marker`     | Mark a moment: `now`, a date, a time, or both; then optional caption and colour | off |
 | `critical-path`  | Include critical-path data for the interactive viewer; the viewer toggle starts off | off |
 | `no-dependencies`| Leave the dependency arrows out (scheduling still follows them) | arrows drawn |
-| `sort`           | Task layout: `tag` or `tag:GroupName` for swimlanes      | `default`  |
+| `lane-by`        | Cut the chart into one lane per value of a tag group     | off        |
 | `active-tag`     | Group to color by (first declared is active by default; `none` suppresses) | first group |
 | `no-title`       | Suppress the chart banner title                          | off        |
 | `sprint-length`  | Sprint duration (`2w`, `10d`)                            | `2w`       |

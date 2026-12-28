@@ -84,7 +84,7 @@ of line 1 (`kanban Plunder Sprint 7`) — there is no `title` directive.
 | Directive | Effect | Default |
 | --------- | ------ | ------- |
 | `active-tag <Group>` | Which tag group colors the cards (`none` suppresses) | first declared |
-| `lane-by <Group>` | Slice the board into horizontal swimlanes by a tag group | off |
+| `lane-by <Group>` | Slice the board into horizontal lanes, one per value of a tag group | off |
 | `hide <key>[, <key>]` | Accepted for parity with `org`; kanban cards render all their metadata, so this currently has no visible effect | none |
 
 ## Columns
@@ -227,9 +227,9 @@ coloring dimension, and every renderer honors it.
 The card colour already shows the active group's value, so cards don't repeat
 it as a chip. In the example above, the cards show `High` but not `Frontend`.
 
-## Swimlanes
+## Lanes by Tag
 
-Slice the board into horizontal swimlanes by a tag group with `lane-by GroupName`. Each tag value gets its own lane, so cards split into rows (by owner, team, priority) while keeping their columns:
+Slice the board into horizontal lanes by a tag group with `lane-by GroupName`. Each tag value gets its own lane, so cards split into rows (by owner, team, priority) while keeping their columns:
 
 ```
 kanban Sprint Board
@@ -247,9 +247,9 @@ tag Team as t
   Landing page t: Frontend
 ```
 
-Cards don't show a chip for the swimlane group, because the lane already names the value. The other tag groups still show as chips.
+Cards don't show a chip for the lane group, because the lane already names the value. The other tag groups still show as chips.
 
-It's named `lane-by` rather than `swimlane` because `swimlane` is its own chart type. This directive is persisted from the app's swimlane picker, so it lives in the source and every renderer honors it.
+It's named `lane-by` rather than `swimlane` because `swimlane` is its own chart type. The app writes this line when you pick a lane group, so it lives in the source and every renderer honors it.
 
 ## Complete Example
 

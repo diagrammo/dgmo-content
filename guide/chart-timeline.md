@@ -59,9 +59,8 @@ Written at the top level, one per line, after the `timeline Title` line.
 
 | Directive | Effect |
 | --------- | ------ |
-| `sort time \| group \| tag \| tag:GroupName` | Event ordering. `time` is the default and also opts out of swimlanes. |
-| `lane-by <GroupName>` | Arrange events into swimlanes by tag value. Aliases resolve. |
-| `swimlanes` | Force lane backgrounds per group. Accepted back-compat spelling alongside `lane-by`. |
+| `sort time \| group` | Event layout. `time` gives a flat, time-sorted list and opts out of group bands; `group` is the default when `[Group]` headers exist. |
+| `lane-by <GroupName>` | Cut the chart into one lane per tag value. Aliases resolve. |
 | `active-tag <GroupName>` | Pin which declared tag group colors the events at rest, so the choice travels with the file. |
 | `no-scale` | Drop the date axis and its scale. The scale is **on by default** — this is the opt-out; there is no `scale` directive to turn it on. |
 | `year <YYYY>` | Default year for bare month-day dates below it. |
@@ -225,7 +224,7 @@ era 1716->1718 Nassau Republic
 era 1719->1722 Roberts Era
 ```
 
-An era's ends can also name an event or a `[Lane]`. A named start takes that event's date and a named end takes its end date, so the band moves when the event does:
+An era's ends can also name an event or a `[Group]`. A named start takes that event's date and a named end takes its end date, so the band moves when the event does:
 
 ```
 era Nassau Republic -> Woodes Rogers Golden Age orange
@@ -241,7 +240,7 @@ marker 1718-11-22 Blackbeard Killed red
 marker 1720-11 Trial at Port Royal orange
 ```
 
-A marker can name an event or a `[Lane]` instead of a date. It sits where that event starts and moves with it:
+A marker can name an event or a `[Group]` instead of a date. It sits where that event starts and moves with it:
 
 ```
 marker Woodes Rogers Arrives orange
@@ -263,9 +262,9 @@ Use `[Group Name] color` headers to organize events into colored tracks. Events 
   1722-02-10 Killed at Cape Lopez
 ```
 
-When `[Group]` headers are present, the timeline automatically renders as horizontal swimlanes: one labeled row per group with a `▼` collapse toggle in the header. Click any group header to collapse that group into a single date-range summary bar showing `Group Name (N events)`; click again to expand. Ungrouped events appear in an implicit `(Other)` lane at the bottom.
+When `[Group]` headers are present, the timeline automatically renders as group bands: one labeled row per group with a `▼` collapse toggle in the header. Click any group header to collapse that group into a single date-range summary bar showing `Group Name (N events)`; click again to expand. Ungrouped events appear in an implicit `(Other)` group at the bottom.
 
-To opt out of swimlanes and render events as a flat time-sorted list, add `sort time`.
+To opt out of group bands and render events as a flat time-sorted list, add `sort time`.
 
 ## Tag Groups
 
@@ -300,9 +299,9 @@ Add tag metadata after the event name as trailing key-value pairs:
 
 Multiple tags can be separated by commas.
 
-### Tag-Based Swimlanes
+### Lanes by Tag
 
-Use `lane-by GroupName` to arrange events into swimlanes by tag value:
+Use `lane-by GroupName` to cut the chart into one lane per tag value:
 
 ```dgmo
 timeline Project Roadmap
@@ -324,17 +323,17 @@ tag Priority
 2024-02 -> 2024-04 Design System Team: Design, Priority: Low
 ```
 
-- `lane-by GroupName` — the swimlane axis; uses that tag group for lanes (aliases work: `lane-by t` resolves to `lane-by Team`)
+- `lane-by GroupName` — uses that tag group for lanes (aliases work: `lane-by t` resolves to `lane-by Team`)
 - It's named `lane-by` rather than `swimlane` because `swimlane` is its own chart type
-- `swimlanes` is an accepted back-compat spelling
+- A lane is not a group: `[Group]` headers draw group bands, and `lane-by` takes priority over them
 
-This directive is persisted from the app's swimlane picker, so it lives in the source and every renderer honors it.
+The app writes this line when you pick a lane group, so it lives in the source and every renderer honors it.
 
-An embed (a docs site, an Obsidian note, a shared link) has no swimlane picker. The `lane-by` line in the source is the only thing that sets its banding, and without one the embed shows no lanes. To band the example above by priority instead, write `lane-by Priority`.
+An embed (a docs site, an Obsidian note, a shared link) has no lane picker. The `lane-by` line in the source is the only thing that sets its banding, and without one the embed shows no lanes. To band the example above by priority instead, write `lane-by Priority`.
 
 ### Interactive Legend
 
-When tag groups are declared, a legend appears above the chart. Click a tag group pill to activate it — events are colored by that group's values. The swimlane tag group controls the spatial layout; the active tag group controls the coloring. These can be set independently. Use `active-tag <GroupName>` to pin the coloring dimension in the source, and `no-legend` to suppress the legend band entirely.
+When tag groups are declared, a legend appears above the chart. Click a tag group pill to activate it — events are colored by that group's values. The `lane-by` tag group controls the spatial layout; the active tag group controls the coloring. These can be set independently. Use `active-tag <GroupName>` to pin the coloring dimension in the source, and `no-legend` to suppress the legend band entirely.
 
 ## Appearance
 
