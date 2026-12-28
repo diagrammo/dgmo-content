@@ -6,7 +6,7 @@ rings
   Trial Run
   Davy Jones
 
-Tactics quadrant: top-right, color: purple
+top-right Tactics purple
   Ambush at Dawn ring: Full Sail, trend: stable
   Boarding Parties ring: Full Sail, trend: stable
   Grappling Volleys ring: Full Sail, trend: up
@@ -17,7 +17,7 @@ Tactics quadrant: top-right, color: purple
   Fire Ships ring: Trial Run, trend: new
   Ramming ring: Davy Jones, trend: down
 
-Vessels quadrant: top-left, color: blue
+top-left Vessels blue
   Brigantine ring: Full Sail, trend: stable
   Sloop ring: Full Sail, trend: up
   War Galleon ring: Trial Run, trend: up
@@ -25,7 +25,7 @@ Vessels quadrant: top-left, color: blue
   Junk Rig ring: Trial Run, trend: new
   Longboat ring: Davy Jones, trend: down
 
-Plunder Targets quadrant: bottom-left, color: orange
+bottom-left Plunder Targets orange
   Merchant Convoys ring: Full Sail, trend: stable
   Spanish Treasure Fleets ring: Full Sail, trend: stable
   Port Raids ring: Trial Run, trend: up
@@ -34,7 +34,7 @@ Plunder Targets quadrant: bottom-left, color: orange
   Whaling Ships ring: Davy Jones, trend: stable
   Fishing Villages ring: Davy Jones, trend: down
 
-Crew Welfare quadrant: bottom-right, color: green
+bottom-right Crew Welfare green
   Grog Rations ring: Full Sail, trend: stable
   Code of Conduct ring: Full Sail, trend: stable
   Parrot Companions ring: Full Sail, trend: up
@@ -66,7 +66,7 @@ rings
   Ring1
   Ring2
 
-Quadrant Name quadrant: position
+position Quadrant Name [color]
   Blip Name ring: RingName, trend: value
     Description text (markdown supported)
 ```
@@ -105,29 +105,29 @@ rings
   Assess as x
   Hold as h
 
-Quadrant quadrant: top-right
+top-right Quadrant
   Item Name ring: a, trend: up
 ```
 
 ## Quadrants
 
-Exactly 4 quadrants are required. Each needs a unique position:
+Exactly 4 quadrants are required. Each header leads with its position, then the quadrant's name, as on a [`quadrant`](chart-quadrant.md) label line. Each position is used once:
 
 ```
-Techniques quadrant: top-right
-Tools quadrant: top-left
-Platforms quadrant: bottom-left
-Languages quadrant: bottom-right
+top-right Techniques
+top-left Tools
+bottom-left Platforms
+bottom-right Languages
 ```
 
 **Positions:** `top-left`, `top-right`, `bottom-left`, `bottom-right`
 
 ### Custom Colors
 
-Override the default quadrant color with `color`:
+Override the default quadrant color with a trailing color word:
 
 ```
-Tools quadrant: top-left, color: purple
+top-left Tools purple
 ```
 
 Default colors: top-left=blue, top-right=green, bottom-left=red, bottom-right=orange.
@@ -181,7 +181,7 @@ rings
   Scouting
   Scuttle
 
-Navigation quadrant: top-right
+top-right Navigation
   Star Charts ring: Battle Ready, trend: stable
   Compass Calibration ring: Sea Trials, trend: up
     New lodestone from Madagascar shows **30% better accuracy**.
@@ -189,13 +189,13 @@ Navigation quadrant: top-right
   Treasure Maps ring: Scouting, trend: new
   Celestial Tables ring: Scouting, trend: new
 
-Armaments quadrant: top-left
+top-left Armaments
   Cannon Broadside ring: Battle Ready, trend: stable
   Greek Fire ring: Sea Trials, trend: new
   Chain Shot ring: Sea Trials, trend: up
   Catapult ring: Scuttle, trend: down
 
-Provisions quadrant: bottom-left
+bottom-left Provisions
   Salted Pork ring: Battle Ready, trend: stable
   Citrus Rations ring: Sea Trials, trend: up
     Reduced scurvy cases by **80%** in trial crews.
@@ -203,7 +203,7 @@ Provisions quadrant: bottom-left
   Hardtack ring: Scuttle, trend: down
   Barnacle Soup ring: Scuttle, trend: down
 
-Morale quadrant: bottom-right
+bottom-right Morale
   Shore Leave ring: Battle Ready, trend: stable
   Sea Shanties ring: Battle Ready, trend: up
   Parrot Companions ring: Scouting, trend: new
@@ -218,7 +218,7 @@ Morale quadrant: bottom-right
 
 The fill family (`fill-tint` / `fill-solid` / `fill-outline`) does not apply: ring and quadrant colours are data, so each warns and is ignored. The radar's legend is the numbered blip listing, so use `no-blip-legend` rather than the universal `no-legend` to suppress it.
 
-Quadrant colors default to blue, green, red, and orange going clockwise from top-left, and each blip inherits its quadrant's color. Override a quadrant with `color: <name>` on its declaration. Colors come from the active palette — see [Colors](colors.md). Set the palette and light/dark theme at render time with `--palette <name>` and `--theme light|dark|transparent`.
+Quadrant colors default to blue, green, red, and orange going clockwise from top-left, and each blip inherits its quadrant's color. Override a quadrant with a trailing color word on its header (`top-left Tools purple`). Colors come from the active palette — see [Colors](colors.md). Set the palette and light/dark theme at render time with `--palette <name>` and `--theme light|dark|transparent`.
 
 ## Limits
 

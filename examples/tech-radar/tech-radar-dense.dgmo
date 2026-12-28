@@ -6,7 +6,7 @@ rings
   Spyglass
   Davy Jones
 
-Seamanship quadrant: top-right, color: teal
+top-right Seamanship teal
   Star Charts ring: Full Sail, trend: stable
   Sextant ring: Full Sail, trend: stable
   Dead Reckoning ring: Full Sail, trend: stable
@@ -22,7 +22,7 @@ Seamanship quadrant: top-right, color: teal
   Lodestone Only ring: Davy Jones, trend: down
   Moon Sailing ring: Davy Jones, trend: down
 
-Armaments quadrant: top-left, color: red
+top-left Armaments red
   Broadside ring: Full Sail, trend: stable
   Grapeshot ring: Full Sail, trend: stable
   Boarding Axes ring: Full Sail, trend: stable
@@ -38,7 +38,7 @@ Armaments quadrant: top-left, color: red
   Crossbows ring: Davy Jones, trend: down
   Ramming ring: Davy Jones, trend: down
 
-Plunder quadrant: bottom-left, color: orange
+bottom-left Plunder orange
   Merchant Convoys ring: Full Sail, trend: stable
   Silver Fleets ring: Full Sail, trend: stable
   Ransom Notes ring: Trial Run, trend: up
@@ -54,7 +54,7 @@ Plunder quadrant: bottom-left, color: orange
   Rival Pirates ring: Davy Jones, trend: down
   Navy Frigates ring: Davy Jones, trend: down
 
-Crew quadrant: bottom-right, color: purple
+bottom-right Crew purple
   Ship's Articles ring: Full Sail, trend: stable
   Fair Shares ring: Full Sail, trend: stable
   Grog Rations ring: Full Sail, trend: stable

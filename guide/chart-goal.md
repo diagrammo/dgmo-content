@@ -157,7 +157,7 @@ bands
   30 OK
   40 Good
 
-[New customers green]
+[New customers] green
 actual 1450
 target 1300
 ```
@@ -165,7 +165,7 @@ target 1300
 - **Each row** shows the name, the bar with status fill and ribbon, `/ <target>`, and the readout `84% · OK`. Ribbon labels draw on the first row and on any row with bands of its own.
 - **Scale:** each row has its own, 0 to the largest of its target, actual and closing edge. Add `shared-scale` to put every row on one scale and make rows comparable.
 - **Thermometer and gauge:** put `thermometer` or `gauge` under the title and the measures sit side by side, wrapping after four, with the name and readout under each.
-- **A color on a header** (`[New customers green]`) sets that row's fill.
+- **A color after a header's `]`** (`[New customers] green`) sets that row's fill. A color inside the brackets is part of the name.
 - **One `note`** for the whole chart; a `note` inside a measure is ignored with a warning.
 - Rows draw in source order. The flags below apply to every row.
 

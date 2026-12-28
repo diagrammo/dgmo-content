@@ -1291,7 +1291,7 @@ rings
   Trial Run
   Davy Jones
 
-Tactics quadrant: top-right, color: purple
+top-right Tactics purple
   Ambush at Dawn ring: Full Sail, trend: stable
   Boarding Parties ring: Full Sail, trend: stable
   Grappling Volleys ring: Full Sail, trend: up
@@ -1302,7 +1302,7 @@ Tactics quadrant: top-right, color: purple
   Fire Ships ring: Trial Run, trend: new
   Ramming ring: Davy Jones, trend: down
 
-Vessels quadrant: top-left, color: blue
+top-left Vessels blue
   Brigantine ring: Full Sail, trend: stable
   Sloop ring: Full Sail, trend: up
   War Galleon ring: Trial Run, trend: up
@@ -1310,7 +1310,7 @@ Vessels quadrant: top-left, color: blue
   Junk Rig ring: Trial Run, trend: new
   Longboat ring: Davy Jones, trend: down
 
-Plunder Targets quadrant: bottom-left, color: orange
+bottom-left Plunder Targets orange
   Merchant Convoys ring: Full Sail, trend: stable
   Spanish Treasure Fleets ring: Full Sail, trend: stable
   Port Raids ring: Trial Run, trend: up
@@ -1319,7 +1319,7 @@ Plunder Targets quadrant: bottom-left, color: orange
   Whaling Ships ring: Davy Jones, trend: stable
   Fishing Villages ring: Davy Jones, trend: down
 
-Crew Welfare quadrant: bottom-right, color: green
+bottom-right Crew Welfare green
   Grog Rations ring: Full Sail, trend: stable
   Code of Conduct ring: Full Sail, trend: stable
   Parrot Companions ring: Full Sail, trend: up
