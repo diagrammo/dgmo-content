@@ -74,19 +74,19 @@ The first line declares the chart type and optional title. `start-date` sets the
 
 ## Duration Units
 
-| Unit  | Meaning        |
-| ----- | -------------- |
-| `d`   | Calendar days  |
-| `bd`  | Business days  |
-| `w`   | Weeks          |
-| `m`   | Months         |
-| `q`   | Quarters       |
-| `y`   | Years          |
-| `h`   | Hours          |
-| `min` | Minutes        |
-| `sp`  | Sprints        |
+| Unit     | Meaning        |
+| -------- | -------------- |
+| `d`      | Calendar days  |
+| `bd`     | Business days  |
+| `w`      | Weeks          |
+| `m`      | Months         |
+| `q`      | Quarters       |
+| `y`      | Years          |
+| `h`      | Hours          |
+| `min`    | Minutes        |
+| `sprint` | Sprints        |
 
-The `sp` unit activates sprint mode automatically. See the Settings section for sprint configuration.
+The `sprint` unit (`3sprint`) activates sprint mode automatically. `s` is not a unit here: on a timeline it means seconds. See the Settings section for sprint configuration.
 
 ## Groups
 
@@ -345,7 +345,7 @@ Settings are bare keywords (no colons). Dependency arrows are drawn wherever the
 
 ### Sprint Mode
 
-Sprint mode activates automatically when any task uses the `sp` duration unit, or explicitly via `sprint-*` settings:
+Sprint mode activates automatically when any task uses the `sprint` duration unit, or explicitly via `sprint-*` settings:
 
 ```
 gantt Pirate Sprint Raid
@@ -355,8 +355,8 @@ sprint-number 5
 sprint-start 2026-01-05
 
 [Scouts]
-  Recon Harbors 2sp
-  Map Defenses 1sp
+  Recon Harbors 2sprint
+  Map Defenses 1sprint
 ```
 
 Sprint mode adds alternating sprint bands, numbered sprint labels, and dashed boundaries. If the chart contains any `era`, the sprint bands are suppressed.

@@ -93,7 +93,7 @@ Every activity is declared on its own non-indented source-line with its duration
 | Key            | Description                                                                       | Default       |
 | -------------- | --------------------------------------------------------------------------------- | ------------- |
 | `pert`         | Required. Optional title follows.                                                 | —             |
-| `time-unit`    | One of `min`, `h`, `d`, `bd`, `w`, `m`, `q`, `y`, `sp`. Default unit for duration tokens and for μ/σ/ES/EF formatting. **Overrideable per-token** — see *Per-token Time Units*. `sp` (sprints) also switches the schedule cells to sprint labels — see *Sprint Mode*. | `d` |
+| `time-unit`    | One of `min`, `h`, `d`, `bd`, `w`, `m`, `q`, `y`, `sprint`. Default unit for duration tokens and for μ/σ/ES/EF formatting. **Overrideable per-token** — see *Per-token Time Units*. `sprint` also switches the schedule cells to sprint labels — see *Sprint Mode*. | `d` |
 | `direction-lr` | Bare flag — left-to-right layout.                                                 | on            |
 | `direction-tb` | Bare flag — top-to-bottom layout.                                                 | off           |
 | `node-detail`  | `compact` shows name + duration; `full` adds μ ± σ inside the node.               | `compact`     |
@@ -513,7 +513,7 @@ Teams that plan in sprints rather than calendar dates can have the schedule
 cells read out as **sprint labels** (`S5`, `S6`) instead of numeric offsets or
 dates. Sprint mode turns on either way:
 
-- **Implicitly** — set `time-unit sp` and author durations in sprints.
+- **Implicitly** — set `time-unit sprint` and author durations in sprints.
 - **Explicitly** — set any `sprint-*` directive, whatever the `time-unit`.
 
 | Directive | Meaning |
@@ -524,7 +524,7 @@ dates. Sprint mode turns on either way:
 
 ```dgmo
 pert Q3 Delivery
-time-unit sp
+time-unit sprint
 sprint-length 2w
 sprint-number 5
 sprint-start 2026-06-01

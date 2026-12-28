@@ -14,19 +14,19 @@ tag Crew as c
 marker 1718-03-24 Navy Sloop Sighted red
 
 [Hull] c: Bosun
-  Careen and Scrape 1sp progress: 100
-    -> Caulk the Seams 1sp progress: 60
-      -> Mount New Cannon 1sp c: PowderMonkey, progress: 0
+  Careen and Scrape 1sprint progress: 100
+    -> Caulk the Seams 1sprint progress: 60
+      -> Mount New Cannon 1sprint c: PowderMonkey, progress: 0
         -> [Muster].Set Sail
-  Re-rig the Mainmast 2sp? progress: 40
+  Re-rig the Mainmast 2sprint? progress: 40
 
 [Charts] c: Navigator
-  Plot Carolina Shoals 1sp progress: 100
-    -> Bribe Harbor Pilot 1sp progress: 50
-  Sound the Inlet 1sp? progress: 20
+  Plot Carolina Shoals 1sprint progress: 100
+    -> Bribe Harbor Pilot 1sprint progress: 50
+  Sound the Inlet 1sprint? progress: 20
 
 [Muster] c: Quartermaster
-  Sign the Articles 1sp progress: 100
-    -> Stock Powder and Rum 2sp c: PowderMonkey, progress: 30
+  Sign the Articles 1sprint progress: 100
+    -> Stock Powder and Rum 2sprint c: PowderMonkey, progress: 30
   Set Sail 0d
     -> Shakedown Cruise 10d c: Navigator
