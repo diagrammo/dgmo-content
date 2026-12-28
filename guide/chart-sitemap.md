@@ -228,11 +228,11 @@ Descriptions render as secondary text on the page card. The indented form must c
 
 ## Node Colors
 
-Append a color name (lowercase) after a page name. For a group, the color goes inside the brackets, after the group label:
+Append a color name (lowercase) after a page name. For a group, the color goes after the closing bracket, as on every chart type; inside the brackets is name text:
 
 ```
 Home blue
-[Admin Section red]
+[Admin Section] red
   Dashboard
   Settings
 ```
