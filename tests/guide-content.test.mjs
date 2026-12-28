@@ -193,7 +193,7 @@ const DOCUMENTED = [
   {
     what: 'the gantt guide says lane-by alone sets an embed\'s banding',
     file: 'guide/chart-gantt.md',
-    contains: ['has no swimlane picker. The `lane-by` line in the source is the only thing that sets its banding'],
+    contains: ['has no lane picker. The `lane-by` line in the source is the only thing that sets its banding'],
     why: 'Embeds have no picker (decided 2026-10-09), so lane-by in the source is the only control a reader has (#1371).',
     verifiedAgainst: 'dgmo tests/embed-lane-by.test.ts at a699c4a9 (#1370)',
     on: '2026-11-11',
@@ -201,7 +201,7 @@ const DOCUMENTED = [
   {
     what: 'the timeline guide says lane-by alone sets an embed\'s banding',
     file: 'guide/chart-timeline.md',
-    contains: ['has no swimlane picker. The `lane-by` line in the source is the only thing that sets its banding'],
+    contains: ['has no lane picker. The `lane-by` line in the source is the only thing that sets its banding'],
     why: 'Embeds have no picker (decided 2026-10-09), so lane-by in the source is the only control a reader has (#1371).',
     verifiedAgainst: 'dgmo tests/embed-lane-by.test.ts at a699c4a9 (#1370)',
     on: '2026-11-11',
