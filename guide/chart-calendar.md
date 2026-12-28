@@ -193,7 +193,7 @@ unit commit
 03-10 1
 ```
 
-- **Entry line** — a date, a space, then what happens that day. A date is `YYYY-MM-DD`, `MM-DD` when the span gives a year, or a bare day number under a `YYYY-MM` month header.
+- **Entry line** — a date, a space, then what happens that day. A date is any day-grain date the other date charts read: `2026-07-04`, `Jul 4`, `7/4`, `07-04`, `July 4, 2026` or `now`. A date with no year needs the span to give one. Under a `YYYY-MM` month header a bare day number works too. Add `date-order dmy` to read `7/4` as 7 April.
 - **Marks** — metadata only after the date (`alias: value, …`) is a set of marks. With exactly one group, or none, a bare number or a bare declared tag value is a mark: `01-02 8`, `01-02 Great`.
 - **Events** — text after the date, then optional metadata, is an event with that name and those tags: `03-10 Dentist m: Rough`. A number on an event line is an error.
 - A date written twice **adds up** for numbers. A tag mark takes the later line, with a warning. Events on one day stack.
@@ -205,7 +205,7 @@ unit commit
 | ------------------------------- | ------------------------------------------------ |
 | `year YYYY`                     | That calendar year; `MM-DD` dates are read in it |
 | `from YYYY-MM-DD`               | One year from that day (a fiscal year)           |
-| `from YYYY-MM-DD to YYYY-MM-DD` | Exactly that range                               |
+| `from YYYY-MM-DD -> YYYY-MM-DD` | Exactly that range                               |
 | Month headers only              | The months named                                 |
 | None of these                   | The dates given                                  |
 
@@ -213,7 +213,7 @@ A date outside the span is left out, with a warning. A shorter span draws bigger
 
 ```dgmo
 calendar Leagues Sailed, Autumn Voyage
-from 2026-09-01 to 2026-11-30
+from 2026-09-01 -> 2026-11-30
 week-start monday
 unit league
 max 20
@@ -248,7 +248,7 @@ A number group names what the numbers count and gives them a legend pill.
 
 ```dgmo
 calendar Crew Habits, Spring Voyage
-from 2027-03-01 to 2027-05-31
+from 2027-03-01 -> 2027-05-31
 layout weeks
 heat Knots Tied as k
   unit knot
@@ -358,7 +358,7 @@ tag Kind as k
 
 | Option                                    | Effect                                              |
 | ----------------------------------------- | --------------------------------------------------- |
-| `year YYYY`, `from … [to …]`              | The span                                            |
+| `year YYYY`, `from … [-> …]`              | The span                                            |
 | `layout weeks \| months \| month`         | The arrangement                                     |
 | `orientation-horizontal`                  | Months as rows in `layout months`                   |
 | `months-per-row N`                        | Months per row in `layout month` (1 to 6)           |
@@ -388,7 +388,8 @@ Colors come from the active palette — see [Colors](colors.md). Set the palette
 
 ## Common mistakes
 
-- **`MM-DD` without a `year` line** is an error (`E_CALENDAR_SHORT_DATE_NO_YEAR`). Add `year 2026`, or write the full date.
+- **`MM-DD` or `Jul 4` without a `year` line** is an error (`E_CALENDAR_SHORT_DATE_NO_YEAR`). Add `year 2026`, or write the full date.
+- **`from a to b`** is an error (`E_CALENDAR_BAD_OPTION`). A range is always `a -> b`; `to` or `..` between two entry dates warns `W_DATE_RANGE_WORD`.
 - **A date that does not exist** (`2026-02-30`) is an error.
 - **A colon or comma after a bare number** (`2026-03-10: 4`) is not a date and a value; write them separated by a space.
 - **A bare number with two number groups** is ambiguous. Write `k: 12`.
