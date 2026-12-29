@@ -10,7 +10,7 @@ rectangle Ship models at: 300 160, size: 170 70, m: Pages
 rectangle Parrot supplies at: 560 160, size: 170 70, m: Trouble, style: dashed
 database Orders at: 300 310, size: 160 100, m: Money
 ellipse Doubloons at: 560 320, size: 160 80, m: Money
-file Price list at: 40 320, size: 130 100, m: Trouble
+document Price list at: 40 320, size: 130 100, m: Trouble
 arrow from: 380 55, to: 125 195, m: Pages, bend: 25
 arrow from: 380 55, to: 385 195, m: Pages
 arrow from: 380 55, to: 650 195, m: Pages, bend: -25

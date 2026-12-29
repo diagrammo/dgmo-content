@@ -13,7 +13,7 @@ rectangle Ship models at: 300 160, size: 170 70, m: Pages
 rectangle Parrot supplies at: 560 160, size: 170 70, m: Trouble, style: dashed
 database Orders at: 300 310, size: 160 100, m: Money
 ellipse Doubloons at: 560 320, size: 160 80, m: Money
-file Price list at: 40 320, size: 130 100, m: Trouble
+document Price list at: 40 320, size: 130 100, m: Trouble
 arrow from: 380 55, to: 125 195, m: Pages, bend: 25
 arrow from: 380 55, to: 385 195, m: Pages
 arrow from: 380 55, to: 650 195, m: Pages, bend: -25
@@ -88,6 +88,7 @@ One line is one element, and it starts with what it is.
 | `ellipse <label> at: X Y, size: W H`            | An ellipse                             |
 | `database <label> at: X Y, size: W H`           | An upright cylinder                    |
 | `queue <label> at: X Y, size: W H`              | A cylinder on its side                 |
+| `document <label> at: X Y, size: W H`           | A page with a wavy bottom edge         |
 | `router <label> at: X Y, size: W H`             | An icon from a shape set (see below)   |
 | `note <text> at: X Y`                           | A sticky note                          |
 | `arrow <label> from: X Y, to: X Y`              | A straight arrow; the head is at `to:` |
@@ -158,7 +159,7 @@ server App at: 300 40, size: 48 48, color: blue
 arrow from: 144 64, to: 324 64
 ```
 
-The **network** set has `router`, `switch`, `firewall`, `server`, `access-point`, `cloud`, `globe`, `lock`, `user`, `users`, `laptop`, `mobile` and `storage`. Database, queue and file are already whiteboard shapes, so the set does not repeat them.
+The **network** set has `router`, `switch`, `firewall`, `server`, `access-point`, `cloud`, `globe`, `lock`, `user`, `users`, `laptop`, `mobile` and `storage`. Database, queue and document are already whiteboard shapes, so the set does not repeat them.
 
 - **An icon line reads like a shape line.** It takes `at:`, `size:` and `color:`, and nothing else. The icon fits the shorter side of its box, in its colour, and the label sits under the box.
 - **Arrows attach to icons** the same way they attach to shapes: drop an end inside the icon's box.
