@@ -560,4 +560,4 @@ sequence Auth Flow
 API -> Database  // This is NOT a comment — it's part of the line
 ```
 
-Use `//` at the start of a line. There are no inline comments, and `#` is not a comment character. The one exception is [PERT](chart-pert.md), which also accepts `#`, and a comment at the end of a line.
+Use `//` at the start of a line. There are no inline comments, and `#` is not a comment character. The one exception is [PERT](chart-pert.md), which also accepts `#`, at the start of a line or at the end of one.
