@@ -253,18 +253,17 @@ Flagship -> Sloop
 
 ## Notes
 
-Attach a hide-able annotation to a box with `note <Box> text`. The note floats beside the box as a folded-corner box (it never moves the box) and respects the diagram's `direction`. Indent lines below the heading for a multi-line body with bullets and inline markdown; end the heading with a lowercase color word to recolor it. `no-notes` suppresses every note.
+Attach a hide-able annotation to a box with a `note <text>` line indented under the box. The note names nothing: it marks the box it sits under. It floats beside the box as a folded-corner box (it never moves the box). Indent lines below the `note` line for a multi-line body with bullets and inline markdown; end the `note` line with a lowercase color word to recolor it. A `note` in column 1 is an error and draws nothing. `no-notes` suppresses every note. It respects the diagram's `direction`, and it is never part of the box's description.
 
 ```dgmo
 boxes-and-lines
 Flagship
+  note the admiral sails here — command and control
   -> Harbor
-
-note Flagship the admiral sails here — command and control
-note Harbor green
-  Holds:
-  - the **war council**
-  - the charts
+Harbor
+  note Holds green
+    - the **war council**
+    - the charts
 ```
 
 ## Comments

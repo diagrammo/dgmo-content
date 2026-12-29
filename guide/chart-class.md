@@ -194,18 +194,15 @@ abstract Engine purple
 
 ## Notes
 
-Attach a hide-able annotation to a class with `note <ClassName> text`. The note floats beside the class as a folded-corner box (it never moves the class). Indent lines below the heading for a multi-line body with bullets and inline markdown; end the heading with a lowercase color word to recolor it. `no-notes` suppresses every note.
+Attach a hide-able annotation to a class with a `note <text>` line indented under the class. The note names nothing: it marks the class it sits under. It floats beside the class as a folded-corner box (it never moves the class). Indent lines below the `note` line for a multi-line body with bullets and inline markdown; end the `note` line with a lowercase color word to recolor it. A `note` in column 1 is an error and draws nothing. `no-notes` suppresses every note. The `note` line sits among the members.
 
 ```
 class
 Ship
   + sail(): void
-
-note Ship the flagship — heaviest hull in the fleet
-note Ship red
-  Carries:
-  - **boarding crews**
-  - the captain's log
+  note The flagship carries red
+    - **boarding crews**
+    - the captain's log
 ```
 
 ## Comments

@@ -235,19 +235,16 @@ An entry with no color word is auto-assigned one from the palette. The first val
 
 ## Notes
 
-Attach a hide-able annotation to a table with `note <Table> text`. The note floats beside the table as a folded-corner box (it never moves the table). Indent lines below the heading for a multi-line body with bullets and inline markdown; end the heading with a lowercase color word to recolor it. `no-notes` suppresses every note.
+Attach a hide-able annotation to a table with a `note <text>` line indented under the table. The note names nothing: it marks the table it sits under. It floats beside the table as a folded-corner box (it never moves the table). Indent lines below the `note` line for a multi-line body with bullets and inline markdown; end the `note` line with a lowercase color word to recolor it. A `note` in column 1 is an error and draws nothing. `no-notes` suppresses every note. The `note` line sits among the columns, so a column named `note` is written quoted: `"note" text`.
 
 ```
 er
 ships
   id int pk
   name varchar
-
-note ships the flagship table — every voyage starts here
-note ships red
-  Tracks:
-  - one **captain** per hull
-  - the crew manifest
+  note Every voyage starts here red
+    - one **captain** per hull
+    - the crew manifest
 ```
 
 ## Comments

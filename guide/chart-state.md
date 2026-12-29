@@ -144,7 +144,7 @@ When several groups are declared, the first one colors the diagram. Set `active-
 
 ## Notes
 
-Annotate any state with `note <state>` followed by the text. The note renders as a callout attached to the state it names:
+Annotate a state with a `note <text>` line indented under it. The note names nothing: it marks the state it sits under, and renders as a callout attached to it. Under a chain line (`A -> B`) it marks the last state. A `note` in column 1 is an error and draws nothing:
 
 ```dgmo
 state Order Lifecycle
@@ -152,11 +152,11 @@ state Order Lifecycle
 [*] -> Pending
 Pending -submit-> Validating
 Validating -approved-> Shipped
-
-note Validating Waits for the harbormaster's stamp
+Validating
+  note Waits for the harbormaster's stamp
 ```
 
-For longer text, leave the head bare and indent the body underneath. Each line accumulates:
+For longer text, indent the body under the `note` line. Each line accumulates:
 
 ```dgmo
 state Order Lifecycle
@@ -164,10 +164,10 @@ state Order Lifecycle
 [*] -> Pending
 Pending -submit-> Validating
 Validating -approved-> Shipped
-
-note Validating
-  Waits for the harbormaster's stamp.
-  Times out after one tide and returns to Pending.
+Validating
+  note
+    Waits for the harbormaster's stamp.
+    Times out after one tide and returns to Pending.
 ```
 
 ## Groups

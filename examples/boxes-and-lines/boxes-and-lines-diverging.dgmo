@@ -6,6 +6,7 @@ heat Morale red green
 
 [Nassau Squadron]
   Flagship heat: 92
+    note Shares paid in full green
     -escorts-> Frigate
   Frigate heat: 74
     -guards-> Storeship
@@ -16,14 +17,9 @@ heat Morale red green
   Brigantine heat: 55
     -tows-> Sloop
   Sloop heat: 12
+    note Near mutiny red
+      - **rum** ran dry
+      - shares unpaid
 
 Flagship <-parley-> PortRoyal
 PortRoyal heat: 81
-
-note Sloop red
-  Near mutiny:
-  - **rum** ran dry
-  - shares unpaid
-
-note Flagship green
-  Shares paid in full

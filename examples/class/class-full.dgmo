@@ -16,6 +16,8 @@ Galleon extends Ship
   - gunDecks: number
   + broadside(): void
   ..|> Plunderable
+  note The prize red
+    **gold** below decks
 
 Sloop extends Ship
   - speed: number
@@ -53,6 +55,3 @@ Ledger
   + shareOf(r: Rank): number {static}
   ..> Plunderable : appraises
   ..> Rank : weighs shares
-
-note Galleon red
-  The prize: **gold** below decks
