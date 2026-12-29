@@ -92,12 +92,12 @@ mindmap Root
 
 ### Text Styling
 
-A node label takes inline markdown: `**bold**`, `*italic*`, `` `code` `` and `[links](url)`. A description takes the same.
+A node label is plain text: `**`, `*`, `_`, backticks and `[text](url)` draw as typed. Put emphasis, code and links in the node's description, which takes inline markdown: `**bold**`, `*italic*`, `` `code` `` and `[links](url)`.
 
 ```
 Charts
-  **Soundings** in `fathoms`
-  Tide tables from [the almanac](https://example.com)
+  Soundings
+    description: Depth in **fathoms**, from [the almanac](https://example.com)
 ```
 
 An underscore inside a word is plain text, so a name like `user_id` draws as typed.
