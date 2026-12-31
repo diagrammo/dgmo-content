@@ -24,4 +24,6 @@ node scripts/check-all.mjs               # registry · projections · categories
 pnpm -C ../diagrammo-app validate:dgmo   # every .dgmo file and ```dgmo fence
 ```
 
+🔴 **Two-sided language change** (guidance added in both dgmo and here): `DGMO_DIR=<path to the dgmo branch worktree> node scripts/check-all.mjs` reads that checkout's `docs/language-reference.md` instead of `../dgmo` (default unchanged; a path with no reference fails, never skips; the pre-push gate inherits the variable). Land content first, checked against the dgmo branch; then dgmo, whose `tips_sync` reads the landed content (#3655).
+
 `scripts/validate-dgmo.mjs` can't run from here — it resolves `@diagrammo/dgmo` from the *invoking* repo, and this one has no `node_modules`. Run it through a consumer's `validate:dgmo` script (the app, or the site, which also validates its own pages). ⚠️ `dgmo file.dgmo --json` is **not** a validation command — it renders a PNG as a side effect. The MCP trigger-vocabulary guard lives in the sibling repo: `pnpm -C ../dgmo-mcp check:triggers`.

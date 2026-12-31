@@ -19,14 +19,15 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { execFile } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { dirname, join } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..');
 const REGISTRY = join(ROOT, 'registry.json');
-const REF = join(ROOT, '../dgmo/docs/language-reference.md');
+const DGMO_DIR = process.env.DGMO_DIR ? resolve(process.env.DGMO_DIR) : join(ROOT, '../dgmo');
+const REF = join(DGMO_DIR, 'docs/language-reference.md');
 const PROMPTS = join(ROOT, '../dgmo-mcp/tools/guidance-studio/prompts.json');
-const DGMO_CLI = join(ROOT, '../dgmo/cli/dist/cli.cjs');
+const DGMO_CLI = join(DGMO_DIR, 'cli/dist/cli.cjs');
 
 const argv = process.argv.slice(2);
 const type = argv.find((a) => !a.startsWith('--'));

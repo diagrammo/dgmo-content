@@ -8,6 +8,9 @@
  *   (default)   rewrite the TIPS blocks in language-reference.md from registry
  *   --check     no write; exit 1 if the file is out of sync (CI drift guard)
  *
+ * DGMO_DIR=<path> reads a named dgmo checkout (e.g. a branch worktree) instead
+ * of ../dgmo; a path without the reference fails instead of skipping.
+ *
  * Only replaces EXISTING `<!-- TIPS start -->…<!-- TIPS end -->` pairs. A type
  * with guidance but no TIPS block is reported (can't project) — add the block
  * to language-reference.md once, then this owns its content.
@@ -15,17 +18,24 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { dirname, join } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const CONTENT_ROOT = join(HERE, '..');
 const REGISTRY = join(CONTENT_ROOT, 'registry.json');
-const REF = join(CONTENT_ROOT, '../dgmo/docs/language-reference.md');
+// DGMO_DIR names the dgmo checkout to read (default: the sibling ../dgmo). It
+// changes WHICH dgmo is read, never whether the check runs (#3655).
+const DGMO_DIR = process.env.DGMO_DIR ? resolve(process.env.DGMO_DIR) : join(CONTENT_ROOT, '../dgmo');
+const REF = join(DGMO_DIR, 'docs/language-reference.md');
 const check = process.argv.includes('--check');
 
 // The `dgmo/` sibling owns language-reference.md; skip cleanly when it isn't
 // checked out (dgmo-content can't assume the sibling is present).
 if (!existsSync(REF)) {
+  if (process.env.DGMO_DIR) {
+    console.error(`✗ DGMO_DIR=${process.env.DGMO_DIR} has no docs/language-reference.md — refusing to skip`);
+    process.exit(1);
+  }
   console.log('… dgmo/docs/language-reference.md not present — skipping guidance projection');
   process.exit(0);
 }
