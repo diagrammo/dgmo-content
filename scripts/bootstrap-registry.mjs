@@ -38,7 +38,7 @@ const VARIANTS = {
   pie: { variants: [{ id: 'donut', produces: 'hole' }], features: ['no-center-total'] },
   radar: { variants: ['multi-series'] },
   scatter: { variants: ['bubble'] },
-  arc: { variants: ['ordered', { id: 'chord', produces: 'layout chord' }] },
+  arc: { variants: ['ordered', { id: 'chord', produces: 'chord' }] },
   treemap: { variants: ['heat', 'tags'] },
   function: { features: ['fill'] },
   pyramid: { variants: ['inverted'] },
