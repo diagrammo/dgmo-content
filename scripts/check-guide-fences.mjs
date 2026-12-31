@@ -24,14 +24,22 @@
  */
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { dirname, join } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 import { createRequire } from 'node:module';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const GUIDE_DIR = join(HERE, '..', 'guide');
-const DGMO_DIST = join(HERE, '..', '..', 'dgmo', 'dist', 'index.js');
+// DGMO_DIR names the dgmo checkout to read (default: the sibling ../dgmo), so a
+// two-sided language change is checked against its dgmo branch (#3655).
+const DGMO_DIR = process.env.DGMO_DIR ? resolve(process.env.DGMO_DIR) : join(HERE, '..', '..', 'dgmo');
+const DGMO_DIST = join(DGMO_DIR, 'dist', 'index.js');
 const VERBOSE = process.argv.includes('--verbose');
 
+if (!existsSync(DGMO_DIST) && process.env.DGMO_DIR) {
+  // A named checkout changes WHICH dgmo is read, never whether the check runs.
+  console.error(`✗ DGMO_DIR=${process.env.DGMO_DIR} has no dist/index.js — refusing to skip`);
+  process.exit(1);
+}
 if (!existsSync(DGMO_DIST)) {
   // "Cannot verify" is not "verified broken". Content-only contributors may not
   // have the sibling repo built, and a guard that hard-fails for an

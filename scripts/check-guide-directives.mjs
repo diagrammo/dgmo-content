@@ -41,11 +41,14 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { dirname, join } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const GUIDE_DIR = join(HERE, '..', 'guide');
-const DGMO_SRC = join(HERE, '..', '..', 'dgmo', 'src');
+// DGMO_DIR names the dgmo checkout to read (default: the sibling ../dgmo), so a
+// two-sided language change is checked against its dgmo branch (#3655).
+const DGMO_DIR = process.env.DGMO_DIR ? resolve(process.env.DGMO_DIR) : join(HERE, '..', '..', 'dgmo');
+const DGMO_SRC = join(DGMO_DIR, 'src');
 const VERBOSE = process.argv.includes('--verbose');
 
 /**
